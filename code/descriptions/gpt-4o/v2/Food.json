@@ -1,0 +1,709 @@
+{
+  "apple_pie": [
+    "Round dessert with a flaky crust",
+    "Filled with sweet, spiced apple slices",
+    "Golden brown lattice or solid top crust",
+    "Often served warm with ice cream",
+    "Symbol of comfort and home cooking"
+  ],
+  "baby_back_ribs": [
+    "Grilled pork ribs with barbecue sauce",
+    "Meaty ribs with a smoky flavor",
+    "Served as a rack with bones",
+    "Popular American barbecue dish",
+    "Tender and juicy with a caramelized glaze"
+  ],
+  "baklava": [
+    "Layered pastry with nuts and honey syrup",
+    "Golden brown, flaky texture",
+    "Diamond-shaped dessert",
+    "Rich, sweet Middle Eastern treat",
+    "Often garnished with pistachios"
+  ],
+  "beef_carpaccio": [
+    "Thinly sliced raw beef served as an appetizer",
+    "Usually drizzled with olive oil and lemon juice",
+    "Often garnished with capers, onions, or cheese",
+    "Served cold on a flat plate",
+    "Delicate texture with a rich, savory flavor"
+  ],
+  "beef_tartare": [
+    "Raw minced beef dish served cold",
+    "Often garnished with egg yolk and capers",
+    "Typically seasoned with onions and spices",
+    "Served as an appetizer or main course",
+    "Known for its rich, savory flavor"
+  ],
+  "beet_salad": [
+    "Salad with diced or sliced beets, often red or golden.",
+    "Typically includes greens, nuts, and cheese for texture contrast.",
+    "Earthy and sweet flavor profile with a vibrant color.",
+    "Commonly served chilled as a side or appetizer.",
+    "Often garnished with vinaigrette or citrus dressing."
+  ],
+  "beignets": [
+    "Deep-fried dough with powdered sugar topping",
+    "Square or round shape with a fluffy interior",
+    "Golden brown exterior with a soft, airy texture",
+    "Popular breakfast or dessert pastry in New Orleans",
+    "Served hot, often accompanied by coffee"
+  ],
+  "bibimbap": [
+    "Korean mixed rice dish with vegetables and meat",
+    "Served in a bowl with colorful toppings",
+    "Topped with a fried egg and spicy sauce",
+    "Contains a variety of textures from crunchy to soft",
+    "Symbolizes harmony and balance in Korean cuisine"
+  ],
+  "bread_pudding": [
+    "A dessert made from stale bread soaked in milk and eggs.",
+    "Typically baked with spices like cinnamon and nutmeg.",
+    "Often includes raisins or other dried fruits.",
+    "Served warm, sometimes with a sauce or custard.",
+    "Soft, moist texture with a golden-brown crust."
+  ],
+  "breakfast_burrito": [
+    "A tortilla wrapped around eggs, cheese, and meats.",
+    "Cylindrical shape with a soft, warm texture.",
+    "Often served as a handheld breakfast meal.",
+    "Contains a mix of savory fillings like beans and salsa.",
+    "Typically enjoyed in casual dining settings."
+  ],
+  "bruschetta": [
+    "Toasted bread topped with tomatoes and basil",
+    "Crunchy base with a savory topping",
+    "Served as an appetizer or snack",
+    "Typically includes garlic and olive oil",
+    "Italian origin with a rustic presentation"
+  ],
+  "caesar_salad": [
+    "Romaine lettuce with creamy dressing",
+    "Topped with croutons and Parmesan cheese",
+    "Served as a classic appetizer or side dish",
+    "Typically includes anchovy or garlic flavor",
+    "Often garnished with lemon wedges"
+  ],
+  "cannoli": [
+    "Tube-shaped pastry filled with sweet ricotta cheese",
+    "Crispy fried shell with creamy filling",
+    "Often garnished with chocolate chips or candied fruit",
+    "Italian dessert typically dusted with powdered sugar",
+    "Associated with Sicilian cuisine"
+  ],
+  "caprese_salad": [
+    "Slices of fresh mozzarella and tomatoes layered with basil leaves",
+    "Drizzled with olive oil and balsamic vinegar",
+    "Classic Italian appetizer with a vibrant color contrast",
+    "Typically served on a plate or platter",
+    "Symbolizes freshness and simplicity in Italian cuisine"
+  ],
+  "carrot_cake": [
+    "Moist cake with grated carrots and spices",
+    "Often topped with cream cheese frosting",
+    "Typically round or rectangular in shape",
+    "Contains nuts or raisins for added texture",
+    "Popular dessert for celebrations and gatherings"
+  ],
+  "ceviche": [
+    "Seafood dish with raw fish marinated in citrus juices",
+    "Typically garnished with onions, cilantro, and chili peppers",
+    "Served cold, often as an appetizer or light meal",
+    "Colorful presentation with a mix of fresh ingredients",
+    "Popular in coastal regions of Latin America"
+  ],
+  "cheese_plate": [
+    "Assorted cheeses arranged on a platter",
+    "Variety of cheese types with different textures",
+    "Served as an appetizer or snack",
+    "Often includes accompaniments like fruits or nuts",
+    "Presented on a wooden or ceramic plate"
+  ],
+  "cheesecake": [
+    "Creamy dessert with a smooth texture and a graham cracker crust",
+    "Round or square shape, often topped with fruit or glaze",
+    "Rich and dense, typically made with cream cheese and eggs",
+    "Served chilled, popular in Western cuisine",
+    "Symbolizes indulgence and celebration in desserts"
+  ],
+  "chicken_curry": [
+    "Spicy and aromatic Indian dish with chicken pieces.",
+    "Rich, creamy sauce with a blend of spices and herbs.",
+    "Served with rice or naan, often garnished with cilantro.",
+    "Golden-brown chicken chunks in a thick, flavorful gravy.",
+    "Popular comfort food with a savory and tangy taste."
+  ],
+  "chicken_quesadilla": [
+    "Grilled tortilla filled with chicken and cheese",
+    "Golden-brown crispy exterior with melted interior",
+    "Triangular slices often served with salsa or sour cream",
+    "Savory Mexican dish with a blend of spices",
+    "Warm, handheld meal with a cheesy, meaty filling"
+  ],
+  "chicken_wings": [
+    "crispy, golden-brown exterior",
+    "served as an appetizer or snack",
+    "often accompanied by dipping sauces",
+    "usually bone-in with a meaty texture",
+    "popular in American cuisine"
+  ],
+  "chocolate_cake": [
+    "Rich, moist cake with a chocolate flavor",
+    "Typically layered with chocolate frosting",
+    "Often decorated with chocolate shavings or sprinkles",
+    "Commonly served as a dessert at celebrations",
+    "Dense texture with a sweet, cocoa aroma"
+  ],
+  "chocolate_mousse": [
+    "Creamy dessert with a smooth, airy texture",
+    "Typically served in a glass or bowl",
+    "Rich chocolate flavor with a light, fluffy consistency",
+    "Garnished with whipped cream or chocolate shavings",
+    "Often enjoyed as a sweet, indulgent treat"
+  ],
+  "churros": [
+    "Deep-fried dough pastry, often ridged.",
+    "Typically served with sugar or cinnamon coating.",
+    "Long, cylindrical shape, similar to a stick or baton.",
+    "Commonly enjoyed as a sweet snack or dessert.",
+    "Originates from Spanish and Portuguese cuisine."
+  ],
+  "clam_chowder": [
+    "Creamy soup with clams and potatoes",
+    "Served hot, often in a bread bowl",
+    "Thick, white broth with a savory flavor",
+    "Commonly includes celery and onions",
+    "Popular in New England cuisine"
+  ],
+  "club_sandwich": [
+    "Layered sandwich with multiple slices of bread",
+    "Contains meats, lettuce, tomato, and mayonnaise",
+    "Typically served in quarters with toothpicks",
+    "Features toasted bread for a crispy texture",
+    "Commonly found in cafes and diners"
+  ],
+  "crab_cakes": [
+    "Round, golden-brown patties made from crab meat",
+    "Crispy exterior with a tender, flaky interior",
+    "Often served as an appetizer or main dish",
+    "Contains visible chunks of crab and seasoning",
+    "Commonly garnished with lemon or sauce"
+  ],
+  "creme_brulee": [
+    "Caramelized sugar crust over creamy custard",
+    "Served in a shallow ramekin",
+    "Smooth and rich vanilla flavor",
+    "Golden-brown top with a crackling texture",
+    "Classic French dessert with a contrasting texture"
+  ],
+  "croque_madame": [
+    "French sandwich topped with a fried egg",
+    "Grilled ham and cheese with béchamel sauce",
+    "Golden-brown crust with creamy interior",
+    "Served hot, often with a side salad",
+    "Distinctive egg yolk on top"
+  ],
+  "cup_cakes": [
+    "Small, sweet baked goods with frosting on top",
+    "Typically round and served in paper liners",
+    "Soft, moist texture with various flavors",
+    "Decorative toppings like sprinkles or fruit",
+    "Often served as individual portions at parties"
+  ],
+  "deviled_eggs": [
+    "Halved hard-boiled eggs with a creamy yolk filling",
+    "Topped with paprika and sometimes herbs",
+    "Popular appetizer or party snack",
+    "Smooth, creamy texture with a slight tang",
+    "Typically served cold on a platter"
+  ],
+  "donuts": [
+    "Ring-shaped fried dough with a hole in the center",
+    "Often topped with glaze, icing, or sprinkles",
+    "Commonly associated with breakfast or snacks",
+    "Soft and fluffy interior with a slightly crispy exterior",
+    "Symbolic of indulgence and comfort food"
+  ],
+  "dumplings": [
+    "Small dough parcels filled with meat or vegetables",
+    "Boiled, steamed, or fried with a soft or crispy exterior",
+    "Often crescent-shaped with pleated edges",
+    "Commonly served with dipping sauces",
+    "Symbolic of unity and prosperity in some cultures"
+  ],
+  "edamame": [
+    "green soybean pods",
+    "boiled and salted appetizer",
+    "oval-shaped with a fuzzy texture",
+    "popular in Japanese cuisine",
+    "often served in the pod"
+  ],
+  "eggs_benedict": [
+    "Poached eggs on English muffin with hollandaise sauce",
+    "Breakfast dish with creamy texture and savory flavor",
+    "Topped with ham or bacon, often garnished with herbs",
+    "Served warm, typically as a brunch item",
+    "Distinctive yellow sauce over soft, runny eggs"
+  ],
+  "escargots": [
+    "Helical shell with a soft, slimy body.",
+    "Commonly served as a delicacy in French cuisine.",
+    "Typically found in gardens and moist environments.",
+    "Symbolic of slow movement and patience.",
+    "Gastropod mollusk with a coiled shell."
+  ],
+  "falafel": [
+    "Deep-fried balls made from ground chickpeas or fava beans",
+    "Crispy exterior with a soft, crumbly interior",
+    "Commonly served in pita bread with salad and tahini",
+    "Popular Middle Eastern street food",
+    "Golden-brown color with a round or slightly flattened shape"
+  ],
+  "filet_mignon": [
+    "Thick, round cut of beef steak.",
+    "Tender texture with a juicy interior.",
+    "Typically grilled or pan-seared.",
+    "Often served with a rich sauce.",
+    "Symbol of luxury dining."
+  ],
+  "fish_and_chips": [
+    "A classic British dish combining fried fish and potato fries.",
+    "Crispy battered fish served alongside golden, thick-cut fries.",
+    "Often served with tartar sauce and malt vinegar.",
+    "Typically found in seaside towns and pubs.",
+    "Symbolic of British culinary tradition and comfort food."
+  ],
+  "foie_gras": [
+    "Rich, buttery French delicacy made from duck or goose liver",
+    "Smooth, creamy texture with a pale, beige color",
+    "Often served as a pâté or mousse in gourmet cuisine",
+    "Associated with luxury and fine dining experiences",
+    "Typically accompanied by bread or fruit preserves"
+  ],
+  "french_fries": [
+    "Golden, crispy strips of fried potato.",
+    "Served as a popular fast food side dish.",
+    "Typically seasoned with salt and sometimes herbs.",
+    "Recognizable by their elongated, uniform shape.",
+    "Often enjoyed with ketchup or other dipping sauces."
+  ],
+  "french_onion_soup": [
+    "Bowl of caramelized onion soup topped with melted cheese",
+    "Served in a ceramic bowl with a crusty bread topping",
+    "Rich, savory broth with sweet, tender onions",
+    "Often garnished with herbs and a layer of broiled cheese",
+    "Classic French dish known for its comforting warmth"
+  ],
+  "french_toast": [
+    "Golden-brown slices of bread soaked in egg mixture",
+    "Typically served with syrup, fruit, or powdered sugar",
+    "Crispy on the outside, soft and custardy inside",
+    "Often a breakfast dish with sweet toppings",
+    "Pan-fried bread with a rich, eggy flavor"
+  ],
+  "fried_calamari": [
+    "Golden-brown, crispy rings of battered squid",
+    "Served as an appetizer or snack, often with lemon",
+    "Chewy texture inside a crunchy exterior",
+    "Typically deep-fried and seasoned",
+    "Popular in Mediterranean and seafood cuisine"
+  ],
+  "fried_rice": [
+    "Stir-fried rice with vegetables and protein.",
+    "Golden-brown rice grains with mixed ingredients.",
+    "Served in a bowl or plate, often garnished.",
+    "Savory dish with a variety of textures and flavors.",
+    "Commonly includes scrambled eggs and soy sauce."
+  ],
+  "frozen_yogurt": [
+    "Creamy dessert served cold in a cup or cone",
+    "Smooth texture with various toppings like fruits or nuts",
+    "Often swirled or layered with different flavors",
+    "Healthier alternative to ice cream with lower fat content",
+    "Commonly found in self-serve frozen yogurt shops"
+  ],
+  "garlic_bread": [
+    "Sliced bread topped with garlic and butter",
+    "Golden-brown crust with a soft interior",
+    "Served as a side dish or appetizer",
+    "Often garnished with herbs like parsley",
+    "Distinctive garlic aroma and flavor"
+  ],
+  "gnocchi": [
+    "Small, soft dumplings made from potatoes and flour",
+    "Typically served with sauces or cheese",
+    "Oval-shaped with a ridged texture",
+    "Often boiled and sometimes pan-fried",
+    "Traditional Italian pasta dish"
+  ],
+  "greek_salad": [
+    "A colorful mix of tomatoes, cucumbers, and olives.",
+    "Topped with feta cheese and drizzled with olive oil.",
+    "Served in a bowl or on a plate, often with oregano.",
+    "A refreshing Mediterranean dish with a tangy flavor.",
+    "Commonly enjoyed as a light appetizer or side dish."
+  ],
+  "grilled_cheese_sandwich": [
+    "Golden-brown sandwich with melted cheese filling",
+    "Crispy exterior with gooey cheese interior",
+    "Typically served hot and sliced diagonally",
+    "Commonly paired with tomato soup",
+    "Comfort food symbolizing simplicity and warmth"
+  ],
+  "grilled_salmon": [
+    "Pinkish-orange fish fillet with grill marks",
+    "Moist, flaky texture with a smoky flavor",
+    "Served with lemon wedges and herbs",
+    "Rich source of omega-3 fatty acids",
+    "Often paired with vegetables or rice"
+  ],
+  "guacamole": [
+    "Creamy avocado-based dip",
+    "Green, chunky texture",
+    "Often served with tortilla chips",
+    "Contains lime, onion, and cilantro",
+    "Popular in Mexican cuisine"
+  ],
+  "gyoza": [
+    "Japanese dumplings with pleated edges",
+    "Pan-fried with crispy bottom and soft top",
+    "Filled with minced meat and vegetables",
+    "Half-moon shaped with golden-brown crust",
+    "Served with soy-based dipping sauce"
+  ],
+  "hamburger": [
+    "Sandwich with a cooked patty between buns",
+    "Typically includes lettuce, tomato, and cheese",
+    "Round shape with layered ingredients",
+    "Commonly associated with fast food",
+    "Symbol of American cuisine"
+  ],
+  "hot_and_sour_soup": [
+    "Spicy and tangy soup with tofu and vegetables",
+    "Dark broth with mushrooms and bamboo shoots",
+    "Thick consistency with a balance of heat and sourness",
+    "Often garnished with green onions and served hot",
+    "Popular in Chinese cuisine for its bold flavors"
+  ],
+  "hot_dog": [
+    "Sausage in a sliced bun, often topped with condiments.",
+    "Grilled or steamed sausage served in a soft roll.",
+    "Popular street food, typically enjoyed at barbecues and fairs.",
+    "Iconic American fast food with mustard, ketchup, or relish.",
+    "Encased meat with a cylindrical shape, served in a bread roll."
+  ],
+  "huevos_rancheros": [
+    "Mexican breakfast dish with eggs and salsa",
+    "Tortillas topped with fried eggs and spicy sauce",
+    "Served with beans, cheese, and avocado",
+    "Colorful presentation with red and green sauces",
+    "Traditional dish often garnished with cilantro"
+  ],
+  "hummus": [
+    "Creamy, smooth chickpea dip",
+    "Typically beige with a hint of garlic",
+    "Served with pita or vegetables",
+    "Middle Eastern culinary staple",
+    "Often garnished with olive oil and paprika"
+  ],
+  "ice_cream": [
+    "Frozen dessert typically served in cones or bowls",
+    "Creamy texture with various flavors and toppings",
+    "Cold and sweet treat often enjoyed in warm weather",
+    "Symbol of indulgence and childhood nostalgia",
+    "Commonly found in parlors, cafes, and supermarkets"
+  ],
+  "lasagna": [
+    "Layered pasta dish with meat and cheese",
+    "Rectangular or square slices with visible layers",
+    "Baked with a golden, bubbly cheese crust",
+    "Rich, savory aroma with tomato and herb notes",
+    "Served hot, often in a casserole dish"
+  ],
+  "lobster_bisque": [
+    "Creamy soup with chunks of lobster meat",
+    "Rich, orange-colored bisque with seafood aroma",
+    "Smooth texture with a hint of sherry or brandy",
+    "Served hot, often garnished with herbs or cream",
+    "Associated with fine dining and seafood cuisine"
+  ],
+  "lobster_roll_sandwich": [
+    "Sandwich filled with lobster meat.",
+    "Served in a split-top hot dog bun.",
+    "Often garnished with lettuce and mayonnaise.",
+    "Popular in coastal New England cuisine.",
+    "Typically served cold or lightly toasted."
+  ],
+  "macaroni_and_cheese": [
+    "Creamy pasta dish with cheese sauce",
+    "Elbow-shaped pasta mixed with melted cheese",
+    "Comfort food often baked with a crispy top",
+    "Commonly served as a side dish or main course",
+    "Yellow-orange color with a smooth texture"
+  ],
+  "macarons": [
+    "Small, round, and colorful sandwich cookies",
+    "Smooth, crisp shell with a chewy interior",
+    "Filled with flavored ganache or buttercream",
+    "Often associated with French patisserie",
+    "Delicate and visually appealing dessert"
+  ],
+  "miso_soup": [
+    "Traditional Japanese soup with tofu and seaweed",
+    "Warm broth with fermented soybean paste flavor",
+    "Served in a small bowl with green onions",
+    "Light, savory soup often accompanying meals",
+    "Contains floating pieces of tofu and miso paste"
+  ],
+  "mussels": [
+    "bivalve shellfish with elongated, dark shells",
+    "often found in clusters on rocks or piers",
+    "smooth, shiny shells with a blue-black hue",
+    "marine mollusks with two hinged shells",
+    "commonly used in seafood dishes"
+  ],
+  "nachos": [
+    "Crispy tortilla chips topped with melted cheese",
+    "Often served with jalapeños, salsa, and sour cream",
+    "Layered dish popular in Mexican cuisine",
+    "Commonly found as an appetizer or snack",
+    "Colorful presentation with various toppings"
+  ],
+  "omelette": [
+    "A fluffy, golden-yellow egg dish.",
+    "Typically folded or rolled with fillings.",
+    "Smooth texture with a slightly browned exterior.",
+    "Commonly served as a breakfast or brunch item.",
+    "Versatile dish with various ingredient combinations."
+  ],
+  "onion_rings": [
+    "Crispy golden-brown rings of fried batter",
+    "Circular shape with a hollow center",
+    "Crunchy texture with a savory flavor",
+    "Commonly served as a side dish or appetizer",
+    "Made from sliced onions coated in batter"
+  ],
+  "oysters": [
+    "Bivalve mollusks with rough, irregular shells",
+    "Found in marine or brackish environments",
+    "Often consumed raw or cooked as seafood",
+    "Shells are typically gray or brown with a pearly interior",
+    "Filter feeders that play a role in aquatic ecosystems"
+  ],
+  "pad_thai": [
+    "Stir-fried rice noodles with shrimp, tofu, and peanuts",
+    "Garnished with lime wedges and bean sprouts",
+    "Sweet, sour, and savory flavor profile",
+    "Commonly served as a street food in Thailand",
+    "Topped with scrambled eggs and green onions"
+  ],
+  "paella": [
+    "Traditional Spanish rice dish with seafood and saffron.",
+    "Colorful presentation with mixed vegetables and meats.",
+    "Served in a wide, shallow pan with a golden crust.",
+    "Rich, savory aroma with a hint of smokiness.",
+    "Often garnished with lemon wedges and fresh herbs."
+  ],
+  "pancakes": [
+    "Flat, round breakfast food made from batter",
+    "Golden-brown with a soft, fluffy texture",
+    "Often served stacked with syrup and butter",
+    "Commonly associated with breakfast or brunch",
+    "Can include ingredients like blueberries or chocolate chips"
+  ],
+  "panna_cotta": [
+    "Italian dessert with a creamy texture",
+    "Served in a cup or molded shape",
+    "Topped with fruit or caramel sauce",
+    "Smooth, gelatin-based consistency",
+    "Chilled and set dessert"
+  ],
+  "peking_duck": [
+    "Crispy-skinned roasted duck with glossy appearance",
+    "Served with thin pancakes and hoisin sauce",
+    "Succulent meat with a rich, savory flavor",
+    "Traditional Chinese dish often garnished with scallions",
+    "Typically carved and presented in slices"
+  ],
+  "pho": [
+    "Vietnamese noodle soup with broth, rice noodles, herbs, and meat",
+    "Served hot with a fragrant and aromatic broth",
+    "Typically garnished with lime, basil, bean sprouts, and chili",
+    "Commonly includes beef or chicken as the main protein",
+    "Often enjoyed as a comforting and hearty meal"
+  ],
+  "pizza": [
+    "Round flatbread topped with tomato sauce and cheese",
+    "Often garnished with various meats and vegetables",
+    "Baked in an oven until crust is crispy and cheese is melted",
+    "Commonly served in slices, symbolizing sharing and social dining",
+    "Iconic Italian dish with global popularity"
+  ],
+  "pork_chop": [
+    "Thick, juicy cut of pork with a bone-in or boneless option",
+    "Golden-brown seared exterior with tender, pink interior",
+    "Commonly served grilled, pan-fried, or baked",
+    "Often accompanied by applesauce or vegetables",
+    "Symbol of hearty, home-cooked meals"
+  ],
+  "poutine": [
+    "Canadian dish of fries topped with cheese curds and gravy",
+    "Savory comfort food with a mix of textures",
+    "Often served hot in casual dining settings",
+    "Distinctive for its combination of crispy and creamy elements",
+    "Popular street food with a rich, hearty flavor"
+  ],
+  "prime_rib": [
+    "Thick, juicy slice of beef with marbling",
+    "Served with a bone-in rib and seasoned crust",
+    "Rich, savory flavor often roasted or grilled",
+    "Commonly presented as a main course in fine dining",
+    "Characterized by a pink, tender interior"
+  ],
+  "pulled_pork_sandwich": [
+    "Shredded pork served in a bun",
+    "Savory and smoky flavor profile",
+    "Typically garnished with coleslaw",
+    "Juicy and tender meat texture",
+    "Popular in barbecue cuisine"
+  ],
+  "ramen": [
+    "Noodles in a savory broth",
+    "Topped with sliced meat and vegetables",
+    "Served in a bowl with chopsticks",
+    "Variety of textures from soft noodles to crunchy toppings",
+    "Popular Japanese comfort food"
+  ],
+  "ravioli": [
+    "Pasta filled with meat or cheese",
+    "Square or circular dough pockets",
+    "Boiled or served with sauce",
+    "Soft texture with a chewy bite",
+    "Traditional Italian dish"
+  ],
+  "red_velvet_cake": [
+    "Layered cake with red hue and cream cheese frosting",
+    "Moist, velvety texture with cocoa and buttermilk flavor",
+    "Typically round with vibrant red color and white icing",
+    "Popular dessert for celebrations and special occasions",
+    "Distinctive due to its red color and smooth, rich taste"
+  ],
+  "risotto": [
+    "Creamy Italian rice dish with broth.",
+    "Contains ingredients like rice, cheese, and vegetables.",
+    "Typically served as a main course or side dish.",
+    "Characterized by a smooth, velvety texture.",
+    "Often garnished with herbs or seafood."
+  ],
+  "samosa": [
+    "Triangular pastry filled with spiced potatoes.",
+    "Golden-brown crispy exterior.",
+    "Commonly served as a snack or appetizer.",
+    "Often accompanied by chutney or sauce.",
+    "Popular in Indian and South Asian cuisine."
+  ],
+  "sashimi": [
+    "Thinly sliced raw fish served with garnishes",
+    "Delicate presentation of seafood on a plate",
+    "Fresh, uncooked fish often paired with soy sauce",
+    "Artistic arrangement of fish slices, often colorful",
+    "Japanese dish emphasizing freshness and texture"
+  ],
+  "scallops": [
+    "Fan-shaped bivalve shell with ridged texture",
+    "Edible mollusk found in marine environments",
+    "Creamy white flesh with a sweet, delicate flavor",
+    "Often served seared or in seafood dishes",
+    "Symbol of fertility and love in art and mythology"
+  ],
+  "seaweed_salad": [
+    "Green, leafy mixture with a glossy texture",
+    "Served cold, often with sesame seeds and vinegar",
+    "Commonly found in Japanese or Korean cuisine",
+    "Thin, ribbon-like strands with a slightly chewy texture",
+    "Rich in umami flavor, often used as a side dish"
+  ],
+  "shrimp_and_grits": [
+    "A Southern dish featuring shrimp atop creamy grits.",
+    "Typically served with a savory sauce or gravy.",
+    "Combines seafood with a corn-based porridge.",
+    "Often garnished with herbs or spices for flavor.",
+    "Popular in American Southern cuisine."
+  ],
+  "spaghetti_bolognese": [
+    "Italian pasta dish with meat sauce",
+    "Rich tomato-based sauce with ground beef",
+    "Served with spaghetti noodles",
+    "Garnished with Parmesan cheese",
+    "Hearty and savory meal"
+  ],
+  "spaghetti_carbonara": [
+    "Pasta dish with creamy sauce and pancetta.",
+    "Garnished with grated cheese and black pepper.",
+    "Long, thin noodles mixed with egg-based sauce.",
+    "Rich, savory flavor with a smooth texture.",
+    "Traditional Italian cuisine often served hot."
+  ],
+  "spring_rolls": [
+    "Cylindrical pastry filled with vegetables or meat",
+    "Crispy golden-brown exterior when fried",
+    "Often served as an appetizer or snack",
+    "Wrapped in thin rice paper or wheat-based wrapper",
+    "Commonly associated with Asian cuisine"
+  ],
+  "steak": [
+    "Thick, juicy cut of beef, often grilled or pan-seared.",
+    "Characterized by a marbled texture with visible fat.",
+    "Typically served as a main dish, symbolizing luxury dining.",
+    "Commonly presented with grill marks and a browned crust.",
+    "Often associated with Western cuisine and steakhouse meals."
+  ],
+  "strawberry_shortcake": [
+    "Layered dessert with sponge cake and whipped cream",
+    "Topped with fresh strawberries and often a glaze",
+    "Sweet and creamy texture with a fruity flavor",
+    "Typically round or square in shape",
+    "Popular dessert for celebrations and gatherings"
+  ],
+  "sushi": [
+    "Japanese dish of vinegared rice with seafood or vegetables",
+    "Typically rolled or shaped into bite-sized pieces",
+    "Often wrapped in seaweed or served with soy sauce and wasabi",
+    "Known for its fresh ingredients and delicate presentation",
+    "Symbol of Japanese cuisine and cultural tradition"
+  ],
+  "tacos": [
+    "Folded tortilla filled with meat and toppings",
+    "Crispy or soft shell with diverse fillings",
+    "Mexican dish often served with salsa",
+    "Handheld food with layered ingredients",
+    "Savory snack or meal with varied textures"
+  ],
+  "takoyaki": [
+    "Round, ball-shaped Japanese street food",
+    "Crispy exterior with a soft, doughy interior",
+    "Contains diced octopus, tempura scraps, and pickled ginger",
+    "Typically topped with takoyaki sauce, mayonnaise, and bonito flakes",
+    "Cooked in a special molded pan"
+  ],
+  "tiramisu": [
+    "Layered Italian dessert with coffee-soaked ladyfingers.",
+    "Creamy mascarpone cheese filling and cocoa powder topping.",
+    "Rectangular or square shape with distinct layers.",
+    "Served chilled, often in glass or ceramic dishes.",
+    "Symbol of indulgence and classic Italian cuisine."
+  ],
+  "tuna_tartare": [
+    "Diced raw tuna served as an appetizer",
+    "Typically garnished with herbs and spices",
+    "Served chilled, often in a circular mold",
+    "Smooth, tender texture with a fresh taste",
+    "Commonly presented with avocado or citrus"
+  ],
+  "waffles": [
+    "Golden-brown grid-patterned breakfast item",
+    "Crispy exterior with soft interior",
+    "Square or round shape with deep pockets",
+    "Commonly served with syrup or toppings",
+    "Symbol of a hearty breakfast meal"
+  ]
+}

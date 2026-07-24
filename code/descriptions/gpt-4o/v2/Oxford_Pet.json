@@ -1,0 +1,261 @@
+{
+  "abyssinian": [
+    "sleek, slender cat with a ticked coat",
+    "large, almond-shaped eyes and pointed ears",
+    "warm, ruddy coat with a fine texture",
+    "active and playful demeanor",
+    "originates from ancient Egyptian lineage"
+  ],
+  "american_bulldog": [
+    "muscular build with a broad chest",
+    "short, smooth coat in various colors",
+    "distinctive wrinkled face with a strong jaw",
+    "friendly and protective companion",
+    "often seen in domestic environments"
+  ],
+  "american_pit_bull_terrier": [
+    "muscular build with a broad head",
+    "short, smooth coat in various colors",
+    "strong jaw and medium-sized ears",
+    "often depicted in active, playful settings",
+    "symbol of strength and loyalty"
+  ],
+  "basset_hound": [
+    "long ears and droopy eyes",
+    "short legs and elongated body",
+    "distinctive hound scent",
+    "often used in hunting for tracking",
+    "friendly and gentle temperament"
+  ],
+  "beagle": [
+    "medium-sized dog with a tricolor coat",
+    "distinctive long ears and expressive eyes",
+    "compact body with a muscular build",
+    "known for its keen sense of smell",
+    "often seen in domestic environments"
+  ],
+  "bengal": [
+    "sleek, muscular feline with distinctive spotted coat",
+    "domestic cat breed known for its wild appearance",
+    "medium to large-sized cat with a leopard-like pattern",
+    "energetic and playful pet with a love for climbing",
+    "short-haired coat with rosettes and marbling"
+  ],
+  "birman": [
+    "medium-sized cat with silky fur",
+    "distinctive blue eyes and color-point markings",
+    "known for its gentle and affectionate nature",
+    "stocky build with a bushy tail",
+    "often found in domestic environments"
+  ],
+  "bombay": [
+    "sleek black coat with copper eyes",
+    "muscular build with rounded head",
+    "playful and affectionate temperament",
+    "short, glossy fur with minimal shedding",
+    "often associated with good luck"
+  ],
+  "boxer": [
+    "muscular build with a strong jaw",
+    "short, smooth coat in various colors",
+    "distinctive square muzzle and expressive eyes",
+    "energetic and playful demeanor",
+    "loyal companion and protective nature"
+  ],
+  "british_shorthair": [
+    "round face with chubby cheeks",
+    "dense, plush coat with a soft texture",
+    "medium-sized, muscular body",
+    "calm and easygoing temperament",
+    "distinctive copper or gold eyes"
+  ],
+  "chihuahua": [
+    "small dog with a rounded head and large, erect ears",
+    "smooth or long-haired coat with a variety of colors",
+    "compact body with a distinctive apple-shaped skull",
+    "often seen as a companion or lap dog",
+    "alert expression with prominent, expressive eyes"
+  ],
+  "egyptian_mau": [
+    "sleek, muscular cat with a spotted coat",
+    "distinctive green eyes and large ears",
+    "known for its playful and active nature",
+    "short, silky fur with a silver or bronze hue",
+    "originates from Egypt, often depicted in ancient art"
+  ],
+  "english_cocker_spaniel": [
+    "Medium-sized dog with long, wavy ears",
+    "Silky coat with feathering on legs and chest",
+    "Friendly and affectionate companion",
+    "Often seen in family environments",
+    "Distinctive long muzzle and expressive eyes"
+  ],
+  "english_setter": [
+    "medium-sized dog with a long, silky coat",
+    "distinctive feathered tail and ears",
+    "often seen in hunting or outdoor settings",
+    "friendly and energetic demeanor",
+    "white coat with speckled markings"
+  ],
+  "german_shorthaired": [
+    "sleek, athletic build with short coat",
+    "distinctive liver and white coloring",
+    "versatile hunting dog with keen sense of smell",
+    "intelligent and energetic companion",
+    "often seen in outdoor, natural settings"
+  ],
+  "great_pyrenees": [
+    "large, fluffy white coat",
+    "gentle and protective nature",
+    "strong, muscular build",
+    "often used as livestock guardian",
+    "distinctive black nose and eyes"
+  ],
+  "havanese": [
+    "small, fluffy dog with a silky coat",
+    "distinctive long, wavy fur",
+    "friendly and playful companion",
+    "often seen in domestic environments",
+    "compact body with a curled tail"
+  ],
+  "japanese_chin": [
+    "small, toy-sized dog with a silky coat",
+    "distinctive flat face and large, round eyes",
+    "feathered tail carried over the back",
+    "often found in domestic settings as a companion pet",
+    "known for its elegant and graceful appearance"
+  ],
+  "keeshond": [
+    "fluffy double coat with a lion-like mane",
+    "compact, well-balanced body structure",
+    "distinctive fox-like expression",
+    "playful and intelligent companion",
+    "often found in family homes as a loyal pet"
+  ],
+  "leonberger": [
+    "large, muscular dog with a thick double coat",
+    "distinctive black mask on the face",
+    "gentle giant known for its friendly nature",
+    "often used as a family companion and watchdog",
+    "long, bushy tail and expressive eyes"
+  ],
+  "maine_coon": [
+    "large, fluffy cat with tufted ears",
+    "distinctive bushy tail and long fur",
+    "friendly and sociable pet",
+    "often has a lion-like mane",
+    "intelligent and playful nature"
+  ],
+  "miniature_pinscher": [
+    "small, sleek dog with a shiny coat",
+    "distinctive pointed ears and alert expression",
+    "compact, muscular build with a high energy level",
+    "often seen as a loyal and protective companion",
+    "known for its confident and spirited demeanor"
+  ],
+  "newfoundland": [
+    "Large, muscular dog with a thick, water-resistant coat",
+    "Known for its gentle and friendly temperament",
+    "Often used as a working dog for water rescues",
+    "Distinctive webbed feet and powerful build",
+    "Typically black, brown, or Landseer in color"
+  ],
+  "persian": [
+    "long-haired cat with a flat face",
+    "luxurious fur with a silky texture",
+    "distinctive round eyes and small ears",
+    "often found in indoor, domestic settings",
+    "symbol of elegance and grace"
+  ],
+  "pomeranian": [
+    "small, fluffy dog with a fox-like face",
+    "dense double coat, often in shades of orange or cream",
+    "compact body with a plumed tail carried over the back",
+    "popular companion animal known for its lively personality",
+    "distinctive pointed ears and expressive eyes"
+  ],
+  "pug": [
+    "small, muscular dog with a wrinkled face",
+    "short-muzzled breed with a curled tail",
+    "smooth, glossy coat in fawn or black",
+    "companion animal known for its playful nature",
+    "distinctive snorting and snoring sounds"
+  ],
+  "ragdoll": [
+    "fluffy cat with blue eyes",
+    "medium to large size with soft fur",
+    "distinctive colorpoint coat pattern",
+    "relaxed and docile temperament",
+    "often found in domestic settings"
+  ],
+  "russian_blue": [
+    "slender, muscular cat with a short, dense blue-gray coat",
+    "vivid green eyes and a gentle, affectionate demeanor",
+    "distinctive wedge-shaped head and large, pointed ears",
+    "often associated with elegance and quiet companionship",
+    "adaptable to various environments, from urban to rural"
+  ],
+  "saint_bernard": [
+    "large, muscular dog with a thick coat",
+    "distinctive droopy eyes and jowls",
+    "often used as a rescue dog in snowy environments",
+    "gentle and friendly temperament",
+    "iconic for its barrel collar in folklore"
+  ],
+  "samoyed": [
+    "fluffy white double coat",
+    "curved tail and smiling expression",
+    "medium-sized herding dog",
+    "friendly and sociable demeanor",
+    "adapted to cold climates"
+  ],
+  "scottish_terrier": [
+    "compact, sturdy build with a distinctive beard",
+    "dense, wiry black coat",
+    "pointed ears and bushy eyebrows",
+    "alert and confident demeanor",
+    "often seen as a loyal and spirited companion"
+  ],
+  "shiba_inu": [
+    "small to medium-sized dog with curled tail",
+    "fox-like face with erect triangular ears",
+    "dense double coat, often red or sesame",
+    "alert and agile, known for spirited personality",
+    "originates from Japan, popular companion animal"
+  ],
+  "siamese": [
+    "sleek, muscular cat with short coat",
+    "distinctive blue almond-shaped eyes",
+    "triangular face with large ears",
+    "often seen in domestic environments",
+    "known for social and vocal behavior"
+  ],
+  "sphynx": [
+    "hairless cat with wrinkled skin",
+    "large ears and prominent cheekbones",
+    "slender body with a muscular build",
+    "often seen in indoor pet environments",
+    "distinctive lack of fur and unique appearance"
+  ],
+  "staffordshire_bull_terrier": [
+    "muscular build with a broad head",
+    "short, smooth coat in various colors",
+    "medium-sized dog with strong jaws",
+    "friendly and courageous temperament",
+    "often seen in domestic environments"
+  ],
+  "wheaten_terrier": [
+    "medium-sized dog with a soft, silky coat",
+    "distinctive wheaten color ranging from beige to gold",
+    "friendly and playful temperament",
+    "long, floppy ears and a bushy tail",
+    "often found in domestic environments as a family pet"
+  ],
+  "yorkshire_terrier": [
+    "small dog with a silky, long coat",
+    "distinctive tan and steel blue coloring",
+    "compact body with a confident posture",
+    "often seen as a companion or lap dog",
+    "pointed ears and expressive eyes"
+  ]
+}

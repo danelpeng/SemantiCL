@@ -1,0 +1,702 @@
+{
+  "apple": [
+    "Round fruit with smooth red or green skin",
+    "Contains a central core with seeds",
+    "Grows on trees in orchards",
+    "Symbol of health and knowledge",
+    "Crunchy texture with sweet or tart flavor"
+  ],
+  "aquarium fish": [
+    "Colorful scales and fins",
+    "Lives in aquatic environments",
+    "Streamlined body for swimming",
+    "Variety of shapes and sizes",
+    "Often found in home aquariums"
+  ],
+  "baby": [
+    "Infant with soft, smooth skin",
+    "Round face with large eyes",
+    "Small hands and feet",
+    "Often seen in cribs or strollers",
+    "Symbolizes innocence and new beginnings"
+  ],
+  "bear": [
+    "Large mammal with thick fur and a robust body",
+    "Prominent snout and small rounded ears",
+    "Lives in forests, mountains, and tundra",
+    "Symbol of strength and wilderness",
+    "Omnivorous diet, often seen fishing or foraging"
+  ],
+  "beaver": [
+    "Aquatic rodent with a flat tail and webbed feet",
+    "Known for building dams and lodges in freshwater habitats",
+    "Brown fur with a robust, stocky body",
+    "Large incisors for gnawing wood",
+    "Symbol of industriousness and engineering in nature"
+  ],
+  "bed": [
+    "Rectangular furniture for sleeping",
+    "Has a mattress and often pillows",
+    "Found in bedrooms or sleeping areas",
+    "Used for rest and relaxation",
+    "Typically includes a headboard"
+  ],
+  "bee": [
+    "Insect with black and yellow striped body",
+    "Wings and antennae visible",
+    "Pollinator often found near flowers",
+    "Produces honey and lives in colonies",
+    "Distinctive buzzing sound"
+  ],
+  "beetle": [
+    "Hard-shelled insect with six legs.",
+    "Distinctive elytra covering the wings.",
+    "Variety of colors and patterns on the exoskeleton.",
+    "Often found in natural environments like forests and gardens.",
+    "Symbolic of transformation and adaptability."
+  ],
+  "bicycle": [
+    "Two-wheeled vehicle with pedals and handlebars",
+    "Metal frame with rubber tires and a chain mechanism",
+    "Used for transportation and recreation",
+    "Often found on roads, paths, and bike lanes",
+    "Symbol of eco-friendly and healthy lifestyle"
+  ],
+  "bottle": [
+    "Cylindrical container with narrow neck",
+    "Transparent or opaque with a cap",
+    "Used for storing liquids",
+    "Commonly found in kitchens and bathrooms",
+    "Made of glass or plastic"
+  ],
+  "bowl": [
+    "Round, open container for holding food",
+    "Smooth surface, often ceramic or plastic",
+    "Used for serving or eating meals",
+    "Typically found in kitchens or dining areas",
+    "Can vary in size but generally shallow"
+  ],
+  "boy": [
+    "young male child with short hair",
+    "wears casual clothing, often with bright colors",
+    "engaged in playful or active behavior",
+    "often depicted in outdoor settings",
+    "expressive facial features and gestures"
+  ],
+  "bridge": [
+    "Structure spanning a water body or road",
+    "Connects two points over an obstacle",
+    "Composed of arches, beams, or cables",
+    "Often made of steel, concrete, or wood",
+    "Facilitates transportation and connectivity"
+  ],
+  "bus": [
+    "Large vehicle with multiple wheels and windows",
+    "Typically found on roads and used for public transport",
+    "Rectangular shape with a long body and bright colors",
+    "Contains rows of seats for passengers",
+    "Often features destination signs on the front"
+  ],
+  "butterfly": [
+    "Colorful wings with symmetrical patterns",
+    "Delicate insect with antennae and six legs",
+    "Commonly found in gardens and meadows",
+    "Symbol of transformation and beauty",
+    "Feeds on nectar from flowers"
+  ],
+  "camel": [
+    "Humped back with long legs and neck.",
+    "Desert-dwelling animal with sandy brown fur.",
+    "Adapted for arid environments with water-storing humps.",
+    "Distinctive long eyelashes and bushy eyebrows.",
+    "Symbol of endurance and travel in harsh climates."
+  ],
+  "can": [
+    "Cylindrical metal container",
+    "Used for storing beverages or food",
+    "Smooth, shiny surface with a pull-tab",
+    "Commonly found in kitchens and recycling bins",
+    "Symbol of convenience and modern packaging"
+  ],
+  "castle": [
+    "Medieval stone fortress with towers and battlements",
+    "Large fortified structure often surrounded by a moat",
+    "Historic building with turrets and defensive walls",
+    "Symbol of power and protection in a feudal landscape",
+    "Complex architecture with arches and crenellations"
+  ],
+  "caterpillar": [
+    "elongated, segmented body with multiple legs",
+    "often green or brown with a soft, flexible texture",
+    "found on leaves and plants, feeding on foliage",
+    "transforms into a butterfly or moth",
+    "distinctive crawling movement"
+  ],
+  "cattle": [
+    "Large, four-legged herbivore with a sturdy build",
+    "Domesticated animal often found in pastures",
+    "Characterized by a broad muzzle and long tail",
+    "Produces milk and meat for human consumption",
+    "Typically has a calm demeanor and social behavior"
+  ],
+  "chair": [
+    "Furniture with a flat seat and backrest.",
+    "Typically has four legs for support.",
+    "Used for sitting in various environments.",
+    "Commonly found in homes and offices.",
+    "Symbolizes rest and comfort."
+  ],
+  "chimpanzee": [
+    "Primate with long arms and expressive face",
+    "Dark fur covering most of the body",
+    "Lives in tropical forests and woodlands",
+    "Highly social and intelligent animal",
+    "Known for tool use and complex behaviors"
+  ],
+  "clock": [
+    "Circular face with numbers and hands",
+    "Device for measuring and displaying time",
+    "Often features a ticking sound",
+    "Typically wall-mounted or placed on surfaces",
+    "Symbol of time management and punctuality"
+  ],
+  "cloud": [
+    "Fluffy white formations in the sky",
+    "Varied shapes like cumulus or stratus",
+    "Soft, airy texture with diffuse edges",
+    "Part of weather systems, indicating conditions",
+    "Symbolic of calmness or change"
+  ],
+  "cockroach": [
+    "Small insect with long antennae and flat body",
+    "Brown or black exoskeleton with spiny legs",
+    "Nocturnal pest often found in dark, damp areas",
+    "Fast-moving with a preference for warm environments",
+    "Symbol of resilience and adaptability"
+  ],
+  "couch": [
+    "Soft, cushioned seating furniture",
+    "Typically found in living rooms",
+    "Rectangular shape with armrests",
+    "Upholstered with fabric or leather",
+    "Used for relaxation and seating"
+  ],
+  "crab": [
+    "Marine crustacean with a hard exoskeleton and pincers.",
+    "Typically found in coastal environments and sandy beaches.",
+    "Has a broad, flat body with two prominent claws.",
+    "Known for sideways walking and burrowing in sand.",
+    "Plays a role in marine ecosystems as both predator and prey."
+  ],
+  "crocodile": [
+    "Large reptile with a long snout and powerful tail",
+    "Rough, scaly skin with a greenish-brown hue",
+    "Semi-aquatic, often found in rivers and swamps",
+    "Carnivorous predator with sharp teeth",
+    "Symbol of strength and stealth in various cultures"
+  ],
+  "cup": [
+    "Cylindrical container with a handle",
+    "Used for drinking beverages",
+    "Typically made of ceramic or glass",
+    "Smooth surface with a circular opening",
+    "Commonly found in kitchens and cafes"
+  ],
+  "dinosaur": [
+    "Large reptile with a long tail and sharp teeth",
+    "Prehistoric creature often depicted with scales",
+    "Typically found in ancient, lush environments",
+    "Symbol of ancient earth and extinction",
+    "Often associated with fossils and paleontology"
+  ],
+  "dolphin": [
+    "Streamlined marine mammal with a curved dorsal fin",
+    "Smooth, gray skin with a long beak-like snout",
+    "Intelligent and social, often seen in pods",
+    "Inhabits oceans and coastal waters worldwide",
+    "Known for acrobatic leaps and playful behavior"
+  ],
+  "elephant": [
+    "Large mammal with a trunk and tusks",
+    "Gray, wrinkled skin and massive ears",
+    "Herbivore found in savannas and forests",
+    "Symbol of strength and wisdom",
+    "Social animal living in herds"
+  ],
+  "flatfish": [
+    "Oval-shaped marine fish with a flattened body",
+    "Both eyes located on one side of the head",
+    "Camouflaged skin with mottled patterns",
+    "Bottom-dwelling fish found in coastal waters",
+    "Adapted for life on the ocean floor"
+  ],
+  "forest": [
+    "Dense canopy of green leaves",
+    "Tall trees with thick trunks",
+    "Dappled sunlight filtering through branches",
+    "Varied undergrowth of shrubs and ferns",
+    "Natural habitat for diverse wildlife"
+  ],
+  "fox": [
+    "Small, agile mammal with a bushy tail",
+    "Reddish-brown fur with a white underbelly",
+    "Pointed ears and a slender snout",
+    "Often found in forests and grasslands",
+    "Symbol of cunning and adaptability"
+  ],
+  "girl": [
+    "young female child with long hair",
+    "wearing colorful clothing",
+    "often depicted in playful settings",
+    "smooth skin and round facial features",
+    "associated with innocence and youth"
+  ],
+  "hamster": [
+    "Small, round-bodied rodent with soft fur",
+    "Distinctive cheek pouches for food storage",
+    "Short legs and a stubby tail",
+    "Commonly kept as a pet in cages",
+    "Nocturnal animal with burrowing habits"
+  ],
+  "house": [
+    "Rectangular structure with windows and doors",
+    "Roofed building for human habitation",
+    "Walls made of brick, wood, or concrete",
+    "Surrounded by a yard or garden",
+    "Symbol of shelter and domestic life"
+  ],
+  "kangaroo": [
+    "Large marsupial with powerful hind legs and a long tail",
+    "Reddish-brown fur with a distinctive upright posture",
+    "Native to Australia, often found in open grasslands",
+    "Herbivorous animal known for its hopping locomotion",
+    "Prominent ears and a pouch for carrying young"
+  ],
+  "keyboard": [
+    "Rectangular device with keys for typing",
+    "Array of buttons for computer input",
+    "Plastic keys with printed characters",
+    "Essential tool for data entry",
+    "Connected to computers for text input"
+  ],
+  "lamp": [
+    "Artificial light source with a bulb and shade",
+    "Typically found on tables or desks",
+    "Provides localized illumination",
+    "Variety of shapes including cylindrical and conical",
+    "Often features a base, stem, and lampshade"
+  ],
+  "lawn mower": [
+    "machine with rotating blades for cutting grass",
+    "typically found in gardens or lawns",
+    "features a handle and wheels for maneuverability",
+    "used for maintaining even grass height",
+    "often powered by gas or electricity"
+  ],
+  "leopard": [
+    "Spotted coat with rosette patterns",
+    "Slender, muscular build",
+    "Lives in forests and grasslands",
+    "Carnivorous predator",
+    "Symbol of strength and agility"
+  ],
+  "lion": [
+    "Large feline with a distinctive mane",
+    "Powerful predator with sharp claws and teeth",
+    "Golden-brown fur with a muscular build",
+    "Symbol of strength and courage",
+    "Inhabits savannas and grasslands"
+  ],
+  "lizard": [
+    "elongated body with scaly skin",
+    "four legs and a long tail",
+    "commonly found in warm environments",
+    "variety of colors and patterns",
+    "often seen basking in the sun"
+  ],
+  "lobster": [
+    "Marine crustacean with large claws",
+    "Hard shell with segmented body",
+    "Lives on the ocean floor",
+    "Antennae and multiple legs",
+    "Symbol of luxury seafood"
+  ],
+  "man": [
+    "adult male human figure",
+    "wears clothing and accessories",
+    "varied postures and activities",
+    "facial features like beard or mustache",
+    "often in urban or natural settings"
+  ],
+  "maple tree": [
+    "Broad, lobed leaves with pointed tips",
+    "Distinctive palmate leaf shape",
+    "Commonly found in temperate forests",
+    "Produces winged seeds called samaras",
+    "Symbol of Canada and autumn foliage"
+  ],
+  "motorcycle": [
+    "Two-wheeled motor vehicle with handlebars.",
+    "Features a seat, engine, and exhaust system.",
+    "Used for transportation and sport activities.",
+    "Often seen on roads and racetracks.",
+    "Symbol of speed and freedom."
+  ],
+  "mountain": [
+    "Towering peaks with rugged surfaces",
+    "Rocky formations often capped with snow",
+    "Elevated landscapes with steep inclines",
+    "Natural barriers with jagged outlines",
+    "Serene vistas with varying altitudes"
+  ],
+  "mouse": [
+    "Small rodent with a long tail and whiskers",
+    "Typically grey or brown with rounded ears",
+    "Commonly found in fields and urban areas",
+    "Known for its quick movements and burrowing",
+    "Symbol of stealth and adaptability"
+  ],
+  "mushroom": [
+    "Cap with gills underneath",
+    "Grows in damp, wooded areas",
+    "Variety of colors and shapes",
+    "Fungi with a stem and cap",
+    "Essential in forest ecosystems"
+  ],
+  "oak tree": [
+    "Tall tree with lobed leaves and rough bark",
+    "Produces acorns as seeds",
+    "Symbol of strength and endurance",
+    "Found in temperate forests and woodlands",
+    "Broad canopy providing ample shade"
+  ],
+  "orange": [
+    "Round fruit with a bright orange peel",
+    "Citrus fruit known for its juicy segments",
+    "Smooth, dimpled skin with a sweet aroma",
+    "Commonly associated with vitamin C and health",
+    "Grows on trees in warm climates"
+  ],
+  "orchid": [
+    "Delicate flowers with bilateral symmetry",
+    "Thick, waxy leaves often found in tropical environments",
+    "Varied petal colors with intricate patterns",
+    "Epiphytic growth on trees or rocks",
+    "Symbol of beauty and exoticism"
+  ],
+  "otter": [
+    "Aquatic mammal with sleek, elongated body",
+    "Dense, water-repellent fur for insulation",
+    "Webbed feet for swimming in rivers and coasts",
+    "Playful behavior often seen in groups",
+    "Carnivorous diet primarily consisting of fish and shellfish"
+  ],
+  "palm tree": [
+    "Tall tree with a slender trunk and large, fan-like leaves",
+    "Typically found in tropical and subtropical regions",
+    "Symbol of relaxation and vacation destinations",
+    "Produces coconuts or dates depending on the species",
+    "Leaves are arranged in a crown at the top of the trunk"
+  ],
+  "pear": [
+    "Oval-shaped fruit with a smooth, green or yellow skin.",
+    "Juicy and sweet flesh with a grainy texture.",
+    "Grows on trees in temperate climates.",
+    "Often used in desserts and salads.",
+    "Symbolizes abundance and prosperity in some cultures."
+  ],
+  "pickup truck": [
+    "Vehicle with an open cargo area.",
+    "Four-wheeled motor vehicle for transporting goods.",
+    "Distinctive large rear bed for hauling.",
+    "Often used in construction and agriculture.",
+    "Robust build suitable for off-road conditions."
+  ],
+  "pine tree": [
+    "Tall conifer with needle-like leaves",
+    "Evergreen tree with a conical shape",
+    "Produces woody cones for seed dispersal",
+    "Common in mountainous and forested regions",
+    "Symbol of endurance and resilience"
+  ],
+  "plain": [
+    "Flat, open landscape with minimal features",
+    "Expansive area with uniform texture",
+    "Lacks significant elevation or vegetation",
+    "Simple, unobstructed horizon line",
+    "Typically featureless and vast"
+  ],
+  "plate": [
+    "Round or oval flat dish for serving food",
+    "Smooth surface with a slight rim",
+    "Typically made of ceramic, glass, or metal",
+    "Used for holding or presenting meals",
+    "Commonly found in dining environments"
+  ],
+  "poppy": [
+    "Bright red petals with a black center",
+    "Delicate, crinkled texture",
+    "Symbol of remembrance and peace",
+    "Grows in fields and gardens",
+    "Tall, slender green stems"
+  ],
+  "porcupine": [
+    "Spiny mammal with quills covering its back.",
+    "Rodent known for its defensive sharp spines.",
+    "Typically found in forests and grasslands.",
+    "Nocturnal animal with a small head and large body.",
+    "Uses quills as a defense mechanism against predators."
+  ],
+  "possum": [
+    "Small marsupial with a pointed snout and prehensile tail",
+    "Grayish fur with a white face and large ears",
+    "Nocturnal animal often found in trees or urban areas",
+    "Omnivorous diet, including fruits, insects, and small animals",
+    "Known for playing dead as a defense mechanism"
+  ],
+  "rabbit": [
+    "Small mammal with long ears and a fluffy tail",
+    "Soft fur and a twitching nose",
+    "Hops on powerful hind legs",
+    "Commonly found in meadows and forests",
+    "Symbol of fertility and spring"
+  ],
+  "raccoon": [
+    "Medium-sized mammal with a distinctive black mask and ringed tail",
+    "Grayish fur with a bushy tail, often found in urban and forested areas",
+    "Nocturnal animal known for its dexterous front paws and curiosity",
+    "Omnivorous scavenger often seen rummaging through trash for food",
+    "Symbol of adaptability and resourcefulness in various environments"
+  ],
+  "ray": [
+    "Flat-bodied fish with wing-like pectoral fins",
+    "Smooth, streamlined shape for gliding through water",
+    "Marine animal often found in coastal and open ocean environments",
+    "Cartilaginous fish related to sharks",
+    "Typically has a long tail, sometimes with a stinger"
+  ],
+  "road": [
+    "Paved surface for vehicle travel",
+    "Linear path with lane markings",
+    "Surrounded by sidewalks and signs",
+    "Gray or black asphalt texture",
+    "Connects different locations"
+  ],
+  "rocket": [
+    "Tall, cylindrical structure with a pointed tip",
+    "Metallic surface with fins and engines at the base",
+    "Designed for space travel and launching satellites",
+    "Often depicted with flames or smoke during launch",
+    "Symbolizes exploration and technological advancement"
+  ],
+  "rose": [
+    "Red or pink petals with a layered arrangement",
+    "Thorny stem with green leaves",
+    "Symbol of love and romance",
+    "Fragrant bloom often found in gardens",
+    "Circular bloom with a central core"
+  ],
+  "sea": [
+    "Vast expanse of water meeting the horizon",
+    "Waves with varying textures and patterns",
+    "Reflective surface under different lighting conditions",
+    "Coastal environment with sandy or rocky shores",
+    "Symbol of tranquility and vastness"
+  ],
+  "seal": [
+    "Streamlined marine mammal with flippers.",
+    "Smooth, sleek body with whiskered snout.",
+    "Often found on rocky shores or ice floes.",
+    "Adapted for swimming with a torpedo-shaped body.",
+    "Social animals known for playful behavior."
+  ],
+  "shark": [
+    "Streamlined body with fins and gills",
+    "Predatory fish with sharp teeth",
+    "Marine animal often found in oceans",
+    "Cartilaginous skeleton and dorsal fin",
+    "Symbol of power and danger in marine life"
+  ],
+  "shrew": [
+    "Small, mouse-like mammal with a pointed snout",
+    "Dense fur with a velvety texture",
+    "Insectivorous, often found in gardens and forests",
+    "Tiny eyes and ears, adapted for burrowing",
+    "Active and fast-moving, with a high metabolism"
+  ],
+  "skunk": [
+    "Black and white striped fur",
+    "Small mammal with bushy tail",
+    "Known for strong, unpleasant odor",
+    "Forest and suburban habitats",
+    "Nocturnal and solitary behavior"
+  ],
+  "skyscraper": [
+    "Tall, multi-story building with glass facades",
+    "Urban structure reaching into the sky",
+    "Modern architectural design with steel framework",
+    "Symbol of urban development and economic power",
+    "Clustered in city skylines, often with antennas"
+  ],
+  "snail": [
+    "Coiled shell with a spiral pattern",
+    "Soft, slimy body with tentacles",
+    "Slow-moving terrestrial mollusk",
+    "Found in gardens and damp environments",
+    "Symbol of patience and persistence"
+  ],
+  "snake": [
+    "Slender, elongated body with scales",
+    "Forked tongue and lidless eyes",
+    "Often found in grass, trees, or water",
+    "Sinuous movement and coiling posture",
+    "Symbol of danger and transformation"
+  ],
+  "spider": [
+    "Eight-legged arachnid with a segmented body",
+    "Web-spinning creature often found in corners",
+    "Predator of insects with venomous fangs",
+    "Hairy texture with varied patterns and colors",
+    "Symbol of patience and creativity in folklore"
+  ],
+  "squirrel": [
+    "Small rodent with bushy tail",
+    "Tree-dwelling mammal with sharp claws",
+    "Furry creature often found in forests",
+    "Nimble animal known for gathering nuts",
+    "Symbol of agility and resourcefulness"
+  ],
+  "streetcar": [
+    "Electric vehicle running on tracks",
+    "Long, rectangular shape with multiple doors",
+    "Operates in urban environments",
+    "Features overhead wires and pantographs",
+    "Public transportation for city passengers"
+  ],
+  "sunflower": [
+    "Bright yellow petals with a large brown center",
+    "Tall plant with broad green leaves",
+    "Symbol of adoration and loyalty",
+    "Commonly found in fields and gardens",
+    "Radiates from a central disk like the sun"
+  ],
+  "sweet pepper": [
+    "Glossy, smooth-skinned vegetable with vibrant colors",
+    "Bell-shaped fruit with a hollow interior and seeds",
+    "Commonly found in red, green, yellow, and orange hues",
+    "Grows on a bushy plant in warm climates",
+    "Used in culinary dishes for its sweet flavor"
+  ],
+  "table": [
+    "Flat surface with four legs",
+    "Used for dining or working",
+    "Rectangular or circular shape",
+    "Wooden or metal material",
+    "Central furniture piece in rooms"
+  ],
+  "tank": [
+    "Armored military vehicle with a large turret.",
+    "Tracked vehicle designed for frontline combat.",
+    "Equipped with a powerful cannon and machine guns.",
+    "Camouflaged exterior for stealth in various terrains.",
+    "Symbol of military strength and defense."
+  ],
+  "telephone": [
+    "Device with a handset and keypad for voice communication",
+    "Typically rectangular with a cord connecting the handset",
+    "Used for making and receiving phone calls",
+    "Features buttons or a touchscreen for dialing",
+    "Often found in homes, offices, and public spaces"
+  ],
+  "television": [
+    "Rectangular screen with a flat or slightly curved surface",
+    "Displays moving images and sound for entertainment or information",
+    "Typically has a bezel and sits on a stand or is wall-mounted",
+    "Features buttons or remote control for operation",
+    "Commonly found in living rooms, bedrooms, or public spaces"
+  ],
+  "tiger": [
+    "Large feline with orange fur and black stripes",
+    "Carnivorous predator with sharp teeth and claws",
+    "Native to Asian forests and grasslands",
+    "Symbol of strength and power in various cultures",
+    "Solitary animal known for its stealth and agility"
+  ],
+  "tractor": [
+    "Large vehicle with big wheels and a cab",
+    "Used for farming and agricultural tasks",
+    "Typically found in fields or rural environments",
+    "Equipped with attachments for plowing or harvesting",
+    "Symbol of agriculture and rural life"
+  ],
+  "train": [
+    "Long vehicle with multiple connected carriages",
+    "Runs on tracks and used for transporting passengers or goods",
+    "Features windows, doors, and often a locomotive at the front",
+    "Commonly found in urban or rural rail environments",
+    "Symbol of transportation and connectivity"
+  ],
+  "trout": [
+    "Streamlined body with silvery scales",
+    "Freshwater fish commonly found in rivers and lakes",
+    "Recognizable by its speckled pattern and forked tail",
+    "Predatory fish known for its agility and speed",
+    "Important species for recreational fishing"
+  ],
+  "tulip": [
+    "Brightly colored, cup-shaped flowers with smooth petals",
+    "Long, slender green stems and lance-shaped leaves",
+    "Commonly found in gardens and symbolize spring",
+    "Petals often arranged in a symmetrical pattern",
+    "Associated with beauty and elegance in floral arrangements"
+  ],
+  "turtle": [
+    "Reptile with a hard shell and flippers",
+    "Aquatic creature often found in oceans",
+    "Slow-moving animal with a protective carapace",
+    "Symbol of longevity and endurance",
+    "Distinctive beak-like mouth and scaled skin"
+  ],
+  "wardrobe": [
+    "Tall, rectangular furniture with doors for storing clothes",
+    "Typically made of wood or metal with shelves and hanging space",
+    "Often found in bedrooms for organizing garments",
+    "Features handles or knobs for opening and closing",
+    "Symbolizes organization and personal storage"
+  ],
+  "whale": [
+    "Large marine mammal with a streamlined body",
+    "Prominent dorsal fin and flippers",
+    "Smooth, rubbery skin with varying patterns",
+    "Inhabits oceans and migrates long distances",
+    "Symbol of oceanic majesty and conservation efforts"
+  ],
+  "willow tree": [
+    "Tall tree with slender, drooping branches",
+    "Long, narrow leaves with a silvery-green hue",
+    "Commonly found near water bodies",
+    "Graceful appearance with a sweeping canopy",
+    "Symbol of flexibility and resilience"
+  ],
+  "wolf": [
+    "Large carnivorous mammal with thick fur",
+    "Pointed ears and bushy tail",
+    "Sharp teeth and strong jaw",
+    "Pack animal known for howling",
+    "Lives in forests and tundras"
+  ],
+  "woman": [
+    "Human adult female with distinct facial features",
+    "Long hair often styled in various ways",
+    "Wears diverse clothing styles and accessories",
+    "Associated with nurturing and caregiving roles",
+    "Often depicted in social or domestic settings"
+  ],
+  "worm": [
+    "Elongated, cylindrical body with segmented appearance",
+    "Smooth, flexible skin often found in soil or water",
+    "Lacks limbs, with a tapered head and tail",
+    "Essential role in soil aeration and nutrient cycling",
+    "Commonly depicted in natural environments like gardens"
+  ]
+}

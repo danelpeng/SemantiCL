@@ -1,0 +1,2781 @@
+{
+  "abbey": [
+    "Gothic or Romanesque architectural style",
+    "Large stone structure with pointed arches",
+    "Religious building often featuring stained glass windows",
+    "Complex facades with intricate carvings",
+    "Historical site often surrounded by gardens or courtyards"
+  ],
+  "airplane_cabin": [
+    "Interior view of an airplane's passenger area",
+    "Rows of seats with overhead compartments",
+    "Narrow aisle flanked by seat rows",
+    "Cabin lighting and safety equipment visible",
+    "Enclosed space with windows along the sides"
+  ],
+  "airport_terminal": [
+    "spacious hallways with seating areas and signage",
+    "large windows overlooking runways and aircraft",
+    "baggage claim areas with conveyor belts",
+    "security checkpoints with metal detectors",
+    "departure and arrival gates with boarding zones"
+  ],
+  "alley": [
+    "narrow passageway between buildings",
+    "often paved with cobblestones or asphalt",
+    "lined with walls, fences, or buildings",
+    "typically found in urban environments",
+    "used for pedestrian or service access"
+  ],
+  "amphitheater": [
+    "Circular or oval open-air venue with tiered seating",
+    "Used for public performances and events",
+    "Central stage area surrounded by ascending rows of seats",
+    "Often made of stone or concrete",
+    "Historically significant as a site for entertainment and gatherings"
+  ],
+  "amusement_arcade": [
+    "Indoor venue with arcade machines and games.",
+    "Brightly lit space with flashing lights and sounds.",
+    "Collection of coin-operated entertainment devices.",
+    "Social gathering place for playing electronic games.",
+    "Colorful environment with interactive gaming experiences."
+  ],
+  "amusement_park": [
+    "Colorful rides and roller coasters",
+    "Lively atmosphere with crowds and vendors",
+    "Brightly lit attractions and games",
+    "Open spaces with themed decorations",
+    "Family-friendly entertainment area"
+  ],
+  "anechoic_chamber": [
+    "Soundproof room with non-reflective surfaces",
+    "Chamber designed to absorb echoes and noise",
+    "Walls lined with foam wedges or pyramids",
+    "Used for acoustic testing and experiments",
+    "Isolated environment for sound analysis"
+  ],
+  "outdoor apartment_building": [
+    "multi-story residential structure",
+    "features balconies and large windows",
+    "located in urban or suburban settings",
+    "constructed with concrete or brick materials",
+    "provides housing for multiple families"
+  ],
+  "indoor apse": [
+    "A semicircular or polygonal recess in a church.",
+    "Typically located at the liturgical east end of a church.",
+    "Often contains the altar and is richly decorated.",
+    "Characterized by vaulted ceilings and ornate architecture.",
+    "Symbolizes sacred space for religious ceremonies."
+  ],
+  "aquarium": [
+    "a glass tank for aquatic life",
+    "contains fish, plants, and water",
+    "artificial underwater environment",
+    "decorative aquatic habitat",
+    "transparent enclosure for marine observation"
+  ],
+  "aqueduct": [
+    "A bridge-like structure for transporting water.",
+    "Typically features arches and elevated channels.",
+    "Constructed from stone, concrete, or brick.",
+    "Historically used in ancient Rome for irrigation.",
+    "Symbolizes engineering and architectural ingenuity."
+  ],
+  "arch": [
+    "Curved structure often made of stone or metal",
+    "Supports weight above doorways or bridges",
+    "Symbol of strength and stability",
+    "Common in historical and architectural sites",
+    "Can be decorative with intricate designs"
+  ],
+  "archive": [
+    "rows of filing cabinets",
+    "shelves filled with documents",
+    "organized storage of records",
+    "quiet environment for research",
+    "systematic arrangement of files"
+  ],
+  "outdoor arrival_gate": [
+    "entrance area for passengers at airports",
+    "features signs and barriers for directing travelers",
+    "often includes seating and information displays",
+    "located outside, typically near terminal buildings",
+    "designed for managing passenger flow and vehicle access"
+  ],
+  "art_gallery": [
+    "Indoor space displaying artworks",
+    "Walls adorned with paintings and sculptures",
+    "Quiet environment for art appreciation",
+    "Exhibits organized in thematic sections",
+    "Lighting focused on enhancing art visibility"
+  ],
+  "art_school": [
+    "building with art studios and classrooms",
+    "creative environment with easels and canvases",
+    "students engaged in drawing and painting",
+    "exhibits of student artwork on walls",
+    "art supplies like brushes and paints scattered"
+  ],
+  "art_studio": [
+    "a room filled with art supplies and easels",
+    "creative workspace with canvases and paint",
+    "studio environment for artists to create",
+    "organized chaos of brushes, paints, and sketches",
+    "space designed for artistic expression and creation"
+  ],
+  "assembly_line": [
+    "industrial setting with conveyor belts and machinery",
+    "workers assembling products in a linear sequence",
+    "mechanized environment with repetitive tasks",
+    "organized layout for efficient manufacturing",
+    "production line with tools and equipment"
+  ],
+  "outdoor athletic_field": [
+    "open grassy area with marked lines",
+    "designed for sports and physical activities",
+    "surrounded by bleachers or seating",
+    "includes goals, nets, or other sports equipment",
+    "often part of a larger recreational complex"
+  ],
+  "public atrium": [
+    "spacious indoor area with high ceilings",
+    "features large windows and natural light",
+    "communal space often found in commercial buildings",
+    "includes seating areas and open walkways",
+    "designed for public gatherings and social interaction"
+  ],
+  "attic": [
+    "A storage space under the roof of a house.",
+    "Often contains exposed beams and sloped ceilings.",
+    "Used for storing old furniture, boxes, and seasonal items.",
+    "Typically dusty with low lighting and small windows.",
+    "Characterized by wooden floors and insulation materials."
+  ],
+  "auditorium": [
+    "Large hall with tiered seating for audiences",
+    "Equipped with a stage for performances or presentations",
+    "Often features acoustic design elements",
+    "Includes lighting and sound systems for events",
+    "Used for gatherings, lectures, or cultural events"
+  ],
+  "auto_factory": [
+    "industrial building with assembly lines",
+    "large machinery and robotic arms",
+    "vehicles in various stages of production",
+    "workers in safety gear operating equipment",
+    "structured environment with conveyor belts"
+  ],
+  "badlands": [
+    "Eroded landscapes with steep slopes and minimal vegetation",
+    "Characterized by rugged terrain and layered sedimentary rock",
+    "Desolate regions with unique geological formations",
+    "Dry, barren areas often found in arid climates",
+    "Distinctive badland topography with sharp ridges and deep gullies"
+  ],
+  "indoor badminton_court": [
+    "rectangular space with badminton nets and lines",
+    "indoor facility with synthetic or wooden flooring",
+    "equipped with badminton posts and shuttlecocks",
+    "enclosed area for playing badminton",
+    "lighting designed for visibility and gameplay"
+  ],
+  "baggage_claim": [
+    "Area where passengers collect checked luggage at airports",
+    "Conveyor belts transporting suitcases and bags",
+    "Crowded space with travelers waiting for luggage",
+    "Signage indicating baggage claim zones",
+    "Luggage carousels surrounded by people"
+  ],
+  "shop bakery": [
+    "Display of assorted breads and pastries",
+    "Interior with shelves and counters",
+    "Warm, inviting atmosphere with baked goods",
+    "Bakery items arranged in glass cases",
+    "Environment for purchasing fresh bakery products"
+  ],
+  "exterior balcony": [
+    "open-air platform with railing",
+    "attached to building exterior",
+    "overlooks outdoor scenery",
+    "often features seating or plants",
+    "provides outdoor relaxation space"
+  ],
+  "interior balcony": [
+    "Elevated platform within a building",
+    "Overlooks interior spaces like a lobby or atrium",
+    "Features railings or balustrades for safety",
+    "Often used for viewing or decorative purposes",
+    "Connected to upper floors or mezzanines"
+  ],
+  "ball_pit": [
+    "A large container filled with colorful plastic balls.",
+    "Play area for children with soft, round balls.",
+    "Enclosed space designed for recreational play.",
+    "Vibrant and multi-colored environment for fun activities.",
+    "Safe and cushioned area often found in indoor playgrounds."
+  ],
+  "ballroom": [
+    "large room with a polished wooden floor",
+    "decorative chandeliers and elegant lighting",
+    "space designed for formal dancing events",
+    "mirrored walls to enhance visual space",
+    "often features a stage or raised platform"
+  ],
+  "bamboo_forest": [
+    "Dense clusters of tall, slender bamboo stalks",
+    "Lush green foliage with a serene atmosphere",
+    "Vertical canes with distinctive nodes and smooth texture",
+    "Natural habitat for diverse wildlife and plant species",
+    "Symbol of strength and flexibility in many cultures"
+  ],
+  "banquet_hall": [
+    "Large room with tables and chairs arranged for dining",
+    "Decorative lighting and elegant decor for events",
+    "Space designed for hosting formal gatherings and celebrations",
+    "Often includes a stage or podium for presentations",
+    "Acoustics optimized for speeches and music performances"
+  ],
+  "bar": [
+    "establishment serving alcoholic beverages",
+    "counter with stools or seating",
+    "social gathering place",
+    "often features dim lighting and music",
+    "shelves displaying bottles and glasses"
+  ],
+  "barn": [
+    "A large, rectangular structure for storing hay and housing livestock.",
+    "Typically made of wood or metal with a peaked roof.",
+    "Located in rural or agricultural settings.",
+    "Serves as a shelter for animals and storage for farm equipment.",
+    "Symbolizes rustic and pastoral life."
+  ],
+  "barndoor": [
+    "Large wooden door used in barns",
+    "Typically features cross-bracing for strength",
+    "Often painted red or natural wood color",
+    "Sliding or hinged mechanism for opening",
+    "Symbolizes rustic or rural architecture"
+  ],
+  "baseball_field": [
+    "Large open grassy area with a diamond-shaped infield",
+    "Surrounded by fences and seating areas for spectators",
+    "Marked with bases and a pitcher's mound",
+    "Used for playing the sport of baseball",
+    "Often features dugouts and scoreboards"
+  ],
+  "basement": [
+    "Underground space beneath a building",
+    "Concrete walls and exposed pipes",
+    "Storage area with dim lighting",
+    "Low ceilings and unfinished floors",
+    "Utility room for heating and electrical systems"
+  ],
+  "basilica": [
+    "Large, ornate religious building with domes or towers",
+    "Often features intricate architectural details and stained glass",
+    "Serves as a place of worship and pilgrimage",
+    "Typically located in historic or urban settings",
+    "Symbolizes spiritual and cultural heritage"
+  ],
+  "outdoor basketball_court": [
+    "open-air sports area with basketball hoops",
+    "rectangular court marked with lines for gameplay",
+    "surrounded by fences or seating areas",
+    "often features a hard surface like asphalt or concrete",
+    "used for recreational and competitive basketball games"
+  ],
+  "bathroom": [
+    "Room with a shower, bathtub, or both",
+    "Contains a sink and toilet fixtures",
+    "Typically tiled surfaces for water resistance",
+    "Used for personal hygiene and grooming",
+    "Often includes mirrors and storage cabinets"
+  ],
+  "batters_box": [
+    "rectangular chalked area on a baseball field",
+    "designated space for the batter near home plate",
+    "surrounded by dirt and grass in a baseball stadium",
+    "marked by lines indicating the batter's position",
+    "key area for batting in baseball games"
+  ],
+  "bayou": [
+    "Wetland area with slow-moving water",
+    "Dense vegetation and cypress trees",
+    "Muddy and swampy environment",
+    "Home to diverse wildlife and aquatic species",
+    "Characterized by moss-draped trees"
+  ],
+  "indoor bazaar": [
+    "A marketplace located indoors with various stalls.",
+    "Vendors selling goods in a covered area.",
+    "Crowded space with diverse products on display.",
+    "Indoor setting with vibrant and colorful stalls.",
+    "Enclosed market area bustling with activity."
+  ],
+  "outdoor bazaar": [
+    "open-air market with stalls and vendors",
+    "colorful displays of goods and crafts",
+    "crowded with shoppers and tourists",
+    "diverse array of products and foods",
+    "lively atmosphere with bargaining and trade"
+  ],
+  "beach": [
+    "sandy shoreline with ocean waves",
+    "sunlit area with umbrellas and towels",
+    "coastal environment with seashells and driftwood",
+    "open space with beachgoers and seagulls",
+    "relaxation and recreation by the sea"
+  ],
+  "beauty_salon": [
+    "interior with styling chairs and mirrors",
+    "hair and beauty treatment equipment",
+    "products like shampoos and cosmetics on display",
+    "bright lighting with modern decor",
+    "space for personal grooming and aesthetics"
+  ],
+  "bedroom": [
+    "A room with a bed, often including nightstands and a wardrobe.",
+    "Space for sleeping and relaxation, typically with soft furnishings.",
+    "Interior environment characterized by a bed, often with personal decor.",
+    "Private area in a home for rest, usually featuring a bed and storage.",
+    "Room designed for sleeping, often with a calming and personal atmosphere."
+  ],
+  "berth": [
+    "A long platform for docking boats or ships.",
+    "Typically found in harbors or marinas.",
+    "Constructed from wood, concrete, or metal.",
+    "Used for loading and unloading passengers or cargo.",
+    "Features mooring posts and safety railings."
+  ],
+  "biology_laboratory": [
+    "Room with lab benches and scientific equipment",
+    "Environment with microscopes, glassware, and specimens",
+    "Space for conducting biological experiments and research",
+    "Area with safety equipment like goggles and lab coats",
+    "Facility for studying living organisms and biological processes"
+  ],
+  "indoor bistro": [
+    "cozy dining area with tables and chairs",
+    "ambient lighting and decorative elements",
+    "indoor space with a casual dining atmosphere",
+    "often features a bar or counter for service",
+    "menu offerings typically include light meals and beverages"
+  ],
+  "boardwalk": [
+    "wooden walkway over sand or water",
+    "elevated path for pedestrians",
+    "often found in coastal areas",
+    "lined with railings or benches",
+    "provides scenic views"
+  ],
+  "boat_deck": [
+    "Open area on a ship for passengers or crew",
+    "Wooden or metal surface with railings and seating",
+    "Located above the waterline, offering views of the sea",
+    "Equipped with nautical equipment like lifebuoys and ropes",
+    "Space for leisure activities and navigation on a vessel"
+  ],
+  "boathouse": [
+    "A structure for storing boats, typically near water.",
+    "Often features a dock or slipway for launching boats.",
+    "Usually constructed with wood or metal, with a peaked roof.",
+    "Located in marinas, lakesides, or riverbanks.",
+    "Serves as a shelter and maintenance area for boats."
+  ],
+  "bookstore": [
+    "Shelves filled with books in various sizes and colors",
+    "Quiet environment with reading areas and checkout counters",
+    "Organized sections for different genres and categories",
+    "Displays of new releases and bestsellers",
+    "A place for purchasing and browsing books"
+  ],
+  "indoor booth": [
+    "Enclosed space with display counters",
+    "Temporary setup for exhibitions or trade shows",
+    "Partitioned area for showcasing products",
+    "Compact structure with promotional materials",
+    "Indoor stall for customer interaction"
+  ],
+  "botanical_garden": [
+    "Lush gardens with diverse plant species.",
+    "Curated landscapes for public enjoyment.",
+    "Pathways winding through themed plant areas.",
+    "Educational displays about plant life.",
+    "Serene environments promoting relaxation and learning."
+  ],
+  "indoor bow_window": [
+    "arched or rectangular window with multiple panes",
+    "protrudes outward from the wall creating a nook",
+    "often features a seating area or decorative ledge",
+    "provides ample natural light to indoor spaces",
+    "associated with cozy and inviting interior settings"
+  ],
+  "outdoor bow_window": [
+    "arched or rectangular window protruding from a building",
+    "typically features multiple panes and decorative elements",
+    "often found in traditional or historic architecture",
+    "provides expansive views and natural light",
+    "associated with elegance and architectural detail"
+  ],
+  "bowling_alley": [
+    "long lanes with polished wooden surfaces",
+    "rows of bowling pins set at the end of lanes",
+    "brightly lit environment with scoring monitors",
+    "colorful bowling balls arranged on racks",
+    "recreational space for bowling games"
+  ],
+  "boxing_ring": [
+    "enclosed space with ropes and padded corners",
+    "arena for boxing matches and training",
+    "features a canvas floor and elevated platform",
+    "surrounded by spectator seating",
+    "symbolizes competition and athleticism"
+  ],
+  "indoor brewery": [
+    "industrial setting with brewing equipment",
+    "large metal tanks and pipes",
+    "barrels and fermentation vessels",
+    "controlled environment for beer production",
+    "workspace with brewing tools and ingredients"
+  ],
+  "bridge": [
+    "Structure spanning a physical obstacle.",
+    "Connects two separate points over water or land.",
+    "Typically made of materials like steel, concrete, or wood.",
+    "Features arches, beams, or cables for support.",
+    "Symbolizes connection and transition."
+  ],
+  "building_facade": [
+    "Exterior view of a building's front side",
+    "Features windows, doors, and architectural details",
+    "Often includes decorative elements like columns or moldings",
+    "Represents the public face and style of a building",
+    "Varies in material, color, and design based on architectural style"
+  ],
+  "bullring": [
+    "Circular arena for bullfighting events",
+    "Enclosed structure with tiered seating",
+    "Central sandy area surrounded by barriers",
+    "Traditional venue for cultural spectacles",
+    "Architectural feature in Spanish-speaking regions"
+  ],
+  "burial_chamber": [
+    "underground chamber for burial",
+    "stone walls with ancient carvings",
+    "sarcophagus or coffin present",
+    "dimly lit with a solemn atmosphere",
+    "historical or archaeological significance"
+  ],
+  "bus_interior": [
+    "rows of seats inside a public transport vehicle",
+    "handrails and overhead compartments for passenger use",
+    "windows lining the sides with views of city streets",
+    "aisle running down the center for passenger movement",
+    "interior lighting and signage for passenger information"
+  ],
+  "butchers_shop": [
+    "A retail space selling meat products.",
+    "Displays cuts of meat and butcher tools.",
+    "Refrigerated sections for meat preservation.",
+    "Often features a counter for customer service.",
+    "Associated with cleanliness and hygiene."
+  ],
+  "butte": [
+    "Steep, isolated hill with flat top",
+    "Surrounded by flat terrain or valleys",
+    "Often found in arid or semi-arid regions",
+    "Erosion-resistant rock formations",
+    "Distinctive geological landmark"
+  ],
+  "outdoor cabin": [
+    "Small wooden structure in a natural setting",
+    "Rustic shelter often found in forests or mountains",
+    "Simple building with a pitched roof and log walls",
+    "Cozy retreat for outdoor activities",
+    "Typically surrounded by trees or wilderness"
+  ],
+  "cafeteria": [
+    "Indoor dining area with tables and chairs",
+    "Food service counters and trays",
+    "Busy environment with people eating",
+    "Large space with multiple seating arrangements",
+    "Often found in schools, workplaces, or public buildings"
+  ],
+  "campsite": [
+    "Open area with tents and campfires",
+    "Outdoor setting with camping gear",
+    "Natural environment with temporary shelters",
+    "Recreational site for camping activities",
+    "Wooded area with picnic tables and tents"
+  ],
+  "campus": [
+    "open space with academic buildings",
+    "landscaped areas with pathways and benches",
+    "students and faculty walking or gathering",
+    "educational environment with green spaces",
+    "architectural structures like libraries and lecture halls"
+  ],
+  "natural canal": [
+    "Waterway formed naturally by geological processes",
+    "Flowing water surrounded by natural vegetation",
+    "Irregular banks with diverse plant life",
+    "Habitat for aquatic and terrestrial wildlife",
+    "Part of a natural landscape with water flow"
+  ],
+  "urban canal": [
+    "Waterway running through a city environment",
+    "Lined with concrete or brick embankments",
+    "Often features bridges and adjacent urban architecture",
+    "Used for transportation and drainage in urban areas",
+    "Reflects city lights and structures on its surface"
+  ],
+  "candy_store": [
+    "A retail space filled with shelves of colorful candies.",
+    "Displays a variety of sweets in jars and containers.",
+    "Brightly lit interior with candy-themed decorations.",
+    "Counters with scales for weighing bulk candy purchases.",
+    "Aromatic environment with sugary scents and vibrant colors."
+  ],
+  "canyon": [
+    "Deep, narrow valley with steep sides",
+    "Formed by river erosion over time",
+    "Rocky terrain with layered strata",
+    "Often found in arid or semi-arid regions",
+    "Dramatic landscapes with towering cliffs"
+  ],
+  "backseat car_interior": [
+    "interior view of a car's rear seating area",
+    "upholstered seats with seatbelts in a vehicle",
+    "view from inside a car looking towards the back",
+    "features rear windows and headrests",
+    "passenger seating area behind the driver"
+  ],
+  "frontseat car_interior": [
+    "view from the front seat of a vehicle",
+    "dashboard and steering wheel visible",
+    "interior perspective facing the windshield",
+    "passenger and driver seating area",
+    "controls and instrumentation panel"
+  ],
+  "carrousel": [
+    "A rotating amusement ride with seats for passengers.",
+    "Circular platform with decorative horses or animals.",
+    "Often found in amusement parks or fairs.",
+    "Features music and lights for entertainment.",
+    "Symbolizes nostalgia and childhood fun."
+  ],
+  "indoor casino": [
+    "Rows of slot machines and gaming tables",
+    "Bright lights and vibrant colors",
+    "Crowded space with people gambling",
+    "Chandeliers and luxurious decor",
+    "Chips, cards, and dice on tables"
+  ],
+  "castle": [
+    "Large fortified structure with towers and battlements",
+    "Medieval stone building often surrounded by a moat",
+    "Symbol of defense and nobility in historical contexts",
+    "Typically located on elevated ground for strategic advantage",
+    "Features thick walls and narrow windows for protection"
+  ],
+  "catacomb": [
+    "underground burial chamber",
+    "network of tunnels and rooms",
+    "stone walls with carved niches",
+    "historical and archaeological significance",
+    "dimly lit and enclosed spaces"
+  ],
+  "indoor cathedral": [
+    "Gothic arches and stained glass windows",
+    "Vaulted ceilings with ornate decorations",
+    "Rows of pews facing an altar",
+    "Quiet, reverent atmosphere",
+    "Symbolic space for worship and reflection"
+  ],
+  "outdoor cathedral": [
+    "Gothic architecture with pointed arches",
+    "Large stone structure with spires",
+    "Religious building often with stained glass",
+    "Public space surrounded by gardens or plazas",
+    "Symbol of historical and cultural significance"
+  ],
+  "indoor cavern": [
+    "subterranean chamber with natural rock formations",
+    "dimly lit space with stalactites and stalagmites",
+    "enclosed underground area with rugged textures",
+    "natural cavernous environment often found indoors",
+    "rocky interior space resembling a cave"
+  ],
+  "cemetery": [
+    "Rows of gravestones in a landscaped area",
+    "Tombstones and memorials marking burial sites",
+    "Quiet, solemn environment with pathways and trees",
+    "Symbolic place for mourning and remembrance",
+    "Manicured lawns interspersed with headstones"
+  ],
+  "chalet": [
+    "A wooden house typically found in alpine regions.",
+    "Features a sloping roof to manage snow accumulation.",
+    "Often surrounded by mountainous or forested landscapes.",
+    "Characterized by rustic architecture and cozy interiors.",
+    "Serves as a seasonal retreat or vacation home."
+  ],
+  "cheese_factory": [
+    "Industrial facility for cheese production",
+    "Large vats and machinery for processing milk",
+    "Storage areas with shelves of aging cheese",
+    "Workers in protective clothing handling cheese",
+    "Distinct smell of dairy and fermentation"
+  ],
+  "chemistry_lab": [
+    "room with lab benches and chemical apparatus",
+    "shelves with glassware and chemical bottles",
+    "safety equipment like goggles and lab coats",
+    "scientific instruments for experiments",
+    "environment for conducting chemical research"
+  ],
+  "indoor chicken_coop": [
+    "Enclosed space for housing chickens indoors",
+    "Wooden or metal structure with nesting boxes",
+    "Contains perches and feeding areas for poultry",
+    "Controlled environment for raising chickens",
+    "Often features wire mesh for ventilation"
+  ],
+  "outdoor chicken_coop": [
+    "Enclosed structure for housing chickens outdoors",
+    "Wooden or wire mesh construction with nesting areas",
+    "Provides shelter and protection for poultry",
+    "Often found in rural or farm environments",
+    "Includes features like roosting bars and feeding stations"
+  ],
+  "childs_room": [
+    "A room filled with toys and children's furniture.",
+    "Brightly colored walls and playful decorations.",
+    "A space designed for play, learning, and rest.",
+    "Contains items like a crib, small bed, or play area.",
+    "Often includes educational posters and storybooks."
+  ],
+  "indoor church": [
+    "vaulted ceilings with stained glass windows",
+    "rows of pews facing an altar",
+    "religious symbols and iconography",
+    "dim lighting with candlelit ambiance",
+    "large open space with echoing acoustics"
+  ],
+  "outdoor church": [
+    "Architectural structure with a steeple or bell tower",
+    "Place of worship often surrounded by open landscapes",
+    "Features stained glass windows and large wooden doors",
+    "Symbolic site for religious gatherings and ceremonies",
+    "Stone or brick facade with cross motifs"
+  ],
+  "classroom": [
+    "Rows of desks and chairs in an organized layout",
+    "Whiteboard or blackboard at the front of the room",
+    "Educational environment with learning materials",
+    "Classroom supplies like books and stationery",
+    "Space designed for teaching and learning activities"
+  ],
+  "clean_room": [
+    "a tidy and organized living space",
+    "minimal clutter with clean surfaces",
+    "furniture arranged neatly",
+    "bright and well-maintained environment",
+    "free of visible dirt or disarray"
+  ],
+  "cliff": [
+    "Steep rock face often found by the sea or mountains.",
+    "Vertical or near-vertical natural rock formation.",
+    "Erosion-shaped geological feature with rugged texture.",
+    "Prominent landscape element in coastal or mountainous areas.",
+    "Symbol of danger and adventure due to its height and steepness."
+  ],
+  "indoor cloister": [
+    "arched passageway with columns",
+    "enclosed walkway with vaulted ceilings",
+    "historical architectural feature indoors",
+    "stone or brick corridor with arches",
+    "tranquil indoor space with repetitive arches"
+  ],
+  "closet": [
+    "Enclosed space for storing clothes and accessories.",
+    "Typically features shelves, rods, and drawers.",
+    "Often found in bedrooms or dressing rooms.",
+    "May have sliding or hinged doors.",
+    "Organizational space for personal belongings."
+  ],
+  "clothing_store": [
+    "interior with racks of clothing",
+    "mannequins displaying outfits",
+    "checkout counter with cash register",
+    "organized shelves with folded garments",
+    "brightly lit retail environment"
+  ],
+  "coast": [
+    "sandy shoreline meeting the ocean",
+    "waves crashing onto a beach",
+    "transition zone between land and sea",
+    "coastal vegetation and dunes",
+    "horizon line where water meets sky"
+  ],
+  "cockpit": [
+    "Enclosed space with control panels and instruments",
+    "Pilot seating area in an aircraft",
+    "Array of gauges, switches, and displays",
+    "Central command area for aircraft navigation",
+    "High-tech environment with a panoramic view"
+  ],
+  "coffee_shop": [
+    "Indoor space with tables and chairs for socializing",
+    "Counter area for ordering coffee and snacks",
+    "Decorated with warm lighting and cozy ambiance",
+    "Often features a menu board displaying drink options",
+    "Gathering place for work, study, or leisure"
+  ],
+  "computer_room": [
+    "Room filled with computers and desks",
+    "Monitors, keyboards, and cables are prominent",
+    "Often includes chairs and office furniture",
+    "Environment for digital work and learning",
+    "Typically found in offices or educational institutions"
+  ],
+  "conference_center": [
+    "large indoor space with seating and presentation equipment",
+    "designed for hosting meetings, seminars, and events",
+    "features stages, podiums, and audiovisual systems",
+    "often includes breakout rooms and networking areas",
+    "characterized by professional and formal atmosphere"
+  ],
+  "conference_room": [
+    "A room equipped with tables and chairs for meetings.",
+    "Features a large table, often with a projector or screen.",
+    "Designed for group discussions and presentations.",
+    "Typically includes whiteboards or digital displays.",
+    "Often found in office buildings or conference centers."
+  ],
+  "construction_site": [
+    "Area with cranes, scaffolding, and building materials",
+    "Workers in hard hats and safety gear",
+    "Unfinished structures and heavy machinery",
+    "Dusty environment with construction noise",
+    "Temporary fences and warning signs"
+  ],
+  "control_room": [
+    "room filled with control panels and monitors",
+    "centralized hub for monitoring and managing systems",
+    "environment with complex electronic equipment and displays",
+    "space designed for operational oversight and decision-making",
+    "area with interconnected screens and control interfaces"
+  ],
+  "outdoor control_tower": [
+    "Tall structure with a panoramic view for air traffic control",
+    "Cylindrical or rectangular building with large windows",
+    "Located near airports for managing aircraft movements",
+    "Equipped with antennas and communication devices",
+    "Symbol of aviation safety and coordination"
+  ],
+  "corn_field": [
+    "Expansive rows of tall green stalks with tassels",
+    "Golden ears of corn nestled among broad leaves",
+    "Agricultural landscape with symmetrical planting patterns",
+    "Rustling leaves and swaying stalks in the breeze",
+    "Harvest-ready fields with ripe corn cobs"
+  ],
+  "corral": [
+    "Enclosed area for livestock",
+    "Fenced structure in rural settings",
+    "Wooden or metal barriers forming a pen",
+    "Used for containing animals like horses or cattle",
+    "Open-air enclosure with gates"
+  ],
+  "corridor": [
+    "Long, narrow passageway connecting rooms.",
+    "Enclosed space with walls and a ceiling.",
+    "Typically features doors leading to other areas.",
+    "Often found in buildings, facilitating movement.",
+    "May include lighting fixtures and flooring."
+  ],
+  "cottage_garden": [
+    "A garden with a mix of flowers, herbs, and vegetables.",
+    "Informal and densely planted with colorful blooms.",
+    "Features winding paths and rustic elements.",
+    "Often includes a variety of textures and plant heights.",
+    "Symbolizes charm and natural beauty in a residential setting."
+  ],
+  "courthouse": [
+    "Large building with columns and a dome",
+    "Symbol of justice and governance",
+    "Often located in city centers",
+    "Features courtrooms and legal offices",
+    "Architectural style varies from classical to modern"
+  ],
+  "courtroom": [
+    "A formal room with a judge's bench and seating for a jury.",
+    "Features wooden furnishings and legal insignia.",
+    "Often includes a witness stand and legal documents.",
+    "Used for legal proceedings and trials.",
+    "Symbolizes justice and legal authority."
+  ],
+  "courtyard": [
+    "Open space surrounded by buildings or walls",
+    "Paved or grassy area often found in schools or complexes",
+    "Outdoor area used for gatherings and relaxation",
+    "Enclosed outdoor space with a central focus",
+    "Transitional space between indoors and outdoors"
+  ],
+  "exterior covered_bridge": [
+    "wooden structure spanning a waterway",
+    "enclosed bridge with a roof and walls",
+    "historic crossing often found in rural areas",
+    "sheltered passageway for pedestrians and vehicles",
+    "picturesque architectural feature in scenic landscapes"
+  ],
+  "creek": [
+    "A small, narrow stream of water flowing through a natural landscape.",
+    "Typically found in wooded or rural areas, often with rocky or uneven banks.",
+    "Characterized by clear, flowing water and surrounded by vegetation.",
+    "Provides a habitat for aquatic plants and animals.",
+    "Symbolizes tranquility and the natural flow of life."
+  ],
+  "crevasse": [
+    "Deep crack in a glacier or ice sheet",
+    "Narrow, steep-walled fissure in ice",
+    "Hazardous gap formed by glacial movement",
+    "Often hidden by snow bridges",
+    "Occurs in polar and mountainous regions"
+  ],
+  "crosswalk": [
+    "Painted white lines on a road surface",
+    "Designated pedestrian crossing area",
+    "Typically found at intersections or near traffic lights",
+    "Provides safe passage for pedestrians",
+    "Symbolizes pedestrian right-of-way"
+  ],
+  "office cubicle": [
+    "Partitioned workspace with desks and computers",
+    "Enclosed area with office furniture and equipment",
+    "Structured environment for individual work tasks",
+    "Personalized space with office supplies and documents",
+    "Functional area for professional activities"
+  ],
+  "dam": [
+    "Large structure blocking water flow",
+    "Concrete or earthen barrier in rivers",
+    "Creates reservoirs for water storage",
+    "Used for hydroelectric power generation",
+    "Controls flooding and water levels"
+  ],
+  "delicatessen": [
+    "a shop selling fine foods and gourmet items",
+    "displays of meats, cheeses, and specialty products",
+    "shelves stocked with imported and artisanal goods",
+    "a counter with cured meats and cheeses",
+    "an environment with a focus on high-quality culinary products"
+  ],
+  "dentists_office": [
+    "Room with dental chairs and equipment",
+    "Bright lighting and sterile environment",
+    "Dental tools like drills and mirrors",
+    "Patient chair with overhead light",
+    "Clinical setting for oral health care"
+  ],
+  "sand desert": [
+    "Expansive stretches of sand with minimal vegetation",
+    "Undulating dunes shaped by wind patterns",
+    "Arid environment with extreme temperatures",
+    "Sparse landscape often featuring mirages",
+    "Vast, open terrain with a golden hue"
+  ],
+  "vegetation desert": [
+    "Sparse vegetation in arid landscapes",
+    "Cacti and shrubs scattered across sand",
+    "Drought-resistant plants in dry terrain",
+    "Minimal greenery amidst desert sands",
+    "Adapted flora in harsh, sunlit environments"
+  ],
+  "indoor diner": [
+    "restaurant interior with tables and chairs",
+    "cozy atmosphere with dim lighting",
+    "patrons dining and socializing",
+    "decorative elements like paintings or plants",
+    "waitstaff serving food and drinks"
+  ],
+  "outdoor diner": [
+    "people dining at tables outdoors",
+    "tables with umbrellas on a patio",
+    "meals served in an open-air setting",
+    "restaurant seating on a sidewalk",
+    "alfresco dining experience"
+  ],
+  "home dinette": [
+    "A small dining area within a home.",
+    "Includes a table and chairs for meals.",
+    "Often located near the kitchen or living room.",
+    "Designed for intimate family gatherings.",
+    "Typically features cozy and functional decor."
+  ],
+  "vehicle dinette": [
+    "Interior of a vehicle with dining setup",
+    "Car or RV equipped with a small dining area",
+    "Compact dining space inside a vehicle",
+    "Vehicle cabin featuring a table and seating",
+    "Mobile dining arrangement within a vehicle"
+  ],
+  "dining_car": [
+    "railway car designed for serving meals",
+    "features dining tables and seating",
+    "interior resembles a restaurant",
+    "often part of a passenger train",
+    "provides food and beverage service"
+  ],
+  "dining_room": [
+    "A room with a table and chairs for eating meals.",
+    "Typically features a dining table, chairs, and sometimes a sideboard.",
+    "Often located near the kitchen and used for family gatherings.",
+    "May include decorative elements like tablecloths, centerpieces, or artwork.",
+    "Designed for social interaction and sharing meals."
+  ],
+  "discotheque": [
+    "vibrant lighting with colorful strobe effects",
+    "crowded dance floor with energetic movement",
+    "loud music with rhythmic beats",
+    "DJ booth with turntables and sound equipment",
+    "social gathering space for nightlife entertainment"
+  ],
+  "dock": [
+    "Wooden or concrete platform extending into water",
+    "Used for mooring boats and ships",
+    "Located at harbors or waterfronts",
+    "Features pilings and cleats for securing vessels",
+    "Facilitates loading and unloading of cargo"
+  ],
+  "outdoor doorway": [
+    "entrance to a building from the outside",
+    "transition space between exterior and interior",
+    "framed opening often with a door",
+    "architectural feature providing access",
+    "boundary between public and private spaces"
+  ],
+  "dorm_room": [
+    "a small, personal living space with a bed and study area",
+    "features desks, chairs, and storage for student use",
+    "often includes shared amenities like a mini-fridge or microwave",
+    "decorated with posters and personal items for comfort",
+    "typically found within a college or university residence hall"
+  ],
+  "driveway": [
+    "paved path for vehicle access to a garage or house",
+    "typically made of concrete, asphalt, or gravel",
+    "located adjacent to residential or commercial buildings",
+    "often bordered by grass, plants, or fencing",
+    "used for parking or maneuvering vehicles"
+  ],
+  "outdoor driving_range": [
+    "Open grassy area with marked targets and tees",
+    "Golfers practicing swings with clubs and balls",
+    "Wide, unobstructed space often with nets or fences",
+    "Equipment includes golf balls, clubs, and tees",
+    "Typically located outdoors with clear visibility"
+  ],
+  "drugstore": [
+    "retail store selling pharmaceuticals and health products",
+    "shelves stocked with medicine, cosmetics, and personal care items",
+    "brightly lit interior with signage for different product categories",
+    "cash registers at the front for customer checkout",
+    "often includes a pharmacy counter for prescription services"
+  ],
+  "electrical_substation": [
+    "Complex network of transformers and power lines.",
+    "Fenced area with high-voltage equipment.",
+    "Critical infrastructure for electricity distribution.",
+    "Outdoor facility with metal towers and insulators.",
+    "Strategic node in the power grid system."
+  ],
+  "door elevator": [
+    "Metallic doors with vertical grooves and a control panel.",
+    "Sliding doors found in building lobbies or hallways.",
+    "Access point to vertical transportation systems.",
+    "Often accompanied by floor indicators and call buttons.",
+    "Typically located in commercial or residential buildings."
+  ],
+  "interior elevator": [
+    "Enclosed vertical space with doors and control panel",
+    "Metallic walls with buttons and floor indicators",
+    "Transport system within buildings for moving between floors",
+    "Compact cabin with safety features and lighting",
+    "Functional space for vertical movement in structures"
+  ],
+  "elevator_shaft": [
+    "Vertical passage for elevator movement",
+    "Enclosed space with metal tracks and cables",
+    "Typically found in multi-story buildings",
+    "Facilitates vertical transportation",
+    "Concrete or metal-lined interior"
+  ],
+  "engine_room": [
+    "A room housing machinery for power generation or propulsion.",
+    "Contains engines, control panels, and mechanical equipment.",
+    "Characterized by metallic surfaces and complex piping systems.",
+    "Often found in ships, factories, or industrial facilities.",
+    "Typically noisy with a functional and utilitarian design."
+  ],
+  "indoor escalator": [
+    "Moving staircase found inside buildings for transporting people between floors",
+    "Metallic steps with handrails, typically located in malls or airports",
+    "Automated transport system facilitating indoor vertical movement",
+    "Commonly features a continuous loop of steps and a motorized mechanism",
+    "Enclosed or open environment with artificial lighting and signage"
+  ],
+  "excavation": [
+    "Construction site with digging equipment",
+    "Earth-moving machinery in action",
+    "Large pits or trenches being dug",
+    "Heavy machinery like excavators and bulldozers",
+    "Land alteration for construction or mining"
+  ],
+  "indoor factory": [
+    "industrial machinery and equipment indoors",
+    "assembly lines and production areas",
+    "metallic structures and conveyor belts",
+    "workers operating machines in a factory setting",
+    "spacious interiors with organized workstations"
+  ],
+  "fairway": [
+    "open grassy area on a golf course",
+    "smooth, well-maintained turf",
+    "lined with trees or sand traps",
+    "designed for long golf shots",
+    "part of a golf course layout"
+  ],
+  "fastfood_restaurant": [
+    "interior with bright, colorful decor and seating areas",
+    "counter service with menu displays and food preparation area",
+    "presence of fast food items like burgers, fries, and soft drinks",
+    "often features drive-thru lanes for quick service",
+    "casual dining environment with disposable packaging"
+  ],
+  "cultivated field": [
+    "Expansive plots of land with regular patterns",
+    "Rows of crops or plants in orderly lines",
+    "Tilled soil with visible furrows and ridges",
+    "Agricultural landscape with clear demarcations",
+    "Fields prepared for planting or harvesting"
+  ],
+  "wild field": [
+    "expansive open grassland",
+    "natural landscape with wild vegetation",
+    "unfenced area with diverse plant life",
+    "habitat for various wildlife species",
+    "untamed terrain with no human structures"
+  ],
+  "fire_escape": [
+    "Metal staircase attached to building exterior",
+    "Emergency exit route for fire safety",
+    "Series of platforms and ladders",
+    "Typically found in urban environments",
+    "Often painted in bright colors for visibility"
+  ],
+  "fire_station": [
+    "Building with red fire trucks and equipment",
+    "Garage bays for emergency vehicles",
+    "Symbol of safety and emergency response",
+    "Often features a tall tower or pole for quick access",
+    "Located in urban or suburban areas"
+  ],
+  "indoor firing_range": [
+    "enclosed space with shooting targets",
+    "firearms and safety equipment present",
+    "soundproof walls and bulletproof barriers",
+    "designated lanes for shooting practice",
+    "controlled environment for firearm training"
+  ],
+  "fishpond": [
+    "A body of water designed for breeding and raising fish.",
+    "Surrounded by vegetation and often includes aquatic plants.",
+    "Man-made or natural pond used for aquaculture.",
+    "Typically shallow with a muddy or sandy bottom.",
+    "Habitat for various fish species and aquatic life."
+  ],
+  "indoor florist_shop": [
+    "arrangement of flowers and plants indoors",
+    "shelves and displays with floral arrangements",
+    "vibrant colors and fragrant scents",
+    "tools and materials for floral design",
+    "retail space specializing in flowers and bouquets"
+  ],
+  "food_court": [
+    "Indoor area with multiple food vendors.",
+    "Seating area surrounded by various eateries.",
+    "Bustling environment with diverse cuisine options.",
+    "Centralized dining space in shopping centers.",
+    "Social hub for eating and gathering."
+  ],
+  "broadleaf forest": [
+    "Dense canopy of broad, flat leaves",
+    "Diverse tree species with wide leaves",
+    "Rich undergrowth and layered vegetation",
+    "Habitat for numerous wildlife species",
+    "Deciduous or evergreen with seasonal changes"
+  ],
+  "needleleaf forest": [
+    "Dense forest with tall, narrow coniferous trees",
+    "Evergreen trees with needle-like leaves",
+    "Cold climate forest with high canopy cover",
+    "Habitat for diverse wildlife and rich biodiversity",
+    "Forests primarily composed of pine, spruce, and fir"
+  ],
+  "forest_path": [
+    "A narrow trail through dense woodland.",
+    "Pathway surrounded by tall trees and foliage.",
+    "Dirt or gravel track winding through a forest.",
+    "Shaded route with dappled sunlight filtering through leaves.",
+    "Natural walkway amidst lush greenery."
+  ],
+  "forest_road": [
+    "A narrow path through dense trees.",
+    "Dirt or gravel road surrounded by forest.",
+    "Canopy-covered trail with natural surroundings.",
+    "Winding route amidst woodland scenery.",
+    "Pathway for vehicles or hikers in a wooded area."
+  ],
+  "formal_garden": [
+    "manicured lawns and symmetrical pathways",
+    "decorative flower beds and hedges",
+    "structured layout with fountains or statues",
+    "designed for aesthetic and leisure purposes",
+    "often found in palaces or historic estates"
+  ],
+  "fountain": [
+    "A structure that spouts water into the air.",
+    "Often found in parks or public squares.",
+    "Decorative water feature with flowing water.",
+    "Can be ornate or simple in design.",
+    "Symbolizes life and tranquility."
+  ],
+  "galley": [
+    "a long, narrow ship with sails or oars",
+    "used for trade and warfare in ancient times",
+    "features a flat deck and multiple rows of benches",
+    "often depicted with decorative carvings",
+    "historically significant in maritime history"
+  ],
+  "game_room": [
+    "Room with recreational games and entertainment equipment",
+    "Contains pool tables, arcade machines, or board games",
+    "Space designed for leisure and social interaction",
+    "Often features seating areas and vibrant decor",
+    "Environment for playing and relaxing with friends"
+  ],
+  "indoor garage": [
+    "Enclosed space for vehicle storage",
+    "Concrete floors with parked cars",
+    "Overhead lighting and garage doors",
+    "Tools and equipment along walls",
+    "Sheltered area for vehicle maintenance"
+  ],
+  "garbage_dump": [
+    "Piles of mixed waste materials",
+    "Chaotic arrangement of discarded items",
+    "Outdoor area filled with trash",
+    "Variety of textures and colors from debris",
+    "Unkempt environment with refuse accumulation"
+  ],
+  "gas_station": [
+    "Fuel pumps and service station canopy",
+    "Convenience store and parking area",
+    "Brightly lit at night with signage",
+    "Vehicles refueling at pump stations",
+    "Located along roads or highways"
+  ],
+  "exterior gazebo": [
+    "Open-sided structure with a roof, often octagonal.",
+    "Typically found in gardens or parks for relaxation.",
+    "Constructed from wood or metal, offering shade and shelter.",
+    "Features decorative elements like railings and latticework.",
+    "Serves as a focal point in outdoor settings."
+  ],
+  "indoor general_store": [
+    "shelves stocked with various goods",
+    "cash register at the counter",
+    "small aisles with diverse products",
+    "indoor retail environment",
+    "general merchandise display"
+  ],
+  "outdoor general_store": [
+    "rustic storefront with wooden facade",
+    "display of goods outside under awning",
+    "rural setting with gravel or dirt path",
+    "shelves with assorted merchandise",
+    "community hub for local shopping"
+  ],
+  "gift_shop": [
+    "store filled with various gift items and souvenirs",
+    "shelves displaying decorative and novelty products",
+    "brightly lit space with colorful and themed merchandise",
+    "shop with wrapping paper, cards, and small trinkets",
+    "retail environment focused on gift-giving occasions"
+  ],
+  "golf_course": [
+    "Expansive green fields with short grass",
+    "Marked by sand bunkers and water hazards",
+    "Features a series of holes with flags",
+    "Used for playing the sport of golf",
+    "Surrounded by trees and landscaped areas"
+  ],
+  "indoor greenhouse": [
+    "enclosed space with transparent walls and roof",
+    "controlled environment for plant growth",
+    "shelves or tables with potted plants",
+    "artificial lighting and irrigation systems",
+    "interior setting simulating outdoor conditions"
+  ],
+  "outdoor greenhouse": [
+    "Glass or plastic structures for plant cultivation",
+    "Controlled environment for growing plants outdoors",
+    "Transparent walls and roof for sunlight exposure",
+    "Rows of plants organized within a sheltered space",
+    "Used for agriculture and horticulture purposes"
+  ],
+  "indoor gymnasium": [
+    "large indoor space with sports equipment",
+    "wooden or synthetic flooring for physical activities",
+    "basketball hoops and bleachers present",
+    "designed for sports and fitness exercises",
+    "high ceilings with ample lighting"
+  ],
+  "indoor hangar": [
+    "large enclosed space for aircraft storage",
+    "metallic structure with high ceilings",
+    "spacious interior with aircraft and equipment",
+    "industrial environment with concrete floors",
+    "organized layout for maintenance and storage"
+  ],
+  "outdoor hangar": [
+    "Large open structure for aircraft storage",
+    "Metallic or fabric roof covering a spacious area",
+    "Typically located near airfields or airports",
+    "Designed for protection against weather elements",
+    "Open sides for easy access and maneuverability"
+  ],
+  "harbor": [
+    "A sheltered area for docking ships and boats.",
+    "Typically features piers, docks, and mooring facilities.",
+    "Surrounded by water and often adjacent to coastal cities.",
+    "Functions as a hub for maritime trade and transportation.",
+    "Characterized by the presence of cranes, warehouses, and vessels."
+  ],
+  "hayfield": [
+    "Expansive field covered with cut and dried grass.",
+    "Golden-brown landscape with rows of hay bales.",
+    "Agricultural area used for harvesting hay.",
+    "Open rural environment with a flat terrain.",
+    "Seasonal farmland scene often seen in summer."
+  ],
+  "heliport": [
+    "Open area with a circular landing pad for helicopters",
+    "Marked with an 'H' symbol for helicopter landing",
+    "Surrounded by safety barriers and lighting for visibility",
+    "Located near airports, hospitals, or remote sites",
+    "Designed for vertical takeoff and landing operations"
+  ],
+  "herb_garden": [
+    "A garden area dedicated to growing various herbs.",
+    "Features small, aromatic plants like basil, mint, and rosemary.",
+    "Often includes organized rows or clusters of herb plants.",
+    "Typically found in backyards or community gardens.",
+    "Provides fresh herbs for culinary and medicinal use."
+  ],
+  "highway": [
+    "Paved road designed for high-speed vehicular traffic.",
+    "Multiple lanes with clear lane markings and signage.",
+    "Surrounded by barriers, guardrails, or sound walls.",
+    "Often features overpasses, underpasses, and exits.",
+    "Typically found in rural or urban outskirts."
+  ],
+  "hill": [
+    "elevated landform with a gentle slope",
+    "often covered with grass or sparse vegetation",
+    "typically found in rural or natural settings",
+    "provides panoramic views from the top",
+    "symbolizes tranquility and natural beauty"
+  ],
+  "home_office": [
+    "workspace with a desk and computer",
+    "room with office furniture and equipment",
+    "personalized work area in a home setting",
+    "environment for remote work and productivity",
+    "space combining home comfort with office functionality"
+  ],
+  "hospital": [
+    "Large building with multiple floors and wings",
+    "Equipped with medical facilities and equipment",
+    "Includes emergency room and patient wards",
+    "Staffed by healthcare professionals",
+    "Symbol of healthcare and medical care"
+  ],
+  "hospital_room": [
+    "room with medical equipment and hospital beds",
+    "sterile environment with white walls and floors",
+    "contains patient monitoring devices and IV stands",
+    "designed for patient care and medical procedures",
+    "often features privacy curtains and medical charts"
+  ],
+  "hot_spring": [
+    "Natural geothermal pool with steaming water",
+    "Surrounded by rocks or natural landscape",
+    "Often found in volcanic or tectonic regions",
+    "Used for relaxation and therapeutic purposes",
+    "Water temperature is higher than ambient air"
+  ],
+  "outdoor hot_tub": [
+    "a heated water basin located outdoors",
+    "features jets and seating for relaxation",
+    "often surrounded by decking or natural scenery",
+    "used for leisure and hydrotherapy",
+    "typically circular or rectangular in shape"
+  ],
+  "outdoor hotel": [
+    "open-air accommodation with scenic views",
+    "hotel structures surrounded by natural elements",
+    "outdoor seating and recreational areas",
+    "blend of architecture and landscape",
+    "spaces for relaxation and leisure in nature"
+  ],
+  "hotel_room": [
+    "interior space with bed and furniture",
+    "room designed for temporary accommodation",
+    "includes amenities like a bathroom and TV",
+    "often features neutral decor and lighting",
+    "space for rest and privacy in a hotel"
+  ],
+  "house": [
+    "A building designed for residential living.",
+    "Typically features a roof, walls, windows, and doors.",
+    "Often surrounded by a yard or garden.",
+    "Symbolizes shelter and family life.",
+    "Varies in architectural style and size."
+  ],
+  "outdoor hunting_lodge": [
+    "rustic cabin with hunting decor",
+    "wooden structure in forest setting",
+    "shelter for hunters with camouflage elements",
+    "log cabin with outdoor gear",
+    "remote lodge surrounded by nature"
+  ],
+  "ice_cream_parlor": [
+    "Interior of a shop selling ice cream.",
+    "Counters displaying various ice cream flavors.",
+    "Seating area for customers enjoying ice cream.",
+    "Decorations often include bright colors and ice cream motifs.",
+    "Freezers and display cases filled with ice cream tubs."
+  ],
+  "ice_floe": [
+    "Floating sheet of sea ice",
+    "Flat, irregularly shaped ice mass",
+    "Found in polar and subpolar regions",
+    "White or light blue in color",
+    "Drifts with ocean currents"
+  ],
+  "ice_shelf": [
+    "Large floating mass of ice attached to a coast",
+    "Flat, expansive ice formation over ocean water",
+    "Edge often features steep cliffs or ice walls",
+    "Formed by glaciers extending into the sea",
+    "Important role in regulating ocean currents and climate"
+  ],
+  "indoor ice_skating_rink": [
+    "enclosed space with ice-covered floor",
+    "arena for ice skating activities",
+    "features seating areas and safety barriers",
+    "artificially maintained ice surface",
+    "often includes rental facilities for skates"
+  ],
+  "outdoor ice_skating_rink": [
+    "open area with smooth ice surface",
+    "enclosed by barriers or walls",
+    "used for recreational ice skating",
+    "often located in parks or urban settings",
+    "features skaters and ice maintenance equipment"
+  ],
+  "iceberg": [
+    "Large floating mass of ice in the ocean",
+    "Jagged and irregular shape with a white-blue hue",
+    "Visible portion above water with majority submerged",
+    "Typically found in polar regions or cold seas",
+    "Symbol of environmental and climate change"
+  ],
+  "igloo": [
+    "Dome-shaped snow structure",
+    "Constructed from blocks of ice",
+    "Traditional Inuit dwelling",
+    "Insulated shelter in cold climates",
+    "Symbol of Arctic survival"
+  ],
+  "industrial_area": [
+    "Expansive areas with factories and warehouses",
+    "Characterized by machinery and industrial equipment",
+    "Features large buildings and smokestacks",
+    "Often includes storage yards and transport facilities",
+    "Utilized for manufacturing and production activities"
+  ],
+  "outdoor inn": [
+    "rustic lodging surrounded by nature",
+    "inn with outdoor seating and greenery",
+    "cabin-like structure in a natural setting",
+    "accommodation with open-air amenities",
+    "scenic retreat with outdoor elements"
+  ],
+  "islet": [
+    "Small landmass surrounded by water.",
+    "Often found in lakes or coastal areas.",
+    "Typically features vegetation or rocky terrain.",
+    "Isolated and natural habitat for wildlife.",
+    "Symbolizes solitude and tranquility."
+  ],
+  "indoor jacuzzi": [
+    "A small pool with heated water indoors.",
+    "Surrounded by tiles or wood paneling.",
+    "Often features jets for water massage.",
+    "Located in a bathroom or spa setting.",
+    "Used for relaxation and hydrotherapy."
+  ],
+  "indoor jail": [
+    "barred windows and doors",
+    "metallic cell structures",
+    "concrete walls and floors",
+    "surveillance cameras and security features",
+    "restricted and controlled environment"
+  ],
+  "jail_cell": [
+    "Barred enclosure for confining prisoners",
+    "Metal bars and locked doors in a secure facility",
+    "Small, sparse room with a bed and toilet",
+    "Symbol of incarceration and loss of freedom",
+    "Concrete walls with limited natural light"
+  ],
+  "jewelry_shop": [
+    "Displays of necklaces, rings, and bracelets",
+    "Glass cases showcasing precious items",
+    "Luxurious interior with bright lighting",
+    "Security features like cameras and alarms",
+    "Retail space specializing in fine jewelry"
+  ],
+  "kasbah": [
+    "Traditional North African fortress with high walls",
+    "Made of adobe or mudbrick with a distinct reddish hue",
+    "Features narrow alleys and small windows for defense",
+    "Often located in desert or arid regions",
+    "Symbol of historical and cultural heritage in Morocco"
+  ],
+  "indoor kennel": [
+    "Enclosed space for housing pets indoors",
+    "Wire or plastic structure with a door",
+    "Used for pet containment and safety",
+    "Includes bedding and toys for comfort",
+    "Located in a home or indoor facility"
+  ],
+  "outdoor kennel": [
+    "Fenced enclosure for housing dogs outdoors",
+    "Typically made of metal or wood with a secure gate",
+    "Provides shelter and space for dogs to roam",
+    "Located in yards or gardens, exposed to elements",
+    "Used for containment and safety of pets"
+  ],
+  "kindergarden_classroom": [
+    "room with small desks and chairs",
+    "colorful educational posters on walls",
+    "play area with toys and learning materials",
+    "chalkboard or whiteboard at the front",
+    "organized for young children's activities"
+  ],
+  "kitchen": [
+    "Room for cooking and food preparation",
+    "Contains appliances like stove and refrigerator",
+    "Features countertops and cabinets",
+    "Central area for meal preparation and storage",
+    "Often includes a sink and dining space"
+  ],
+  "kitchenette": [
+    "small kitchen area with basic appliances",
+    "compact cooking and food preparation space",
+    "includes a sink, countertop, and storage cabinets",
+    "often found in studio apartments or offices",
+    "designed for minimal meal preparation"
+  ],
+  "outdoor labyrinth": [
+    "complex network of paths and walls",
+    "designed for outdoor navigation challenges",
+    "often made of hedges, stone, or wood",
+    "symbolizes journey and problem-solving",
+    "typically found in gardens or parks"
+  ],
+  "natural lake": [
+    "Large body of freshwater surrounded by land",
+    "Natural habitat for aquatic plants and animals",
+    "Irregular shoreline with varying depths",
+    "Reflective surface with changing weather patterns",
+    "Often found in valleys or mountainous regions"
+  ],
+  "landfill": [
+    "Piles of discarded waste materials",
+    "Open area filled with trash and debris",
+    "Heaps of garbage in a designated dumping site",
+    "Collection of refuse in a managed environment",
+    "Site for waste disposal and management"
+  ],
+  "landing_deck": [
+    "Flat surface for aircraft takeoff and landing",
+    "Equipped with safety markings and lights",
+    "Located on ships or coastal areas",
+    "Essential for naval aviation operations",
+    "Constructed with durable, non-slip materials"
+  ],
+  "laundromat": [
+    "self-service laundry facility with washing machines and dryers",
+    "rows of coin-operated machines in a public space",
+    "utilitarian environment with folding tables and laundry carts",
+    "place for washing and drying clothes outside the home",
+    "often features bright fluorescent lighting and tiled floors"
+  ],
+  "lecture_room": [
+    "A room with rows of desks and chairs facing a presentation area.",
+    "Equipped with a projector or whiteboard for instructional purposes.",
+    "Designed for educational or training sessions with seating for multiple attendees.",
+    "Often features a podium or lectern for speakers or instructors.",
+    "Typically includes audio-visual equipment for lectures and presentations."
+  ],
+  "indoor library": [
+    "Rows of bookshelves filled with books",
+    "Quiet study area with tables and chairs",
+    "Organized space with categorized sections",
+    "Indoor environment with artificial lighting",
+    "Place for reading and research activities"
+  ],
+  "outdoor library": [
+    "Open-air space with bookshelves and seating.",
+    "Books displayed outdoors for public access.",
+    "Reading area surrounded by natural elements.",
+    "Sheltered book collection in an open environment.",
+    "Public space combining nature and literature."
+  ],
+  "outdoor lido_deck": [
+    "open deck area on a ship",
+    "features sun loungers and umbrellas",
+    "adjacent to swimming pools",
+    "offers panoramic ocean views",
+    "used for relaxation and sunbathing"
+  ],
+  "lift_bridge": [
+    "Movable bridge with sections that lift vertically",
+    "Typically spans over rivers or canals",
+    "Allows passage of tall ships by raising",
+    "Characterized by towers and counterweights",
+    "Often found in industrial or urban settings"
+  ],
+  "lighthouse": [
+    "Tall, slender tower with a light at the top",
+    "Guides ships safely with its rotating beacon",
+    "Typically located on coastlines or islands",
+    "Constructed from stone, metal, or concrete",
+    "Symbol of safety and guidance for mariners"
+  ],
+  "limousine_interior": [
+    "Luxurious seating with leather upholstery and wood trim.",
+    "Spacious interior with advanced entertainment systems.",
+    "Partition separating driver and passenger areas.",
+    "Ambient lighting and climate control features.",
+    "Designed for comfort and privacy during travel."
+  ],
+  "living_room": [
+    "A room in a home designed for relaxation and socializing.",
+    "Contains furniture like sofas, coffee tables, and entertainment units.",
+    "Typically features soft textures such as carpets and cushions.",
+    "Often includes decor elements like paintings, lamps, and curtains.",
+    "Central space for family gatherings and leisure activities."
+  ],
+  "lobby": [
+    "spacious entrance area in a building",
+    "typically features seating and reception desk",
+    "transitional space connecting different areas",
+    "often includes decorative elements and lighting",
+    "serves as a waiting or gathering area"
+  ],
+  "lock_chamber": [
+    "Enclosed space for securing or controlling access",
+    "Metallic chamber with locking mechanism",
+    "Part of a security or containment system",
+    "Features a door or hatch with a lock",
+    "Used for protection or restricted entry"
+  ],
+  "locker_room": [
+    "room with rows of lockers for storing personal items",
+    "features benches and changing areas for privacy",
+    "often found in gyms, schools, and sports facilities",
+    "metallic or wooden lockers with combination or key locks",
+    "utilitarian space designed for personal storage and changing"
+  ],
+  "mansion": [
+    "Large, luxurious residential building",
+    "Often features multiple stories and expansive grounds",
+    "Typically constructed with high-quality materials",
+    "Symbolizes wealth and opulence",
+    "May include amenities like pools and gardens"
+  ],
+  "manufactured_home": [
+    "Prefabricated structure for residential use",
+    "Rectangular shape with metal or vinyl siding",
+    "Elevated on concrete blocks or piers",
+    "Often found in mobile home parks",
+    "Affordable housing option with modular design"
+  ],
+  "indoor market": [
+    "stalls with various goods indoors",
+    "crowded space with vendors and shoppers",
+    "artificial lighting and diverse products",
+    "enclosed area with market stalls",
+    "indoor setting with commercial activity"
+  ],
+  "outdoor market": [
+    "stalls with colorful produce and goods",
+    "vendors selling items in an open-air setting",
+    "crowds browsing and purchasing at market stalls",
+    "canopies and tents providing shade for sellers",
+    "bustling atmosphere with diverse merchandise"
+  ],
+  "marsh": [
+    "wetland area with waterlogged soil",
+    "dense vegetation with reeds and grasses",
+    "habitat for aquatic and semi-aquatic wildlife",
+    "transitional zone between land and water",
+    "saturated ground with standing water"
+  ],
+  "martial_arts_gym": [
+    "spacious room with padded floors and mirrors",
+    "training equipment like punching bags and mats",
+    "people practicing martial arts techniques",
+    "decorated with martial arts memorabilia and posters",
+    "organized layout for safe and effective training"
+  ],
+  "mausoleum": [
+    "A monumental tomb structure, often grand and ornate.",
+    "Typically features domes, columns, and intricate carvings.",
+    "Serves as a burial place for significant individuals.",
+    "Commonly found in historical or sacred sites.",
+    "Symbolizes remembrance and reverence for the deceased."
+  ],
+  "medina": [
+    "A historic urban area with narrow winding streets.",
+    "Features traditional architecture with ornate details.",
+    "Often includes a central marketplace or souk.",
+    "Characterized by dense, labyrinthine layout.",
+    "Cultural and social hub in many Middle Eastern cities."
+  ],
+  "water moat": [
+    "A deep, water-filled trench surrounding a castle or fort.",
+    "Serves as a defensive barrier against invaders.",
+    "Typically circular or rectangular in shape.",
+    "Often features stone or earthen embankments.",
+    "Can be crossed by drawbridges or boats."
+  ],
+  "outdoor monastery": [
+    "Architectural structures with religious significance",
+    "Stone or brick buildings often with courtyards",
+    "Surrounded by natural landscapes or gardens",
+    "Places for meditation and spiritual retreat",
+    "Historic sites with intricate carvings and details"
+  ],
+  "indoor mosque": [
+    "Interior view of a mosque with prayer rugs and arches",
+    "Ornate Islamic architecture with domes and minarets",
+    "Quiet, sacred space for worship and reflection",
+    "Decorative calligraphy and geometric patterns",
+    "Large open area with mihrab indicating direction of Mecca"
+  ],
+  "outdoor mosque": [
+    "Architectural structure with domes and minarets",
+    "Place of worship in an open-air setting",
+    "Features intricate geometric patterns and calligraphy",
+    "Surrounded by courtyards or gardens",
+    "Symbolic site for community gatherings and prayers"
+  ],
+  "motel": [
+    "Single-story building with exterior corridors",
+    "Neon signs often advertising vacancies",
+    "Parking lot directly in front of rooms",
+    "Budget accommodation for travelers",
+    "Typically located near highways or major roads"
+  ],
+  "mountain": [
+    "Elevated landforms with rugged terrain",
+    "Peaks and valleys often covered in snow",
+    "Rocky surfaces with sparse vegetation",
+    "Natural barriers influencing weather patterns",
+    "Symbolic of strength and permanence"
+  ],
+  "mountain_snowy": [
+    "snow-covered mountain peaks",
+    "rugged terrain with white snow",
+    "alpine environment with icy slopes",
+    "elevated landscape blanketed in snow",
+    "cold, wintry mountainous scene"
+  ],
+  "indoor movie_theater": [
+    "rows of cushioned seats facing a large screen",
+    "dim lighting with ambient sound system",
+    "projector booth at the back of the room",
+    "popcorn and concession stands in the lobby",
+    "curtains or drapes framing the screen"
+  ],
+  "indoor museum": [
+    "interior space with art exhibits",
+    "rooms with historical artifacts",
+    "galleries displaying sculptures and paintings",
+    "well-lit halls with informational plaques",
+    "quiet environment for cultural appreciation"
+  ],
+  "music_store": [
+    "store with musical instruments and equipment",
+    "displays guitars, pianos, and drums",
+    "shelves lined with sheet music and accessories",
+    "soundproof rooms for instrument testing",
+    "posters of famous musicians and bands"
+  ],
+  "music_studio": [
+    "room equipped with musical instruments and recording equipment",
+    "soundproofed environment for music production",
+    "mixing consoles and audio monitors present",
+    "acoustic panels lining the walls",
+    "creative space for composing and recording music"
+  ],
+  "outdoor nuclear_power_plant": [
+    "Large industrial structures with cooling towers",
+    "Complex of reactors and containment buildings",
+    "High-security facility with restricted access",
+    "Produces electricity through nuclear fission",
+    "Located in remote or isolated areas"
+  ],
+  "nursery": [
+    "A room designed for the care of young children.",
+    "Contains cribs, toys, and child-friendly furniture.",
+    "Brightly colored walls and soft flooring.",
+    "Safe environment with child-proofed features.",
+    "Often includes educational and playful elements."
+  ],
+  "oast_house": [
+    "Traditional building for drying hops",
+    "Conical roof with a cowl for ventilation",
+    "Brick or timber structure in rural settings",
+    "Associated with brewing and agriculture",
+    "Distinctive silhouette in the English countryside"
+  ],
+  "outdoor observatory": [
+    "Elevated platform for astronomical observation",
+    "Equipped with telescopes and viewing instruments",
+    "Open-air structure often with a dome or canopy",
+    "Located in remote or elevated areas for clear skies",
+    "Facilitates study of celestial bodies and phenomena"
+  ],
+  "ocean": [
+    "vast body of saltwater",
+    "waves and tides with rhythmic motion",
+    "home to diverse marine life",
+    "infinite horizon meeting the sky",
+    "symbol of mystery and exploration"
+  ],
+  "office": [
+    "workspace with desks and computers",
+    "environment for professional tasks",
+    "contains office furniture and equipment",
+    "organized space for business activities",
+    "setting for meetings and administrative work"
+  ],
+  "office_building": [
+    "Tall structure with multiple floors and windows",
+    "Typically found in urban environments",
+    "Designed for commercial and business activities",
+    "Rectangular shape with glass and steel materials",
+    "Symbol of corporate and economic activity"
+  ],
+  "outdoor oil_refinery": [
+    "industrial complex with large storage tanks and pipes",
+    "network of metal structures and chimneys emitting smoke",
+    "processing facility for crude oil with sprawling infrastructure",
+    "expansive outdoor area with machinery and pipelines",
+    "energy production site with towering distillation columns"
+  ],
+  "oilrig": [
+    "Tall metal structure used for extracting oil from beneath the sea or ground",
+    "Complex network of pipes and platforms often located offshore",
+    "Industrial facility with cranes, derricks, and helipads",
+    "Operates in harsh marine environments, often surrounded by ocean",
+    "Symbol of energy production and industrial engineering"
+  ],
+  "operating_room": [
+    "A sterile environment with medical equipment and surgical tools.",
+    "Bright lighting and clean surfaces for surgical procedures.",
+    "Presence of operating tables, monitors, and anesthesia machines.",
+    "Medical staff in scrubs and masks performing surgeries.",
+    "Critical care setting for patient surgeries and operations."
+  ],
+  "orchard": [
+    "Rows of fruit-bearing trees or shrubs",
+    "Cultivated area for growing fruit",
+    "Regularly spaced trees in a field",
+    "Managed landscape for agricultural production",
+    "Trees arranged in a grid pattern"
+  ],
+  "outdoor outhouse": [
+    "Small standalone structure for sanitation",
+    "Typically found in rural or camping areas",
+    "Simple wooden or metal construction",
+    "Contains a basic toilet facility",
+    "Often lacks plumbing or electricity"
+  ],
+  "pagoda": [
+    "Tiered tower with multiple eaves",
+    "Traditional East Asian architecture",
+    "Symbol of religious or cultural significance",
+    "Constructed primarily from wood or stone",
+    "Often found in temple complexes or gardens"
+  ],
+  "palace": [
+    "A grand and ornate building often serving as a royal residence.",
+    "Features elaborate architecture with towers, domes, and expansive gardens.",
+    "Symbolizes power, wealth, and historical significance.",
+    "Typically surrounded by high walls and intricate gates.",
+    "Interior includes opulent halls, lavish decorations, and art collections."
+  ],
+  "pantry": [
+    "A storage area for food and kitchen supplies.",
+    "Shelves filled with canned goods and dry ingredients.",
+    "An enclosed space often adjacent to the kitchen.",
+    "Organized arrangement of jars, boxes, and containers.",
+    "A functional space for storing non-perishable items."
+  ],
+  "park": [
+    "open green space with trees and paths",
+    "recreational area for public use",
+    "benches and playgrounds often present",
+    "natural scenery with grass and flowers",
+    "urban oasis for relaxation and leisure"
+  ],
+  "indoor parking_garage": [
+    "enclosed space with multiple parked vehicles",
+    "concrete floors and pillars with dim lighting",
+    "designated parking spots with painted lines",
+    "multi-level structure for vehicle storage",
+    "utilitarian space for temporary vehicle shelter"
+  ],
+  "outdoor parking_garage": [
+    "multi-level structure for vehicle storage",
+    "concrete floors with marked parking spaces",
+    "open sides for ventilation and natural light",
+    "designed for efficient vehicle organization",
+    "often located near urban centers or commercial areas"
+  ],
+  "parking_lot": [
+    "Open area designated for vehicle parking",
+    "Marked spaces for orderly vehicle arrangement",
+    "Typically paved with lines and signage",
+    "Located near buildings or urban areas",
+    "Facilitates temporary vehicle storage"
+  ],
+  "parlor": [
+    "a room for receiving guests with comfortable seating",
+    "features elegant furniture and decor",
+    "often includes a fireplace and soft lighting",
+    "used for social gatherings and relaxation",
+    "characterized by a warm and inviting atmosphere"
+  ],
+  "pasture": [
+    "Open grassy field for grazing animals",
+    "Expansive landscape with few trees",
+    "Flat terrain often enclosed by fences",
+    "Area for livestock feeding and roaming",
+    "Natural setting with grass and wildflowers"
+  ],
+  "patio": [
+    "Outdoor space adjacent to a building",
+    "Furnished area with seating and tables",
+    "Often features pavers, tiles, or decking",
+    "Used for relaxation and social gatherings",
+    "Surrounded by plants or garden elements"
+  ],
+  "pavilion": [
+    "Open-sided structure with a roof, often in gardens or parks",
+    "Typically features columns or supports, providing shade and shelter",
+    "Commonly used for relaxation, gatherings, or events",
+    "May have decorative elements and is often surrounded by nature",
+    "Symbolizes leisure and communal space in outdoor settings"
+  ],
+  "pharmacy": [
+    "Retail space selling medications and health products",
+    "Shelves stocked with prescription and over-the-counter drugs",
+    "Interior with a counter for pharmacist consultations",
+    "Brightly lit environment with health-related signage",
+    "Essential service for dispensing medical prescriptions"
+  ],
+  "phone_booth": [
+    "Enclosed structure with a phone inside.",
+    "Typically found in urban or public spaces.",
+    "Often features glass panels and a door.",
+    "Used for making private phone calls.",
+    "Symbolic of communication and nostalgia."
+  ],
+  "physics_laboratory": [
+    "Room filled with scientific instruments and apparatus.",
+    "Workbenches with physics experiments and equipment.",
+    "Shelves stocked with lab supplies and textbooks.",
+    "Safety equipment like goggles and lab coats present.",
+    "Environment for conducting physics experiments and research."
+  ],
+  "picnic_area": [
+    "Open area with tables and benches for outdoor dining",
+    "Grassy or wooded setting with picnic facilities",
+    "Designated space for recreational eating and gatherings",
+    "Often includes amenities like grills and trash bins",
+    "Commonly found in parks and nature reserves"
+  ],
+  "indoor pilothouse": [
+    "Enclosed space with navigation equipment.",
+    "Control room for ship steering.",
+    "Contains steering wheel and navigation screens.",
+    "Windows for visibility and monitoring.",
+    "Central hub for maritime operations."
+  ],
+  "outdoor planetarium": [
+    "Open-air structure with a dome for stargazing.",
+    "Features telescopes and seating for astronomical observation.",
+    "Often located in parks or natural settings.",
+    "Designed for educational and recreational astronomy.",
+    "Combines architectural design with celestial viewing."
+  ],
+  "playground": [
+    "Outdoor area with play equipment",
+    "Features swings, slides, and climbing structures",
+    "Designed for children's recreation and play",
+    "Often found in parks or schoolyards",
+    "Surfaces may include grass, sand, or rubber mats"
+  ],
+  "playroom": [
+    "room filled with toys and play equipment",
+    "colorful environment designed for children's activities",
+    "space with educational and recreational items",
+    "area featuring play mats, slides, and toy storage",
+    "child-friendly room with interactive and safe furnishings"
+  ],
+  "plaza": [
+    "Open public square in urban areas",
+    "Surrounded by buildings and pathways",
+    "Central gathering place for social activities",
+    "Features benches, fountains, or statues",
+    "Paved surface with pedestrian access"
+  ],
+  "indoor podium": [
+    "elevated platform for speakers indoors",
+    "often found in conference rooms or lecture halls",
+    "typically made of wood or metal",
+    "used for public speaking or presentations",
+    "may include a microphone and lectern"
+  ],
+  "outdoor podium": [
+    "elevated platform in an outdoor setting",
+    "used for speeches or presentations",
+    "often surrounded by an audience",
+    "typically features a microphone and lectern",
+    "associated with public events or ceremonies"
+  ],
+  "pond": [
+    "A small body of still water surrounded by land.",
+    "Often found in gardens, parks, or natural landscapes.",
+    "Home to aquatic plants and wildlife like frogs and ducks.",
+    "Reflective surface that mirrors the sky and surroundings.",
+    "Symbolic of tranquility and natural beauty."
+  ],
+  "establishment poolroom": [
+    "Indoor space with billiard tables and cues",
+    "Social venue for playing pool and billiards",
+    "Dimly lit room with green felt-covered tables",
+    "Recreational area featuring pool games",
+    "Gathering place for billiard enthusiasts"
+  ],
+  "home poolroom": [
+    "room with a billiard table",
+    "indoor recreational space",
+    "features cues and pool balls",
+    "often includes bar or seating area",
+    "designed for leisure and games"
+  ],
+  "outdoor power_plant": [
+    "Complex structures with towering chimneys and cooling towers.",
+    "Industrial facility generating electricity from various energy sources.",
+    "Network of pipes, turbines, and transformers in a large outdoor area.",
+    "Characterized by high-voltage power lines and large machinery.",
+    "Symbolizes industrialization and energy production."
+  ],
+  "promenade_deck": [
+    "Open deck area on a ship for walking and leisure.",
+    "Features railings, benches, and ocean views.",
+    "Located on passenger ships, often with wooden flooring.",
+    "Offers panoramic views and fresh sea air.",
+    "Space for relaxation and social activities on a cruise."
+  ],
+  "indoor pub": [
+    "dimly lit space with wooden furniture",
+    "bar counter with stools and taps",
+    "social gathering area with music and drinks",
+    "decorative lighting and wall art",
+    "indoor setting with tables and chairs"
+  ],
+  "pulpit": [
+    "Elevated platform for speakers in religious settings",
+    "Often made of wood with decorative carvings",
+    "Central feature in churches for delivering sermons",
+    "May include a lectern or reading stand",
+    "Symbolizes authority and communication in worship spaces"
+  ],
+  "putting_green": [
+    "smooth, closely-mown grass surface",
+    "part of a golf course for putting",
+    "often circular or oval-shaped",
+    "features a hole with a flagstick",
+    "designed for precision and accuracy"
+  ],
+  "racecourse": [
+    "An oval or circular track for horse racing.",
+    "Surrounded by spectator stands and betting facilities.",
+    "Often features a grassy or dirt surface.",
+    "Equipped with starting gates and finish lines.",
+    "Hosts competitive equestrian events and gatherings."
+  ],
+  "raceway": [
+    "A paved track designed for motor racing.",
+    "Features sharp turns and long straight sections.",
+    "Surrounded by barriers and grandstands.",
+    "Marked with lanes and starting grids.",
+    "Used for competitive racing events."
+  ],
+  "raft": [
+    "flat, buoyant structure for water travel",
+    "typically made of logs or inflatable materials",
+    "used for transportation or recreation on water",
+    "often found in rivers, lakes, or coastal areas",
+    "symbolizes adventure and survival"
+  ],
+  "railroad_track": [
+    "Parallel steel rails on wooden or concrete ties",
+    "Pathway for trains, often extending into the distance",
+    "Located in outdoor environments, sometimes surrounded by nature",
+    "Symbolizes travel, connection, and industrial progress",
+    "Features gravel ballast for stability and drainage"
+  ],
+  "rainforest": [
+    "Dense canopy with diverse plant species",
+    "High humidity and frequent rainfall",
+    "Rich biodiversity with unique wildlife",
+    "Lush green foliage and towering trees",
+    "Vital ecosystem for carbon storage"
+  ],
+  "reception": [
+    "area with a front desk for greeting visitors",
+    "often includes seating and informational signage",
+    "typically found in hotels, offices, or hospitals",
+    "designed for check-in and visitor assistance",
+    "centralized location for guest services and inquiries"
+  ],
+  "recreation_room": [
+    "a room designed for leisure activities and relaxation",
+    "features comfortable seating and entertainment equipment",
+    "often includes games, televisions, and recreational items",
+    "typically found in homes or community centers",
+    "a space for social gatherings and informal interactions"
+  ],
+  "residential_neighborhood": [
+    "Cluster of houses with streets and yards",
+    "Suburban area with residential buildings",
+    "Neighborhood with lawns and driveways",
+    "Community layout with roads and homes",
+    "Residential zone with family dwellings"
+  ],
+  "restaurant": [
+    "Indoor space with tables and chairs for dining",
+    "Commercial establishment serving food and drinks",
+    "Atmosphere often includes ambient lighting and decor",
+    "Staffed by waiters and chefs for customer service",
+    "Menus displayed for food and beverage selection"
+  ],
+  "restaurant_kitchen": [
+    "Commercial kitchen with industrial appliances",
+    "Food preparation area with stainless steel surfaces",
+    "Organized space with cooking utensils and equipment",
+    "High-traffic area for chefs and kitchen staff",
+    "Environment focused on meal production and efficiency"
+  ],
+  "restaurant_patio": [
+    "Outdoor dining area with tables and chairs",
+    "Open-air space often with umbrellas or awnings",
+    "Social gathering spot for meals and drinks",
+    "Decorated with plants and ambient lighting",
+    "Adjacent to a restaurant, offering al fresco dining"
+  ],
+  "rice_paddy": [
+    "Flooded fields with young rice plants.",
+    "Terraced landscapes in rural areas.",
+    "Green, lush fields with water channels.",
+    "Agricultural land for rice cultivation.",
+    "Symbol of sustenance and rural life."
+  ],
+  "riding_arena": [
+    "Enclosed area for horse riding and training.",
+    "Sand or dirt surface with barriers or fences.",
+    "Often features jumps or dressage markers.",
+    "Used for equestrian sports and competitions.",
+    "Typically located in rural or suburban settings."
+  ],
+  "river": [
+    "Flowing body of water in a natural landscape",
+    "Characterized by banks and a current",
+    "Connects lakes, seas, or oceans",
+    "Often surrounded by vegetation and wildlife",
+    "Symbolizes life and movement"
+  ],
+  "rock_arch": [
+    "Natural rock formation with an arch shape",
+    "Erosion-formed structure often found in deserts or coastal areas",
+    "Curved rock bridge created by wind or water erosion",
+    "Iconic geological feature symbolizing natural beauty",
+    "Stone archway often seen in national parks and nature reserves"
+  ],
+  "rope_bridge": [
+    "Suspended structure made of intertwined ropes.",
+    "Connects two points over a gap or river.",
+    "Often found in natural or rugged environments.",
+    "Characterized by a flexible and swaying motion.",
+    "Used for pedestrian crossing in remote areas."
+  ],
+  "ruin": [
+    "Ancient stone structures with weathered surfaces",
+    "Crumbling walls and arches in a desolate landscape",
+    "Historic remnants often overgrown with vegetation",
+    "Decayed architecture symbolizing past civilizations",
+    "Eroded facades with exposed brick or stone"
+  ],
+  "runway": [
+    "long, flat surface for aircraft takeoff and landing",
+    "marked with lines and lights for navigation",
+    "often surrounded by airport infrastructure",
+    "typically made of asphalt or concrete",
+    "associated with aviation and transportation"
+  ],
+  "sandbar": [
+    "narrow strip of sand in a body of water",
+    "formed by sediment deposition",
+    "visible during low tide",
+    "often found in rivers or coastal areas",
+    "can serve as a habitat for wildlife"
+  ],
+  "sandbox": [
+    "Enclosed area filled with sand for play",
+    "Often found in playgrounds or backyards",
+    "Surrounded by a low barrier or border",
+    "Used for children's recreational activities",
+    "Typically features toys like buckets and shovels"
+  ],
+  "sauna": [
+    "Wood-paneled room with benches",
+    "High heat and humidity environment",
+    "Used for relaxation and sweating",
+    "Often includes a heater or stove",
+    "Commonly found in spas and gyms"
+  ],
+  "schoolhouse": [
+    "A building typically used for educational purposes.",
+    "Features a bell tower or steeple often seen in rural settings.",
+    "Rectangular structure with multiple windows and a central entrance.",
+    "Symbolizes learning and community gathering.",
+    "Often surrounded by a playground or open field."
+  ],
+  "sea_cliff": [
+    "Steep rock face overlooking the sea",
+    "Eroded coastal landform with vertical drop",
+    "Natural boundary between land and ocean",
+    "Habitat for seabirds and marine life",
+    "Scenic viewpoint with rugged terrain"
+  ],
+  "server_room": [
+    "Rows of server racks with blinking lights",
+    "Climate-controlled environment with cooling systems",
+    "Tangled network cables and organized wiring",
+    "High-security area for data storage and processing",
+    "Monitors and control panels for system management"
+  ],
+  "shed": [
+    "A small, simple structure typically used for storage.",
+    "Often made of wood or metal with a peaked roof.",
+    "Located in gardens or backyards, separate from the main house.",
+    "Used to store tools, equipment, or gardening supplies.",
+    "May have a door and small windows, with a rustic appearance."
+  ],
+  "shoe_shop": [
+    "Retail space displaying various types of footwear.",
+    "Shelves and racks filled with shoes of different styles and sizes.",
+    "Commercial environment with a focus on selling shoes.",
+    "Interior often includes mirrors and seating for trying on shoes.",
+    "Storefronts featuring shoe advertisements and promotions."
+  ],
+  "shopfront": [
+    "Facade of a commercial establishment",
+    "Display windows showcasing products",
+    "Entrance with signage and branding",
+    "Street-level view of retail space",
+    "Public-facing exterior of a store"
+  ],
+  "indoor shopping_mall": [
+    "large enclosed space with multiple retail stores",
+    "brightly lit corridors with decorative elements",
+    "central atrium with escalators and seating areas",
+    "variety of shops and kiosks under one roof",
+    "social and commercial hub with diverse amenities"
+  ],
+  "shower": [
+    "An enclosed space with a water spray for bathing.",
+    "Typically features a showerhead, faucet, and drain.",
+    "Often found in bathrooms, characterized by tiled walls.",
+    "Used for personal hygiene and relaxation.",
+    "Can include glass doors or curtains for privacy."
+  ],
+  "skatepark": [
+    "Open area with ramps and rails for skateboarding",
+    "Concrete structures designed for performing tricks",
+    "Youth-oriented recreational space with graffiti art",
+    "Outdoor venue for skateboarding and BMX activities",
+    "Urban environment with bowls, half-pipes, and ledges"
+  ],
+  "ski_lodge": [
+    "Wooden structure with peaked roofs in snowy mountains",
+    "Cozy retreat for skiers with fireplaces and large windows",
+    "Located near ski slopes, often surrounded by pine trees",
+    "Features rustic decor with ski equipment storage areas",
+    "Offers warm shelter and amenities for winter sports enthusiasts"
+  ],
+  "ski_resort": [
+    "Snow-covered slopes with ski tracks.",
+    "Chairlifts and gondolas transporting skiers.",
+    "Alpine lodges and warming huts.",
+    "Skiers and snowboarders in winter gear.",
+    "Mountainous terrain with ski trails."
+  ],
+  "ski_slope": [
+    "snow-covered downhill path for skiing",
+    "marked trail with ski tracks and safety nets",
+    "open outdoor area with varying slopes and inclines",
+    "often surrounded by trees or mountainous terrain",
+    "used for recreational and competitive skiing activities"
+  ],
+  "sky": [
+    "Expansive blue or gray expanse above the earth.",
+    "Backdrop for weather phenomena like clouds and rainbows.",
+    "Dynamic and ever-changing with time of day and weather.",
+    "Symbol of openness, freedom, and infinity.",
+    "Often features gradients from horizon to zenith."
+  ],
+  "skyscraper": [
+    "Tall, multi-story building often found in urban areas",
+    "Constructed with steel and glass, featuring a sleek, modern design",
+    "Symbol of economic power and architectural advancement",
+    "Dominates city skylines with its towering height",
+    "Used primarily for offices, residential spaces, or commercial purposes"
+  ],
+  "slum": [
+    "Densely packed informal housing",
+    "Irregular structures with makeshift materials",
+    "Crowded urban area with limited infrastructure",
+    "Visible signs of poverty and resource scarcity",
+    "Chaotic layout with narrow pathways"
+  ],
+  "snowfield": [
+    "Expansive white landscape covered in snow",
+    "Flat or gently rolling terrain blanketed by snow",
+    "Cold and barren environment with minimal vegetation",
+    "Reflective surface creating a bright and serene scene",
+    "Snow-covered field often found in polar or mountainous regions"
+  ],
+  "squash_court": [
+    "indoor sports facility with a rectangular court",
+    "enclosed space with high walls for ball rebound",
+    "smooth wooden or synthetic flooring",
+    "used for playing squash with rackets and balls",
+    "often features a glass back wall for spectator viewing"
+  ],
+  "stable": [
+    "A building where horses are housed and cared for.",
+    "Typically features stalls, hay storage, and tack rooms.",
+    "Constructed from wood or metal with a gabled roof.",
+    "Often found in rural or equestrian environments.",
+    "Symbolizes equestrian culture and horse management."
+  ],
+  "baseball stadium": [
+    "Open-air venue with tiered seating",
+    "Large field with bases and pitcher's mound",
+    "Surrounded by spectator stands and scoreboards",
+    "Home to baseball games and events",
+    "Often features grass or artificial turf"
+  ],
+  "football stadium": [
+    "large open-air venue with tiered seating",
+    "grass or artificial turf field for sports events",
+    "surrounded by stands and often equipped with floodlights",
+    "hosts football matches and large-scale events",
+    "symbol of community and sports culture"
+  ],
+  "indoor stage": [
+    "A raised platform within an enclosed space for performances.",
+    "Equipped with lighting, sound systems, and seating arrangements.",
+    "Typically found in theaters, concert halls, or auditoriums.",
+    "Designed for hosting plays, concerts, and other live events.",
+    "Features curtains, backdrops, and stage props for performances."
+  ],
+  "staircase": [
+    "A series of steps for ascending or descending levels.",
+    "Typically found indoors or outdoors connecting different floors.",
+    "Constructed from materials like wood, metal, or concrete.",
+    "Features handrails for safety and support.",
+    "Symbolizes progress or transition in abstract contexts."
+  ],
+  "street": [
+    "Urban environment with roads and sidewalks",
+    "Lined with buildings and streetlights",
+    "Paved surfaces with traffic signs and vehicles",
+    "Pedestrian pathways and crosswalks",
+    "Public space for transportation and movement"
+  ],
+  "subway_interior": [
+    "Rows of seats and handrails inside a subway car",
+    "Metallic surfaces with advertisements and lighting",
+    "Enclosed space with sliding doors and windows",
+    "Public transportation environment with passengers",
+    "Linear arrangement of seating and standing areas"
+  ],
+  "platform subway_station": [
+    "underground transit area with platforms and tracks",
+    "waiting area for passengers with benches and signage",
+    "enclosed space with tiled floors and fluorescent lighting",
+    "access points to trains via stairs or elevators",
+    "public transportation hub with safety barriers and announcements"
+  ],
+  "supermarket": [
+    "A large indoor space with aisles and shelves stocked with goods.",
+    "Environment typically featuring shopping carts and checkout counters.",
+    "Brightly lit area with diverse products ranging from groceries to household items.",
+    "Public space designed for purchasing a wide variety of consumer goods.",
+    "Organized sections for different product categories like produce, dairy, and bakery."
+  ],
+  "sushi_bar": [
+    "Interior of a restaurant serving sushi",
+    "Wooden bar counter with sushi chefs",
+    "Display of fresh seafood and sushi rolls",
+    "Minimalist decor with Japanese elements",
+    "Customers seated at a sushi bar"
+  ],
+  "swamp": [
+    "Wetland area with saturated soil and standing water",
+    "Dense vegetation with mosses, reeds, and water-loving plants",
+    "Habitat for diverse wildlife including amphibians and birds",
+    "Muddy terrain with slow-moving or stagnant water",
+    "Transitional zone between land and aquatic ecosystems"
+  ],
+  "indoor swimming_pool": [
+    "enclosed area with a large water-filled basin",
+    "tiles and lanes for swimming activities",
+    "indoor facility with controlled lighting and temperature",
+    "often features diving boards and poolside seating",
+    "used for recreational and competitive swimming"
+  ],
+  "outdoor swimming_pool": [
+    "rectangular or irregular water-filled area",
+    "surrounded by deck or patio",
+    "used for swimming and leisure",
+    "often features lounge chairs and umbrellas",
+    "located in open-air environments"
+  ],
+  "indoor synagogue": [
+    "A sacred space with rows of seating and a central bimah.",
+    "Features ornate decorations and religious symbols.",
+    "Contains an ark for storing Torah scrolls.",
+    "Characterized by stained glass windows and menorahs.",
+    "Used for Jewish worship and community gatherings."
+  ],
+  "outdoor synagogue": [
+    "Open-air religious gathering space",
+    "Features benches or seating arrangements",
+    "Often includes a central platform or podium",
+    "Surrounded by natural elements like trees or gardens",
+    "Used for community worship and ceremonies"
+  ],
+  "television_studio": [
+    "Room equipped with cameras and lighting for broadcasting.",
+    "Control panels and monitors for live production.",
+    "Backdrop and set design for television programs.",
+    "Microphones and audio equipment for sound recording.",
+    "Hosts and crew working in a professional media environment."
+  ],
+  "east_asia temple": [
+    "Traditional architecture with curved roofs",
+    "Ornate carvings and vibrant colors",
+    "Surrounded by gardens or natural landscapes",
+    "Symbolic structures for religious practices",
+    "Pagodas or tiered towers often present"
+  ],
+  "south_asia temple": [
+    "Intricate carvings and ornate architecture",
+    "Tiered roofs and towering spires",
+    "Sacred spaces for religious ceremonies",
+    "Stone or brick structures with detailed reliefs",
+    "Cultural symbols of spirituality and tradition"
+  ],
+  "indoor tennis_court": [
+    "enclosed space with a net dividing the court",
+    "green or blue surface with white boundary lines",
+    "indoor facility with artificial lighting",
+    "designed for playing tennis matches",
+    "often features seating for spectators"
+  ],
+  "outdoor tennis_court": [
+    "rectangular area with marked lines and a net",
+    "surrounded by fences or walls",
+    "surface may be grass, clay, or hard court",
+    "used for playing tennis",
+    "often located in parks or sports complexes"
+  ],
+  "outdoor tent": [
+    "Portable shelter with a peaked or dome shape",
+    "Constructed from fabric and supported by poles",
+    "Used for camping or outdoor events",
+    "Typically set up in natural environments",
+    "Provides temporary protection from weather elements"
+  ],
+  "indoor_procenium theater": [
+    "stage with a large arch framing the performance area",
+    "auditorium seating facing a central stage",
+    "ornate architectural details and decorative elements",
+    "indoor venue designed for theatrical performances",
+    "lighting and sound equipment for live shows"
+  ],
+  "indoor_seats theater": [
+    "rows of cushioned seats in a theater setting",
+    "seating arrangement facing a stage or screen",
+    "indoor environment with dim lighting and aisles",
+    "seats designed for audience comfort during performances",
+    "often includes armrests and cup holders"
+  ],
+  "thriftshop": [
+    "A store selling second-hand items.",
+    "Displays a variety of used clothing and goods.",
+    "Often cluttered with eclectic merchandise.",
+    "Features vintage and retro items.",
+    "Environment with a mix of old and new products."
+  ],
+  "throne_room": [
+    "ornate room with a regal chair",
+    "lavish decor with royal insignia",
+    "central throne surrounded by opulence",
+    "grand hall with ceremonial seating",
+    "symbol of power and authority"
+  ],
+  "ticket_booth": [
+    "Small structure with a window for selling tickets",
+    "Often found at entrances of events or amusement parks",
+    "Typically features signage indicating ticket prices",
+    "May include a counter and cash register inside",
+    "Serves as a point of transaction for event entry"
+  ],
+  "toll_plaza": [
+    "A structure with multiple lanes for vehicles.",
+    "Equipped with booths for toll collection.",
+    "Located on highways or expressways.",
+    "Features barriers and signage for traffic control.",
+    "Serves as a checkpoint for road toll payment."
+  ],
+  "topiary_garden": [
+    "manicured garden with sculpted shrubs",
+    "decorative hedges in geometric shapes",
+    "artistic arrangement of trimmed bushes",
+    "landscape featuring shaped greenery",
+    "garden with ornamental plant sculptures"
+  ],
+  "tower": [
+    "Tall structure often used for observation or communication.",
+    "Typically features a narrow, vertical design.",
+    "Commonly found in urban or rural landscapes.",
+    "May include elements like antennas or lookout platforms.",
+    "Symbolizes strength and connectivity."
+  ],
+  "toyshop": [
+    "store filled with toys and games",
+    "colorful shelves displaying various toys",
+    "child-friendly environment with playful decor",
+    "organized sections for different toy categories",
+    "brightly lit space with playful atmosphere"
+  ],
+  "outdoor track": [
+    "oval or circular path for running or walking",
+    "surrounded by grassy fields or stadium seating",
+    "marked lanes for organized athletic events",
+    "surface made of rubber or synthetic material",
+    "used for track and field sports and training"
+  ],
+  "train_railway": [
+    "Railway tracks with trains",
+    "Metal tracks and wooden sleepers",
+    "Transport vehicles on rail lines",
+    "Locomotive engines and carriages",
+    "Public transportation infrastructure"
+  ],
+  "platform train_station": [
+    "open area with train tracks and platforms",
+    "waiting area for passengers at a train station",
+    "features benches, signage, and overhead shelters",
+    "often bustling with commuters and travelers",
+    "connects different train routes and destinations"
+  ],
+  "tree_farm": [
+    "Rows of evenly spaced trees cultivated for commercial purposes",
+    "Man-made environment with systematic tree planting",
+    "Trees arranged in a grid pattern for efficient harvesting",
+    "Land area dedicated to growing trees for timber or other products",
+    "Organized plantation with uniform tree species"
+  ],
+  "tree_house": [
+    "elevated wooden structure among trees",
+    "playful hideaway with ladder access",
+    "rustic shelter nestled in branches",
+    "childhood retreat with a view",
+    "nature-integrated elevated dwelling"
+  ],
+  "trench": [
+    "narrow, elongated excavation in the ground",
+    "used for military defense and protection",
+    "often lined with sandbags or reinforced walls",
+    "typically found in battlefields or construction sites",
+    "associated with World War I warfare"
+  ],
+  "coral_reef underwater": [
+    "vibrant marine ecosystem with diverse marine life",
+    "complex structures of calcium carbonate formed by corals",
+    "colorful underwater habitat teeming with fish and invertebrates",
+    "fragile marine environment sensitive to climate change",
+    "natural underwater landscape providing shelter and food"
+  ],
+  "utility_room": [
+    "Room for laundry and cleaning supplies",
+    "Contains washing machines and dryers",
+    "Often includes storage shelves and cabinets",
+    "Space for utility tasks and equipment",
+    "Typically found in basements or garages"
+  ],
+  "valley": [
+    "Low-lying area between hills or mountains",
+    "Often contains a river or stream",
+    "Characterized by lush vegetation",
+    "Typically wide and open landscape",
+    "Can symbolize tranquility and isolation"
+  ],
+  "van_interior": [
+    "seating area inside a van",
+    "dashboard with steering wheel and controls",
+    "upholstered seats and interior lighting",
+    "confined space with windows and storage compartments",
+    "designed for passenger comfort and utility"
+  ],
+  "vegetable_garden": [
+    "An area with rows of various vegetables growing.",
+    "Includes plants like tomatoes, carrots, and lettuce.",
+    "Characterized by soil beds and gardening tools.",
+    "Often found in backyards or community plots.",
+    "Represents self-sustainability and fresh produce."
+  ],
+  "veranda": [
+    "An outdoor platform attached to a building.",
+    "Covered area with railing, often overlooking a garden.",
+    "Open-air extension used for relaxation or social gatherings.",
+    "Typically features seating and decorative plants.",
+    "Transitional space between indoors and outdoors."
+  ],
+  "veterinarians_office": [
+    "interior with examination tables and medical equipment",
+    "animal care setting with pet-related posters and charts",
+    "waiting area with seating and pet-friendly decor",
+    "clinical environment with veterinary tools and supplies",
+    "reception area for scheduling appointments and consultations"
+  ],
+  "viaduct": [
+    "Elevated structure supporting a roadway or railway.",
+    "Series of arches or spans over a valley or road.",
+    "Typically constructed from concrete or steel.",
+    "Connects two points over obstacles like water or terrain.",
+    "Symbolizes connectivity and engineering prowess."
+  ],
+  "videostore": [
+    "rows of shelves filled with DVDs and VHS tapes",
+    "checkout counter with cash register and promotional posters",
+    "bright fluorescent lighting and colorful movie posters",
+    "organized sections for different movie genres",
+    "nostalgic atmosphere reminiscent of 1990s entertainment"
+  ],
+  "village": [
+    "Cluster of rural homes and buildings",
+    "Surrounded by fields or natural landscapes",
+    "Central communal spaces like a square or market",
+    "Traditional architecture with local materials",
+    "Small population with a close-knit community"
+  ],
+  "vineyard": [
+    "Rows of grapevines in a cultivated field",
+    "Trellises supporting grape plants",
+    "Grapevines arranged in parallel lines",
+    "Agricultural landscape for wine production",
+    "Green foliage with clusters of grapes"
+  ],
+  "volcano": [
+    "Mountainous structure with a crater at the summit",
+    "Erupts with lava, ash, and gases",
+    "Often surrounded by rugged terrain and sparse vegetation",
+    "Symbol of natural power and destruction",
+    "Conical shape with a central vent"
+  ],
+  "indoor volleyball_court": [
+    "indoor sports facility with a net and court lines",
+    "wooden flooring with boundary markings",
+    "high ceiling with bright lighting",
+    "net divides the court into two halves",
+    "used for team sports and competitions"
+  ],
+  "outdoor volleyball_court": [
+    "rectangular sand or grass area with a net in the center",
+    "marked boundaries and a central dividing line",
+    "used for playing volleyball outdoors",
+    "surrounded by open space or seating areas",
+    "features posts and a high net for gameplay"
+  ],
+  "waiting_room": [
+    "area with seating for patients or clients",
+    "often includes magazines and informational brochures",
+    "typically found in hospitals, clinics, or offices",
+    "designed for temporary occupancy and waiting",
+    "may feature a reception desk or check-in counter"
+  ],
+  "indoor warehouse": [
+    "Large open space with high ceilings and shelves",
+    "Organized rows of goods and storage containers",
+    "Industrial environment with concrete floors and metal racks",
+    "Functional area for storage and distribution",
+    "Artificial lighting and minimal natural elements"
+  ],
+  "water_tower": [
+    "Tall cylindrical structure for water storage",
+    "Elevated tank often found in rural areas",
+    "Metal or concrete tower with a large reservoir",
+    "Essential for water distribution in communities",
+    "Iconic silhouette against the skyline"
+  ],
+  "block waterfall": [
+    "cascading water over geometric stone structures",
+    "man-made waterfall with block-like formations",
+    "water flowing over stacked rectangular blocks",
+    "artificial waterfall in an urban or garden setting",
+    "water descending over a series of stone blocks"
+  ],
+  "fan waterfall": [
+    "A cascading water feature with a wide, fan-like spread.",
+    "Waterfall with a broad, semicircular flow pattern.",
+    "Natural or artificial waterfall resembling a fan shape.",
+    "Water flows over a wide ledge, creating a fan appearance.",
+    "Scenic waterfall with water dispersing in a fan formation."
+  ],
+  "plunge waterfall": [
+    "Waterfall with water dropping vertically",
+    "Steep cliff with a direct water descent",
+    "Water plunging into a pool below",
+    "Vertical water flow with minimal contact with rock face",
+    "Dramatic drop creating a misty splash"
+  ],
+  "watering_hole": [
+    "A natural or man-made pool where animals gather to drink.",
+    "Often surrounded by vegetation and wildlife.",
+    "Key feature in savanna or desert ecosystems.",
+    "Vital resource for sustaining animal life in arid regions.",
+    "Symbolic of life and survival in harsh environments."
+  ],
+  "wave": [
+    "Curved water surface with crest and trough.",
+    "Dynamic ocean or sea movement.",
+    "Foamy whitecaps on a blue background.",
+    "Symbol of energy and motion.",
+    "Natural phenomenon shaped by wind."
+  ],
+  "wet_bar": [
+    "A counter area equipped with a sink and storage for beverages.",
+    "Typically found in home entertainment spaces or recreational rooms.",
+    "Features bar stools, glassware, and often a small refrigerator.",
+    "Designed for preparing and serving drinks in a casual setting.",
+    "Combines functionality of a kitchen with a social gathering space."
+  ],
+  "wheat_field": [
+    "Vast expanse of golden wheat stalks under open sky",
+    "Rows of tall, slender wheat plants swaying in the wind",
+    "Agricultural landscape with ripe wheat ready for harvest",
+    "Field characterized by uniform texture and earthy tones",
+    "Symbol of agriculture and grain production"
+  ],
+  "wind_farm": [
+    "Large turbines with rotating blades in open landscapes",
+    "Clusters of windmills generating renewable energy",
+    "Tall structures with horizontal-axis rotors",
+    "Located in rural or coastal areas with consistent wind",
+    "Symbol of sustainable and clean energy production"
+  ],
+  "windmill": [
+    "Tall structure with rotating blades",
+    "Used for harnessing wind energy",
+    "Typically found in open fields or coastal areas",
+    "Has a tower, nacelle, and rotor blades",
+    "Symbol of renewable energy"
+  ],
+  "barrel_storage wine_cellar": [
+    "Rows of wooden barrels in a dimly lit cellar",
+    "Aged wine stored in oak barrels",
+    "Cool, dark environment with stone or brick walls",
+    "Barrels arranged on racks or directly on the floor",
+    "A space dedicated to wine maturation and storage"
+  ],
+  "bottle_storage wine_cellar": [
+    "rows of wine bottles in a dimly lit cellar",
+    "stone or wooden shelves holding wine bottles",
+    "cool, temperature-controlled environment for wine storage",
+    "arched ceilings and rustic ambiance",
+    "organized arrangement of wine bottles in a dedicated space"
+  ],
+  "indoor wrestling_ring": [
+    "rectangular ring with ropes and corner posts",
+    "padded floor for safety during matches",
+    "enclosed space for wrestling competitions",
+    "often surrounded by audience seating",
+    "used for sports entertainment and athletic contests"
+  ],
+  "yard": [
+    "Open outdoor space typically covered with grass",
+    "Area adjacent to a house or building",
+    "May contain garden elements like plants and flowers",
+    "Often used for recreation or relaxation",
+    "Can include features like fences, trees, or patios"
+  ],
+  "youth_hostel": [
+    "Affordable accommodation for young travelers",
+    "Dormitory-style rooms with shared facilities",
+    "Communal spaces for social interaction",
+    "Often located in urban or scenic areas",
+    "Budget-friendly lodging with basic amenities"
+  ]
+}

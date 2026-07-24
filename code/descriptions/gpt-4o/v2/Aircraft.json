@@ -1,0 +1,702 @@
+{
+  "707-320": [
+    "Four-engine commercial jet airliner",
+    "Distinctive swept-back wings",
+    "T-tail configuration",
+    "Designed for long-haul flights",
+    "Iconic 20th-century passenger aircraft"
+  ],
+  "727-200": [
+    "narrow-body commercial jet airliner",
+    "three-engine configuration with rear-mounted engines",
+    "distinctive T-tail design",
+    "designed for short to medium-haul flights",
+    "iconic model from the Boeing 727 series"
+  ],
+  "737-200": [
+    "Twin-engine narrow-body jet airliner",
+    "Distinctive short fuselage and low-mounted wings",
+    "Designed for short to medium-haul flights",
+    "Classic Boeing design with a T-tail",
+    "Typically seats around 100 passengers"
+  ],
+  "737-300": [
+    "Twin-engine narrow-body jet airliner",
+    "Distinctive short fuselage with a pointed nose",
+    "Tapered wings with winglets for improved aerodynamics",
+    "Typically used for short to medium-haul flights",
+    "Recognizable by its classic Boeing design features"
+  ],
+  "737-400": [
+    "twin-engine narrow-body jet airliner",
+    "distinctive swept-back wings and tail",
+    "designed for short to medium-haul flights",
+    "features a cylindrical fuselage with a single aisle",
+    "commonly used by commercial airlines worldwide"
+  ],
+  "737-500": [
+    "narrow-body commercial airliner",
+    "twin-engine jet with swept wings",
+    "designed for short to medium-haul flights",
+    "distinctive tail fin and landing gear",
+    "used by airlines for passenger transport"
+  ],
+  "737-600": [
+    "Twin-engine narrow-body jet airliner",
+    "Distinctive short fuselage and swept wings",
+    "Designed for short to medium-haul flights",
+    "Part of the Boeing 737 family",
+    "Typically used by commercial airlines"
+  ],
+  "737-700": [
+    "Twin-engine narrow-body jet airliner",
+    "Distinctive upward-sloping winglets",
+    "Typically used for short to medium-haul flights",
+    "Single-aisle cabin layout",
+    "Part of the Boeing 737 Next Generation series"
+  ],
+  "737-800": [
+    "Twin-engine narrow-body jet airliner",
+    "Distinctive winglets for improved aerodynamics",
+    "Commonly used for short to medium-haul flights",
+    "Features a sleek fuselage with a pointed nose",
+    "Popular model in commercial aviation fleets"
+  ],
+  "737-900": [
+    "Long fuselage with two engines under wings",
+    "Boeing narrow-body commercial jet airliner",
+    "Distinctive upward-swept winglets",
+    "Designed for medium to long-haul flights",
+    "Typically seats around 180 to 220 passengers"
+  ],
+  "747-100": [
+    "Wide-body commercial jet airliner",
+    "Four-engine aircraft with distinctive hump",
+    "Designed for long-haul international flights",
+    "Iconic Boeing model from the 1970s",
+    "Large passenger capacity with two decks"
+  ],
+  "747-200": [
+    "Wide-body commercial jet airliner",
+    "Four-engine aircraft with distinctive hump",
+    "Designed for long-haul international flights",
+    "Iconic Boeing model from the 1970s",
+    "Dual-level passenger cabin"
+  ],
+  "747-300": [
+    "Wide-body commercial jet airliner",
+    "Distinctive humpbacked upper deck",
+    "Four-engine long-range aircraft",
+    "Used for passenger and cargo transport",
+    "Iconic Boeing jumbo jet design"
+  ],
+  "747-400": [
+    "Wide-body commercial jet airliner",
+    "Four-engine long-haul aircraft",
+    "Distinctive humpbacked upper deck",
+    "Iconic Boeing 747 variant",
+    "Designed for intercontinental flights"
+  ],
+  "757-200": [
+    "twin-engine narrow-body jet airliner",
+    "distinctive T-tail design",
+    "elongated fuselage with a single aisle",
+    "used for medium to long-haul flights",
+    "features retractable landing gear"
+  ],
+  "757-300": [
+    "Long fuselage with two engines under wings",
+    "Narrow-body commercial airliner",
+    "Distinctive raked wingtips for improved aerodynamics",
+    "Typically used for medium to long-haul flights",
+    "T-tail design with a single vertical stabilizer"
+  ],
+  "767-200": [
+    "Twin-engine wide-body jet airliner",
+    "Distinctive high wing with swept-back design",
+    "Long fuselage with two aisles for passengers",
+    "Typically used for medium to long-haul flights",
+    "Recognizable by its large, rounded nose and tail"
+  ],
+  "767-300": [
+    "Twin-engine wide-body jet airliner",
+    "Distinctive fuselage with a high aspect ratio wing",
+    "Typically used for medium to long-haul flights",
+    "Features a T-tail and wing-mounted engines",
+    "Commonly seen at major international airports"
+  ],
+  "767-400": [
+    "Long-range, wide-body commercial jet airliner",
+    "Distinctive twin-engine design with extended fuselage",
+    "Typically used for international passenger flights",
+    "Features advanced avionics and fuel-efficient engines",
+    "Recognizable by its swept-back wings and large wingspan"
+  ],
+  "777-200": [
+    "Twin-engine wide-body jet airliner",
+    "Distinctive raked wingtips for improved aerodynamics",
+    "Spacious cabin with two aisles",
+    "Designed for long-haul international flights",
+    "Recognizable by its large fuselage and swept-back wings"
+  ],
+  "777-300": [
+    "Long-range, wide-body commercial jet airliner",
+    "Twin-engine aircraft with distinctive raked wingtips",
+    "Spacious cabin designed for passenger comfort",
+    "Operates on international and long-haul routes",
+    "Advanced avionics and fuel-efficient design"
+  ],
+  "A300B4": [
+    "Twin-engine wide-body aircraft",
+    "Distinctive winglets and tail design",
+    "Passenger aircraft with high-capacity seating",
+    "Used for medium to long-haul flights",
+    "Recognizable by its large fuselage and cockpit shape"
+  ],
+  "A310": [
+    "Twin-engine wide-body jet airliner",
+    "Distinctive T-tail design",
+    "Short to medium-haul flights",
+    "Prominent winglets for fuel efficiency",
+    "Spacious fuselage for passenger comfort"
+  ],
+  "A318": [
+    "twin-engine narrow-body jet airliner",
+    "shortest variant of the Airbus A320 family",
+    "distinctive nose and tail design",
+    "designed for short to medium-haul flights",
+    "typically seats 100 to 132 passengers"
+  ],
+  "A319": [
+    "Twin-engine narrow-body jet airliner",
+    "Distinctive winglets and short fuselage",
+    "Typically used for short to medium-haul flights",
+    "Single-aisle cabin layout",
+    "Manufactured by Airbus"
+  ],
+  "A320": [
+    "Twin-engine narrow-body jet airliner",
+    "Distinctive wingtip fences for fuel efficiency",
+    "Commonly used for short to medium-haul flights",
+    "Single-aisle cabin layout with high passenger capacity",
+    "Manufactured by Airbus with advanced avionics"
+  ],
+  "A321": [
+    "narrow-body commercial jet airliner",
+    "twin-engine aircraft with a single aisle",
+    "designed for short to medium-haul flights",
+    "distinctive winglets for improved aerodynamics",
+    "commonly used by airlines worldwide"
+  ],
+  "A330-200": [
+    "Twin-engine wide-body jet airliner",
+    "Distinctive winglets and large fuselage",
+    "Typically used for long-haul international flights",
+    "Features a T-tail and high-efficiency engines",
+    "Commonly seen at major international airports"
+  ],
+  "A330-300": [
+    "Twin-engine wide-body commercial jet airliner",
+    "Distinctive winglets and elongated fuselage",
+    "Typically used for long-haul international flights",
+    "Features a spacious cabin with two aisles",
+    "Manufactured by Airbus for passenger transport"
+  ],
+  "A340-200": [
+    "Four-engine long-haul commercial jet",
+    "Distinctive long fuselage and wide wingspan",
+    "T-tail design with high-mounted horizontal stabilizers",
+    "Typically used for international flights",
+    "Twin-aisle cabin layout for passenger comfort"
+  ],
+  "A340-300": [
+    "Four-engine long-haul commercial jet airliner",
+    "Distinctive long fuselage with a wide body",
+    "T-tail configuration with two engines on each wing",
+    "Designed for intercontinental travel with high passenger capacity",
+    "Recognizable by its large wingspan and sleek design"
+  ],
+  "A340-500": [
+    "Long-range, wide-body commercial airliner",
+    "Four-engine aircraft with extended fuselage",
+    "Distinctive winglets and large wingspan",
+    "Designed for intercontinental travel",
+    "Advanced avionics and passenger comfort features"
+  ],
+  "A340-600": [
+    "long fuselage with four engines",
+    "distinctive winglets on wingtips",
+    "used for long-haul international flights",
+    "tall vertical stabilizer",
+    "wide-body twin-aisle cabin"
+  ],
+  "A380": [
+    "Large commercial airliner with four engines",
+    "Double-deck fuselage design",
+    "Primarily used for long-haul international flights",
+    "Distinctive wide wingspan",
+    "Iconic for its size and passenger capacity"
+  ],
+  "ATR-42": [
+    "twin-turboprop regional airliner",
+    "high-wing design with T-tail",
+    "used for short-haul flights",
+    "distinctive rounded nose",
+    "typically seats 40 to 50 passengers"
+  ],
+  "ATR-72": [
+    "Twin-engine turboprop regional airliner",
+    "High-wing aircraft with a T-tail design",
+    "Used for short-haul flights and regional connectivity",
+    "Distinctive rounded nose and elongated fuselage",
+    "Operates on both paved and unpaved runways"
+  ],
+  "An-12": [
+    "Four-engine turboprop transport aircraft",
+    "High-wing design with a T-tail",
+    "Used for military and cargo transport",
+    "Distinctive nose landing gear",
+    "Large fuselage for heavy payloads"
+  ],
+  "BAE 146-200": [
+    "twin-engine regional jet",
+    "high-wing T-tail design",
+    "four turbofan engines under wings",
+    "short-haul passenger aircraft",
+    "distinctive nose and cockpit shape"
+  ],
+  "BAE 146-300": [
+    "twin-engine regional jet",
+    "high-wing T-tail design",
+    "four-engine configuration",
+    "short-haul commercial aircraft",
+    "distinctive rear-mounted engines"
+  ],
+  "BAE-125": [
+    "twin-engine business jet",
+    "low-wing aircraft with swept wings",
+    "distinctive T-tail design",
+    "used for corporate and private travel",
+    "sleek, aerodynamic fuselage"
+  ],
+  "Beechcraft 1900": [
+    "Twin-engine turboprop aircraft",
+    "Distinctive T-tail and low-wing design",
+    "Used for regional passenger and cargo transport",
+    "Typically seats 19 passengers",
+    "Known for its reliability and efficiency"
+  ],
+  "Boeing 717": [
+    "twin-engine, narrow-body jet airliner",
+    "distinctive T-tail and rear-mounted engines",
+    "designed for short to medium-haul flights",
+    "seating capacity typically around 100 passengers",
+    "developed from the McDonnell Douglas MD-95"
+  ],
+  "C-130": [
+    "Four-engine turboprop military transport aircraft",
+    "Distinctive high-wing design with a boxy fuselage",
+    "Used for cargo transport and humanitarian missions",
+    "Features a rear loading ramp for easy cargo access",
+    "Operates in diverse environments, including rough airstrips"
+  ],
+  "C-47": [
+    "Twin-engine military transport aircraft",
+    "Distinctive rounded nose and tail",
+    "High-wing design with retractable landing gear",
+    "Used extensively during World War II",
+    "Known for its durability and versatility"
+  ],
+  "CRJ-200": [
+    "twin-engine regional jet",
+    "T-tail configuration",
+    "narrow-body fuselage",
+    "used for short-haul flights",
+    "distinctive wing-mounted engines"
+  ],
+  "CRJ-700": [
+    "Twin-engine regional jet with T-tail",
+    "Narrow fuselage with elongated nose",
+    "High-mounted wings with winglets",
+    "Designed for short to medium-haul flights",
+    "Distinctive rear-mounted engines"
+  ],
+  "CRJ-900": [
+    "twin-engine regional jet",
+    "distinctive T-tail design",
+    "elongated fuselage with narrow body",
+    "used for short to medium-haul flights",
+    "crucial for regional air travel connectivity"
+  ],
+  "Cessna 172": [
+    "Single-engine, high-wing aircraft",
+    "Four-seat light airplane",
+    "Tricycle landing gear configuration",
+    "Popular for flight training",
+    "Distinctive strut-braced wings"
+  ],
+  "Cessna 208": [
+    "Single-engine turboprop aircraft with high wing design",
+    "Often used for passenger and cargo transport",
+    "Distinctive boxy fuselage and fixed landing gear",
+    "Commonly seen in regional and remote airstrips",
+    "Known for its versatility and reliability in various conditions"
+  ],
+  "Cessna 525": [
+    "twin-engine light business jet",
+    "sleek fuselage with T-tail design",
+    "low-wing configuration with swept wings",
+    "designed for short to medium-haul flights",
+    "luxurious interior for corporate travel"
+  ],
+  "Cessna 560": [
+    "Twin-engine business jet with swept wings",
+    "T-tail design with a sleek fuselage",
+    "Primarily used for corporate travel",
+    "Distinctive nose shape and cockpit windows",
+    "Operates at high altitudes and speeds"
+  ],
+  "Challenger 600": [
+    "Twin-engine business jet with swept wings",
+    "T-shaped tail and low-mounted wings",
+    "Sleek fuselage designed for corporate travel",
+    "Typically seen at private and regional airports",
+    "Luxurious interior for executive transport"
+  ],
+  "DC-10": [
+    "Wide-body trijet airliner with three engines",
+    "Distinctive tail-mounted third engine",
+    "Used for long-haul commercial flights",
+    "Recognizable by its large fuselage and wingspan",
+    "Primarily operated by airlines in the late 20th century"
+  ],
+  "DC-3": [
+    "Twin-engine propeller-driven aircraft",
+    "Distinctive rounded nose and tail design",
+    "Iconic World War II and post-war transport plane",
+    "Low-wing monoplane with retractable landing gear",
+    "Used for both civilian and military purposes"
+  ],
+  "DC-6": [
+    "Four-engine propeller-driven airliner",
+    "Distinctive rounded nose and tail design",
+    "High-wing configuration with tricycle landing gear",
+    "Used for both civilian and military transport",
+    "Notable for its robust and reliable performance"
+  ],
+  "DC-8": [
+    "Four-engine narrow-body jet airliner",
+    "Distinctive T-tail and low-mounted wings",
+    "Designed for medium to long-haul flights",
+    "First introduced by Douglas Aircraft Company",
+    "Used for both passenger and cargo transport"
+  ],
+  "DC-9-30": [
+    "twin-engine narrow-body jet airliner",
+    "distinctive T-tail and rear-mounted engines",
+    "used for short to medium-haul flights",
+    "sleek fuselage with low-mounted wings",
+    "popular in commercial aviation during the 1960s-1980s"
+  ],
+  "DH-82": [
+    "biplane with two wings stacked vertically",
+    "vintage aircraft with open cockpit",
+    "wood and fabric construction with radial engine",
+    "used for training and reconnaissance",
+    "distinctive tailwheel undercarriage"
+  ],
+  "DHC-1": [
+    "single-engine, low-wing aircraft",
+    "bubble canopy with tandem seating",
+    "used for training and aerobatics",
+    "distinctive rounded wingtips",
+    "tailwheel landing gear configuration"
+  ],
+  "DHC-6": [
+    "Twin-engine turboprop aircraft",
+    "High-wing design with fixed landing gear",
+    "Short takeoff and landing capabilities",
+    "Used for regional passenger transport",
+    "Distinctive boxy fuselage shape"
+  ],
+  "DHC-8-100": [
+    "Twin-engine turboprop regional airliner",
+    "High-wing aircraft with T-tail design",
+    "Short-haul passenger transport",
+    "Distinctive engine nacelles under wings",
+    "Operates on shorter runways"
+  ],
+  "DHC-8-300": [
+    "Twin-engine turboprop regional airliner",
+    "T-tail design with high-mounted wings",
+    "Used for short-haul passenger flights",
+    "Distinctive engine nacelles under wings",
+    "Commonly seen at regional airports"
+  ],
+  "DR-400": [
+    "Low-wing monoplane with tricycle landing gear",
+    "Single-engine aircraft with a distinctive bubble canopy",
+    "Primarily used for recreational flying and pilot training",
+    "Features a wooden frame with fabric-covered wings",
+    "Compact design with a T-tail configuration"
+  ],
+  "Dornier 328": [
+    "twin-turboprop regional airliner",
+    "high-wing design with T-tail",
+    "short takeoff and landing capabilities",
+    "typically seats 30 to 33 passengers",
+    "used for regional and commuter flights"
+  ],
+  "E-170": [
+    "twin-engine regional jet",
+    "low-wing aircraft with T-tail",
+    "sleek fuselage for efficient aerodynamics",
+    "designed for short to medium-haul flights",
+    "commonly used by regional airlines"
+  ],
+  "E-190": [
+    "Twin-engine regional jet airliner",
+    "T-tail configuration with swept wings",
+    "Designed for short to medium-haul flights",
+    "Typically seats 80 to 120 passengers",
+    "Used by commercial airlines for regional routes"
+  ],
+  "E-195": [
+    "Twin-engine regional jet airliner",
+    "T-tail configuration with swept wings",
+    "Designed for short to medium-haul flights",
+    "Typically seats 100-130 passengers",
+    "Manufactured by Embraer"
+  ],
+  "EMB-120": [
+    "Twin-engine turboprop regional airliner",
+    "Distinctive T-tail and low-wing design",
+    "Typically seats up to 30 passengers",
+    "Used for short-haul flights",
+    "Manufactured by Embraer"
+  ],
+  "ERJ 135": [
+    "twin-engine regional jet",
+    "low-wing aircraft with T-tail",
+    "designed for short-haul flights",
+    "sleek fuselage with narrow body",
+    "used by regional airlines"
+  ],
+  "ERJ 145": [
+    "twin-engine regional jet",
+    "T-tail and low-wing design",
+    "seating capacity of 37 to 50 passengers",
+    "used for short-haul flights",
+    "distinctive elongated fuselage"
+  ],
+  "Embraer Legacy 600": [
+    "twin-engine business jet with swept wings",
+    "sleek fuselage with T-tail design",
+    "luxurious interior for corporate travel",
+    "distinctive nose shape and large windows",
+    "typically seen at private airports"
+  ],
+  "Eurofighter Typhoon": [
+    "Twin-engine, canard-delta wing fighter jet",
+    "Designed for air superiority and ground attack",
+    "Distinctive forward canards and swept wings",
+    "Advanced avionics and stealth capabilities",
+    "Operates in various military environments"
+  ],
+  "F-16A/B": [
+    "Single-engine jet fighter with delta wings",
+    "Sleek, aerodynamic design for high-speed maneuvers",
+    "Used primarily by military for air superiority missions",
+    "Distinctive bubble canopy for enhanced pilot visibility",
+    "Equipped with advanced avionics and weaponry systems"
+  ],
+  "F/A-18": [
+    "Twin-engine supersonic fighter jet",
+    "Distinctive swept wings and vertical stabilizers",
+    "Carrier-capable multirole aircraft",
+    "Designed for air-to-air and air-to-ground missions",
+    "Commonly used by the US Navy and Marine Corps"
+  ],
+  "Falcon 2000": [
+    "Twin-engine business jet with swept wings",
+    "T-shaped tail and low-wing configuration",
+    "Luxurious interior for corporate travel",
+    "Distinctive nose shape and streamlined fuselage",
+    "Designed for long-range, high-speed flights"
+  ],
+  "Falcon 900": [
+    "Twin-engine business jet with a T-tail design",
+    "Sleek fuselage with three rear-mounted engines",
+    "Luxurious interior designed for corporate travel",
+    "Distinctive winglets for improved aerodynamics",
+    "High-performance aircraft for long-range flights"
+  ],
+  "Fokker 100": [
+    "twin-engine regional jet",
+    "distinctive T-tail design",
+    "narrow-body aircraft",
+    "used for short to medium-haul flights",
+    "characteristic low-wing layout"
+  ],
+  "Fokker 50": [
+    "twin-turboprop regional airliner",
+    "high-wing configuration with T-tail",
+    "designed for short-haul flights",
+    "distinctive four-blade propellers",
+    "used for passenger and cargo transport"
+  ],
+  "Fokker 70": [
+    "twin-engine regional jet airliner",
+    "distinctive T-tail design",
+    "low-wing configuration with swept wings",
+    "used for short to medium-haul flights",
+    "seating capacity of approximately 80 passengers"
+  ],
+  "Global Express": [
+    "sleek business jet with swept wings",
+    "twin-engine aircraft with T-tail",
+    "luxurious interior for private travel",
+    "distinctive pointed nose and large windows",
+    "designed for long-range flights"
+  ],
+  "Gulfstream IV": [
+    "Twin-engine business jet with swept wings",
+    "T-shaped tail and sleek fuselage",
+    "Designed for long-range corporate travel",
+    "Distinctive oval windows along the cabin",
+    "Typically seen at private and executive airports"
+  ],
+  "Gulfstream V": [
+    "Twin-engine business jet with swept wings",
+    "T-shaped tail and elongated fuselage",
+    "Luxurious interior for corporate travel",
+    "High-altitude, long-range capabilities",
+    "Distinctive winglets for improved aerodynamics"
+  ],
+  "Hawk T1": [
+    "Single-engine advanced jet trainer aircraft",
+    "Distinctive swept wing and tail design",
+    "Used primarily for pilot training and aerobatics",
+    "Compact fuselage with tandem seating",
+    "Operates in military training environments"
+  ],
+  "Il-76": [
+    "Four-engine military transport aircraft",
+    "High-wing design with T-tail configuration",
+    "Large cargo hold for heavy equipment transport",
+    "Distinctive bulbous nose and rear loading ramp",
+    "Used for strategic airlift missions"
+  ],
+  "L-1011": [
+    "Wide-body commercial airliner with three engines",
+    "Distinctive T-tail and low-wing design",
+    "Primarily used for long-haul passenger flights",
+    "Notable for its advanced avionics for its time",
+    "Features a spacious cabin with a tri-jet configuration"
+  ],
+  "MD-11": [
+    "Trijet wide-body aircraft with distinctive tail engine.",
+    "Cargo and passenger aircraft with a T-tail design.",
+    "Recognizable by its three-engine configuration and long fuselage.",
+    "Used for long-haul flights, featuring a high-mounted tailplane.",
+    "Known for its large wingspan and advanced avionics."
+  ],
+  "MD-80": [
+    "twin-engine, narrow-body jet airliner",
+    "distinctive T-tail and rear-mounted engines",
+    "designed for short to medium-haul flights",
+    "sleek fuselage with low-wing configuration",
+    "commonly used by commercial airlines"
+  ],
+  "MD-87": [
+    "twin-engine narrow-body jet airliner",
+    "distinctive T-tail design",
+    "low-wing configuration with rear-mounted engines",
+    "used for commercial passenger transport",
+    "sleek fuselage with a pointed nose"
+  ],
+  "MD-90": [
+    "Twin-engine narrow-body jet airliner",
+    "Distinctive T-tail design",
+    "Engines mounted at the rear fuselage",
+    "Used primarily for commercial passenger transport",
+    "Features a long, slender fuselage"
+  ],
+  "Metroliner": [
+    "twin-engine turboprop aircraft",
+    "sleek fuselage with high-mounted wings",
+    "commuter and regional transport role",
+    "distinctive T-tail design",
+    "used for short-haul flights"
+  ],
+  "Model B200": [
+    "Twin-engine turboprop aircraft",
+    "Distinctive T-tail design",
+    "Used for regional and business travel",
+    "Retractable landing gear",
+    "Pressurized cabin for passenger comfort"
+  ],
+  "PA-28": [
+    "Single-engine, low-wing aircraft",
+    "Distinctive T-tail design",
+    "Four-seat cabin configuration",
+    "Tricycle landing gear",
+    "Used for flight training and personal transport"
+  ],
+  "SR-20": [
+    "Single-engine light aircraft with a low-wing design",
+    "Composite material construction with a sleek, modern appearance",
+    "Equipped with a distinctive T-tail and tricycle landing gear",
+    "Typically used for personal aviation and flight training",
+    "Features a glass cockpit with advanced avionics"
+  ],
+  "Saab 2000": [
+    "Twin-engine turboprop regional airliner",
+    "T-shaped tail with a sleek fuselage",
+    "High-wing design for improved stability",
+    "Designed for short to medium-haul flights",
+    "Distinctive elongated nose and cockpit"
+  ],
+  "Saab 340": [
+    "twin-engine turboprop regional airliner",
+    "high-wing configuration with T-tail",
+    "seating capacity for 30 to 36 passengers",
+    "used for short-haul flights",
+    "distinctive rounded nose and elongated fuselage"
+  ],
+  "Spitfire": [
+    "Iconic WWII British fighter aircraft",
+    "Distinctive elliptical wings",
+    "Single-seat, single-engine design",
+    "Used primarily in air combat",
+    "Symbol of resilience and victory"
+  ],
+  "Tornado": [
+    "Twin-engine multirole combat aircraft",
+    "Variable-sweep wing design for agility",
+    "Distinctive swept-back wings and tail",
+    "Used for reconnaissance and ground attack",
+    "Operates in various weather conditions"
+  ],
+  "Tu-134": [
+    "Twin-engine, narrow-body jet airliner",
+    "Distinctive T-tail and rear-mounted engines",
+    "Designed for short to medium-haul flights",
+    "First introduced by Tupolev in the 1960s",
+    "Used primarily by Eastern European airlines"
+  ],
+  "Tu-154": [
+    "Soviet-era narrow-body jet airliner",
+    "T-tail design with rear-mounted engines",
+    "Three-engine configuration for medium-range flights",
+    "Distinctive swept-back wings",
+    "Used primarily for passenger transport"
+  ],
+  "Yak-42": [
+    "twin-engine, mid-range passenger aircraft",
+    "distinctive T-tail and low-mounted wings",
+    "designed for regional air travel",
+    "three-engine configuration with rear-mounted engines",
+    "used by both commercial and military operators"
+  ]
+}

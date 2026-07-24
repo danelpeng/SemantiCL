@@ -1,0 +1,331 @@
+{
+  "banded": [
+    "Alternating light and dark stripes",
+    "Pattern of parallel lines",
+    "Textural contrast with linear bands",
+    "Repetitive striped motif",
+    "Visual rhythm through banding"
+  ],
+  "blotchy": [
+    "Irregular patches of varying colors.",
+    "Uneven surface with scattered spots.",
+    "Randomly distributed blotches and marks.",
+    "Textured appearance with non-uniform patterns.",
+    "Varied shapes creating a mottled effect."
+  ],
+  "braided": [
+    "interwoven strands forming a complex pattern",
+    "textured surface with a repetitive braided motif",
+    "interlaced fibers creating a symmetrical design",
+    "woven structure with a tactile, layered appearance",
+    "decorative plaiting often found in textiles"
+  ],
+  "bubbly": [
+    "irregular clusters of round shapes",
+    "surface with bubble-like texture",
+    "appearance of frothy or foamy material",
+    "patterns resembling effervescent surfaces",
+    "texture similar to carbonated liquid"
+  ],
+  "bumpy": [
+    "irregular surface with protrusions",
+    "textured terrain resembling pebbles",
+    "uneven pattern with raised bumps",
+    "rough surface with small elevations",
+    "non-smooth texture with visible ridges"
+  ],
+  "chequered": [
+    "pattern of alternating squares",
+    "intersecting lines forming squares",
+    "contrasting colors in a grid layout",
+    "repetitive geometric design",
+    "symbolic of balance and order"
+  ],
+  "cobwebbed": [
+    "intricate web-like patterns",
+    "fine, interlaced strands",
+    "delicate, radial symmetry",
+    "often found in dusty corners",
+    "symbolic of entanglement or complexity"
+  ],
+  "cracked": [
+    "Irregular lines and fractures on surfaces",
+    "Visible breaks or splits in material",
+    "Disrupted continuity in textures",
+    "Jagged edges and uneven patterns",
+    "Signs of wear or structural failure"
+  ],
+  "crosshatched": [
+    "intersecting parallel lines forming a grid",
+    "textured pattern with overlapping diagonal lines",
+    "dense mesh-like appearance with crisscrossing lines",
+    "structured pattern resembling woven fabric",
+    "visual effect of layered linear elements"
+  ],
+  "crystalline": [
+    "Geometric patterns with sharp, angular edges",
+    "Reflective surfaces with a glass-like appearance",
+    "Intricate lattice structures resembling crystals",
+    "Translucent textures with light refracting properties",
+    "Symmetrical formations often found in natural minerals"
+  ],
+  "dotted": [
+    "Pattern of evenly spaced dots",
+    "Texture with circular spots",
+    "Surface covered in small round marks",
+    "Arrangement of uniform dots",
+    "Design featuring repetitive dot motifs"
+  ],
+  "fibrous": [
+    "interwoven strands forming a complex pattern",
+    "dense network of elongated fibers",
+    "textured surface with a woven appearance",
+    "organic, thread-like structures",
+    "intricate lattice of interconnected threads"
+  ],
+  "flecked": [
+    "irregular patches of color or texture",
+    "spotted or speckled surface",
+    "randomly distributed dots or marks",
+    "textural variation with uneven patterns",
+    "natural or artificial surfaces with speckles"
+  ],
+  "freckled": [
+    "irregular spots on surfaces",
+    "randomly distributed small dots",
+    "natural speckled patterns",
+    "unevenly scattered markings",
+    "distinctive dotted texture"
+  ],
+  "frilly": [
+    "delicate, ruffled edges",
+    "intricate, layered textures",
+    "soft, flowing patterns",
+    "ornamental and decorative",
+    "evokes elegance and complexity"
+  ],
+  "gauzy": [
+    "translucent and delicate fabric texture",
+    "light and airy appearance",
+    "soft and flowing material",
+    "often used in curtains or veils",
+    "creates a dreamy and ethereal effect"
+  ],
+  "grid": [
+    "repeating geometric patterns",
+    "intersecting lines forming squares",
+    "uniformly spaced lattice structure",
+    "checkerboard-like arrangement",
+    "structured and orderly texture"
+  ],
+  "grooved": [
+    "features parallel linear indentations",
+    "displays repetitive ridge patterns",
+    "characterized by furrowed surfaces",
+    "exhibits structured grooves and channels",
+    "presents a corrugated texture"
+  ],
+  "honeycombed": [
+    "hexagonal pattern resembling a beehive",
+    "interlocking cells with uniform texture",
+    "natural geometric structure found in nature",
+    "repetitive and symmetrical design",
+    "symbol of efficiency and organization"
+  ],
+  "interlaced": [
+    "woven patterns with overlapping strands",
+    "complex mesh of crisscrossing lines",
+    "repetitive texture with interlocking elements",
+    "overlapping layers creating a grid-like appearance",
+    "intricate network of interwoven fibers"
+  ],
+  "knitted": [
+    "interwoven yarn patterns",
+    "soft, looped textures",
+    "complex textile structures",
+    "warm and flexible material",
+    "crafted with needles or machines"
+  ],
+  "lacelike": [
+    "delicate and intricate patterns",
+    "resembling fine lacework",
+    "complex interwoven textures",
+    "airy and openwork design",
+    "elegant and ornamental appearance"
+  ],
+  "lined": [
+    "parallel lines creating a striped pattern",
+    "repetitive linear textures in natural settings",
+    "intersecting lines forming a grid-like appearance",
+    "lines creating a sense of direction or flow",
+    "textures emphasizing linearity and order"
+  ],
+  "marbled": [
+    "swirling patterns resembling marble",
+    "smooth, polished surface with veins",
+    "natural stone-like appearance",
+    "intricate and complex textural design",
+    "elegant and luxurious aesthetic"
+  ],
+  "matted": [
+    "Dense, tangled fibers creating a rough surface",
+    "Interwoven strands forming a compact texture",
+    "Irregular, non-reflective surface with a muted appearance",
+    "Thick, layered material with a matte finish",
+    "Complex, intertwined patterns with a subdued sheen"
+  ],
+  "meshed": [
+    "interwoven patterns creating a grid-like appearance",
+    "complex lattice structures with repetitive motifs",
+    "overlapping lines forming a network of connections",
+    "textured surfaces with intersecting lines",
+    "geometric mesh patterns in natural settings"
+  ],
+  "paisley": [
+    "Intricate teardrop-shaped patterns",
+    "Curved and swirling motifs",
+    "Decorative textile design",
+    "Often features floral elements",
+    "Symbol of elegance and tradition"
+  ],
+  "perforated": [
+    "surface with evenly spaced holes",
+    "pattern of punctured or pierced material",
+    "texture resembling a sieve or mesh",
+    "design featuring repetitive perforations",
+    "appearance of a punched or dotted surface"
+  ],
+  "pitted": [
+    "surface with small depressions",
+    "irregularly indented texture",
+    "pattern of tiny pits or holes",
+    "textured with scattered dimples",
+    "uneven surface with concave marks"
+  ],
+  "pleated": [
+    "folded fabric with parallel ridges",
+    "textured surface with regular pleats",
+    "accordion-like pattern in material",
+    "layered creases forming a repetitive design",
+    "structured folds creating depth and dimension"
+  ],
+  "polka-dotted": [
+    "Pattern of evenly spaced dots on a surface",
+    "Decorative design with circular spots",
+    "Textile or surface featuring repetitive dot motifs",
+    "Visual texture characterized by round, uniform dots",
+    "Common in fashion and interior design for playful aesthetics"
+  ],
+  "porous": [
+    "Irregular surface with numerous small holes",
+    "Texture resembling a sponge or pumice stone",
+    "Characterized by a network of interconnected voids",
+    "Often found in natural or industrial materials",
+    "Symbolizes permeability and absorption"
+  ],
+  "potholed": [
+    "Irregular surface with depressions",
+    "Cracked and uneven road texture",
+    "Asphalt with visible holes and gaps",
+    "Damaged pavement with rough patches",
+    "Road surface with distinct cavities"
+  ],
+  "scaly": [
+    "rough, overlapping scales",
+    "textured surface resembling reptile skin",
+    "irregular, bumpy pattern",
+    "layered, flaky appearance",
+    "natural camouflage in wild environments"
+  ],
+  "smeared": [
+    "blurry and indistinct patterns",
+    "irregular and uneven surface texture",
+    "lacks clear boundaries or edges",
+    "appears as if smudged or wiped",
+    "chaotic and disordered arrangement"
+  ],
+  "spiralled": [
+    "circular patterns with a twisting motion",
+    "textures resembling coiled or helical shapes",
+    "repeating spiral motifs in natural settings",
+    "dynamic curves creating a sense of movement",
+    "interlocking loops forming complex designs"
+  ],
+  "sprinkled": [
+    "surface covered with small, scattered particles",
+    "randomly distributed specks or dots",
+    "uneven texture with sprinkled elements",
+    "pattern of dispersed granular material",
+    "irregularly dotted or spotted appearance"
+  ],
+  "stained": [
+    "Irregular patterns with blotchy textures",
+    "Varied hues resembling dye or ink spills",
+    "Uneven surfaces with layered color effects",
+    "Textures mimicking aged or weathered materials",
+    "Randomized color distribution with organic feel"
+  ],
+  "stratified": [
+    "Layered patterns resembling geological formations",
+    "Textures with distinct horizontal layers",
+    "Images depicting stratification in natural settings",
+    "Visuals emphasizing layered and tiered structures",
+    "Patterns illustrating sedimentary layering"
+  ],
+  "striped": [
+    "alternating light and dark bands",
+    "parallel lines creating a pattern",
+    "repeated linear motifs",
+    "distinctive linear texture",
+    "pattern resembling animal stripes"
+  ],
+  "studded": [
+    "surface covered with small raised bumps",
+    "textured pattern resembling a series of studs",
+    "often found on leather or metal surfaces",
+    "provides a tactile and visual contrast",
+    "used for decorative or functional purposes"
+  ],
+  "swirly": [
+    "spiral patterns with smooth curves",
+    "dynamic, flowing textures",
+    "repetitive circular motifs",
+    "organic, wave-like formations",
+    "visually rhythmic and continuous"
+  ],
+  "veined": [
+    "Intricate network of lines and patterns",
+    "Natural textures resembling leaf veins",
+    "Organic structures with branching paths",
+    "Complex interwoven designs",
+    "Delicate and detailed surface textures"
+  ],
+  "waffled": [
+    "crisscross pattern resembling a waffle",
+    "grid-like texture with raised squares",
+    "structured surface with intersecting lines",
+    "repetitive geometric design",
+    "textural pattern with uniform indentations"
+  ],
+  "woven": [
+    "Interlaced fibers forming a pattern",
+    "Textured surface with crisscross design",
+    "Overlapping strands creating a mesh",
+    "Complex weave structure in natural settings",
+    "Interwoven materials with tactile depth"
+  ],
+  "wrinkled": [
+    "surfaces with irregular folds and creases",
+    "textured patterns resembling aged skin",
+    "complex network of lines and ridges",
+    "appearance of crumpled or compressed material",
+    "symbolizes age and experience"
+  ],
+  "zigzagged": [
+    "interlocking angular patterns",
+    "sharp, repetitive zigzag lines",
+    "dynamic, jagged textures",
+    "energetic, rhythmic design",
+    "contrasting peaks and valleys"
+  ]
+}

@@ -1,0 +1,32 @@
+dataset_root: "datasets/MTIL"
+description_dir: "code/descriptions/gpt-4o/v2"
+output_dir: "experiments"
+model_backbone_name: "ViT-B/16"
+input_size: (224, 224)
+scenario: "domain-task"
+dataset: "MTIL"
+num_shots: -1
+seed: 42
+use_validation: True
+load_file: ""
+eval_only: False
+num_workers: 8
+train_one_dataset: -1
+MTIL_order_2: True
+XTAIL_order_2: False
+
+SEMANTICL:
+  adapter_bottleneck: 64
+  adapter_scalar: 0.1
+  top_k: 5
+  alignment_weight: 0.1
+  batchwise_routing: True
+  text_chunk_size: 128
+  optim:
+    batch_size: 128
+    name: "SGD"
+    lr: 0.1
+    max_epoch: 10
+    weight_decay: 0.0
+    lr_scheduler: "cosine"
+    warmup_epoch: 0

@@ -1,0 +1,72 @@
+{
+  "Annual Crop Land": [
+    "Fields with seasonal vegetation patterns",
+    "Regularly plowed and cultivated soil",
+    "Geometric patchwork of crop plots",
+    "Areas with changing crop cover over time",
+    "Land primarily used for agricultural production"
+  ],
+  "Forest": [
+    "Dense canopy cover with varying shades of green",
+    "Irregular patchwork of tree clusters and clearings",
+    "Natural habitat providing biodiversity and carbon storage",
+    "Textured surface with shadows and light variations",
+    "Ecosystem crucial for climate regulation and wildlife"
+  ],
+  "Herbaceous Vegetation Land": [
+    "Dense coverage of non-woody plants.",
+    "Predominantly green with varied textures.",
+    "Common in open fields and meadows.",
+    "Supports diverse ecosystems and wildlife.",
+    "Seasonal changes in color and density."
+  ],
+  "Highway or Road": [
+    "Linear and elongated structures with smooth, continuous surfaces",
+    "Typically surrounded by varied land cover like vegetation or urban areas",
+    "Characterized by dark, asphalt-like texture in satellite imagery",
+    "Connects different regions, facilitating transportation and movement",
+    "May include features like intersections, overpasses, and lanes"
+  ],
+  "Industrial Buildings": [
+    "Large complexes with geometric shapes and grid-like layouts",
+    "Metallic and concrete textures with visible machinery",
+    "Surrounded by transportation infrastructure like roads and railways",
+    "Characterized by smokestacks, warehouses, and storage tanks",
+    "Centers of manufacturing and production activities"
+  ],
+  "Pasture Land": [
+    "Open grassy fields used for grazing livestock",
+    "Characterized by flat or gently rolling terrain",
+    "Sparse tree cover with visible fence lines",
+    "Dominated by green and brown hues in satellite imagery",
+    "Essential for agricultural and livestock activities"
+  ],
+  "Permanent Crop Land": [
+    "Regularly spaced rows of crops",
+    "Uniform texture with distinct boundaries",
+    "Man-made patterns in rural landscapes",
+    "Consistent color variations indicating crop type",
+    "Organized agricultural plots"
+  ],
+  "Residential Buildings": [
+    "Clusters of rectangular and square structures.",
+    "Dense grid-like patterns with roads and alleys.",
+    "Predominantly grey and white rooftops.",
+    "Surrounded by green spaces or urban infrastructure.",
+    "Designed for human habitation and community living."
+  ],
+  "River": [
+    "Meandering waterway cutting through landscapes",
+    "Flowing body of water with natural banks",
+    "Connects lakes and seas, often lined with vegetation",
+    "Dynamic watercourse with sediment transport",
+    "Habitat for aquatic life and biodiversity corridor"
+  ],
+  "Sea or Lake": [
+    "Large bodies of water with smooth or rippled surfaces",
+    "Surrounded by natural or man-made land boundaries",
+    "Reflective surfaces with varying shades of blue or green",
+    "Habitats for aquatic life and recreational activities",
+    "Distinct from urban or vegetated land cover"
+  ]
+}

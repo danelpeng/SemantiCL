@@ -1,0 +1,702 @@
+{
+  "face": [
+    "Human facial features including eyes, nose, and mouth",
+    "Symmetrical structure with varied expressions",
+    "Skin texture with diverse tones and complexions",
+    "Central role in communication and identity",
+    "Framed by hair and often set against a plain background"
+  ],
+  "leopard": [
+    "Spotted feline with a muscular build and long tail.",
+    "Lives in forests, grasslands, and savannas.",
+    "Known for its speed and agility in hunting.",
+    "Distinctive rosette-patterned coat.",
+    "Solitary and territorial carnivore."
+  ],
+  "motorbike": [
+    "Two-wheeled vehicle with a powerful engine",
+    "Often used for transportation and sport",
+    "Features handlebars, seat, and exposed mechanical parts",
+    "Associated with speed and agility",
+    "Commonly seen on roads and racetracks"
+  ],
+  "accordion": [
+    "Bellows-driven musical instrument with keys and buttons",
+    "Rectangular body with pleated bellows in the center",
+    "Produces sound by air flow through reeds",
+    "Commonly used in folk and traditional music",
+    "Portable instrument often played while standing"
+  ],
+  "airplane": [
+    "Fixed-wing aircraft with engines and tail",
+    "Metallic body with wings and cockpit",
+    "Designed for air travel and transportation",
+    "Operates in the sky, often at airports",
+    "Symbol of modern aviation and technology"
+  ],
+  "anchor": [
+    "Heavy metal object with a fluke and shank used to moor vessels.",
+    "Curved arms and pointed flukes designed to grip the seabed.",
+    "Symbol of stability and security, often used in nautical contexts.",
+    "Typically found on ships or boats, used to prevent drifting.",
+    "Made of durable metal, often with a chain or rope attached."
+  ],
+  "ant": [
+    "Small, segmented body with six legs and antennae",
+    "Typically found in colonies, often in soil or wood",
+    "Known for strength and teamwork in carrying food",
+    "Variety of colors, commonly black, red, or brown",
+    "Symbolizes industriousness and cooperation"
+  ],
+  "barrel": [
+    "Cylindrical container for storing liquids",
+    "Made of wood or metal with circular ends",
+    "Used in wine and whiskey aging",
+    "Often found in industrial or rustic settings",
+    "Symbol of storage and containment"
+  ],
+  "bass": [
+    "elongated fish with a streamlined body",
+    "musical instrument with four strings",
+    "aquatic creature often found in freshwater lakes",
+    "wooden string instrument used in orchestras",
+    "predatory fish known for its large mouth"
+  ],
+  "beaver": [
+    "Semi-aquatic rodent with a flat tail and webbed feet",
+    "Known for building dams and lodges in freshwater environments",
+    "Thick brown fur and large front teeth for gnawing wood",
+    "Symbol of industriousness and engineering in nature",
+    "Lives in family groups and modifies habitats for survival"
+  ],
+  "binocular": [
+    "Optical device with two aligned telescopes for viewing distant objects.",
+    "Typically features a central hinge and adjustable eyepieces.",
+    "Often used in outdoor activities like birdwatching and hiking.",
+    "Compact, portable design with a textured grip for easy handling.",
+    "Symbolizes exploration and observation."
+  ],
+  "bonsai": [
+    "Miniature tree with intricate branches",
+    "Cultivated in shallow pots for aesthetic appeal",
+    "Symbolizes harmony and nature in Japanese culture",
+    "Pruned and shaped for artistic expression",
+    "Features textured bark and dense foliage"
+  ],
+  "brain": [
+    "Complex organ with convoluted surface",
+    "Central control unit of the nervous system",
+    "Gray matter with distinct hemispheres",
+    "Symbol of intelligence and thought",
+    "Composed of neurons and synapses"
+  ],
+  "brontosaurus": [
+    "Large, long-necked dinosaur with a bulky body",
+    "Herbivorous dinosaur with a whip-like tail",
+    "Quadrupedal stance with pillar-like legs",
+    "Lived in prehistoric forested environments",
+    "Symbol of ancient, gentle giants"
+  ],
+  "buddha": [
+    "Seated or standing figure with serene expression",
+    "Depiction of a spiritual leader in meditation",
+    "Statue with elongated earlobes and ushnisha",
+    "Symbol of peace and enlightenment",
+    "Often found in temples or gardens"
+  ],
+  "butterfly": [
+    "Colorful wings with symmetrical patterns",
+    "Insect with a slender body and antennae",
+    "Often found in gardens and meadows",
+    "Symbol of transformation and beauty",
+    "Flutters gracefully through the air"
+  ],
+  "camera": [
+    "Device with a lens and shutter for capturing images",
+    "Rectangular body with buttons and a viewfinder",
+    "Used for photography and videography",
+    "Often features a digital screen for previewing shots",
+    "Symbolizes capturing memories and moments"
+  ],
+  "cannon": [
+    "Large, cylindrical artillery weapon",
+    "Mounted on wheels or stationary platforms",
+    "Used in warfare for launching projectiles",
+    "Typically made of metal with a long barrel",
+    "Symbol of military power and historical warfare"
+  ],
+  "car_side": [
+    "Side view of a car with visible doors and windows",
+    "Automobile profile highlighting wheels and body shape",
+    "Vehicle silhouette showing distinct side mirrors",
+    "Transportation mode emphasizing side panels and tires",
+    "Motor vehicle side perspective with clear door outlines"
+  ],
+  "ceiling_fan": [
+    "Circular blades mounted on a central hub",
+    "Typically suspended from the ceiling",
+    "Used for air circulation in indoor spaces",
+    "Often features a motor and speed settings",
+    "Commonly found in homes and offices"
+  ],
+  "cellphone": [
+    "Rectangular device with a touchscreen.",
+    "Portable communication tool often with apps.",
+    "Typically features a camera and speakers.",
+    "Used for calls, messaging, and internet access.",
+    "Commonly found in personal and work environments."
+  ],
+  "chair": [
+    "Furniture with four legs and a backrest",
+    "Commonly used for sitting in homes and offices",
+    "Variety of styles including armchairs and stools",
+    "Typically made of wood, metal, or plastic",
+    "Symbolizes rest and relaxation"
+  ],
+  "chandelier": [
+    "Ornate light fixture with multiple arms and bulbs",
+    "Hangs from the ceiling, often in dining rooms or foyers",
+    "Typically made of glass or crystal, reflecting light",
+    "Symbol of elegance and luxury in interior design",
+    "Complex structure with decorative elements"
+  ],
+  "cougar_body": [
+    "Sleek, muscular feline body with tawny fur",
+    "Long tail and powerful limbs for agility",
+    "Typically found in mountainous or forested regions",
+    "Predatory mammal with sharp claws and teeth",
+    "Symbol of stealth and strength in the wild"
+  ],
+  "cougar_face": [
+    "Close-up of a cougar's face with distinct whiskers and sharp eyes",
+    "Features a cougar's prominent muzzle and rounded ears",
+    "Focus on the cougar's fur texture and facial markings",
+    "Depicts the intense gaze of a cougar in its natural habitat",
+    "Emphasizes the powerful jawline and alert expression of a cougar"
+  ],
+  "crab": [
+    "Marine crustacean with a hard exoskeleton and pincers.",
+    "Typically found in coastal environments and sandy beaches.",
+    "Distinct sideways walking and a broad, flat body.",
+    "Symbol of the zodiac sign Cancer.",
+    "Variety of colors and sizes, often camouflaged in their habitat."
+  ],
+  "crayfish": [
+    "Aquatic crustacean with a hard exoskeleton and pincers.",
+    "Typically found in freshwater environments like rivers and streams.",
+    "Has a segmented body with a distinct tail and antennae.",
+    "Known for its ability to burrow and hide under rocks.",
+    "Plays a role in aquatic ecosystems as both predator and prey."
+  ],
+  "crocodile": [
+    "Large reptile with a long, muscular tail and powerful jaws.",
+    "Rough, scaly skin often found in shades of green or brown.",
+    "Semi-aquatic predator commonly inhabiting rivers and swamps.",
+    "Sharp teeth and strong bite force for catching prey.",
+    "Symbol of strength and survival in various cultures."
+  ],
+  "crocodile_head": [
+    "Broad, flat snout with sharp teeth",
+    "Rough, scaly skin texture",
+    "Prominent eyes and nostrils above water",
+    "Aquatic predator in swampy environments",
+    "Symbol of power and stealth in nature"
+  ],
+  "cup": [
+    "cylindrical container with a handle",
+    "used for drinking beverages",
+    "typically made of ceramic or glass",
+    "found in kitchens and dining areas",
+    "symbol of hospitality and comfort"
+  ],
+  "dalmatian": [
+    "Medium-sized dog with a distinctive black and white spotted coat",
+    "Athletic build with a sleek, muscular body",
+    "Known for its historical role as a carriage dog",
+    "Friendly and energetic temperament",
+    "Often associated with firehouses and firefighting"
+  ],
+  "dollar_bill": [
+    "Rectangular paper currency with green ink and intricate designs",
+    "Features portraits of historical figures and national symbols",
+    "Used as a medium of exchange and legal tender",
+    "Includes security features like watermarks and security threads",
+    "Commonly found in wallets, cash registers, and banks"
+  ],
+  "dolphin": [
+    "Marine mammal with a streamlined body and a dorsal fin.",
+    "Smooth, gray skin with a beak-like snout.",
+    "Inhabits oceans and known for intelligence and social behavior.",
+    "Uses echolocation for navigation and hunting.",
+    "Often seen leaping above water in pods."
+  ],
+  "dragonfly": [
+    "Slender-bodied insect with two pairs of large, transparent wings.",
+    "Often found near water bodies like ponds and lakes.",
+    "Known for agile flight and predatory behavior.",
+    "Brightly colored with iridescent hues.",
+    "Symbol of change and adaptability in various cultures."
+  ],
+  "electric_guitar": [
+    "Stringed musical instrument with a solid body.",
+    "Features a long neck and six strings.",
+    "Commonly used in rock and jazz music.",
+    "Equipped with pickups to amplify sound.",
+    "Typically played with a pick or fingers."
+  ],
+  "elephant": [
+    "Large mammal with a trunk and tusks",
+    "Gray, wrinkled skin and massive ears",
+    "Inhabits savannas, forests, and grasslands",
+    "Symbol of strength and wisdom",
+    "Herbivore known for social behavior"
+  ],
+  "emu": [
+    "Large flightless bird with long neck and legs",
+    "Brown and shaggy plumage with a distinctive beak",
+    "Native to Australia, often found in open grasslands",
+    "Second-largest living bird by height after the ostrich",
+    "Known for its fast running speed and strong legs"
+  ],
+  "euphonium": [
+    "large brass musical instrument with a wide bell",
+    "features a series of valves for pitch control",
+    "produces deep, rich tones in orchestras and bands",
+    "resembles a tuba but smaller and more compact",
+    "often used in classical and marching band music"
+  ],
+  "ewer": [
+    "A tall, narrow pitcher with a spout and handle.",
+    "Typically made of ceramic or metal for pouring liquids.",
+    "Features a bulbous body tapering to a narrow neck.",
+    "Used historically for serving water or wine.",
+    "Often ornately decorated with patterns or reliefs."
+  ],
+  "ferry": [
+    "Large vessel used for transporting people and vehicles across water.",
+    "Typically features a flat deck and multiple levels for passengers.",
+    "Operates in harbors, rivers, and coastal areas.",
+    "Often equipped with ramps for vehicle loading and unloading.",
+    "Symbolizes connectivity and transportation across water bodies."
+  ],
+  "flamingo": [
+    "Tall bird with long legs and a curved neck",
+    "Pink plumage with black-tipped wings",
+    "Often found in large flocks in wetlands",
+    "Feeds by filtering water for small organisms",
+    "Symbol of elegance and balance"
+  ],
+  "flamingo_head": [
+    "Curved pink beak with black tip.",
+    "Long, slender neck with pink feathers.",
+    "Distinctive eye with surrounding white patch.",
+    "Often seen in wetland habitats.",
+    "Symbol of grace and balance."
+  ],
+  "garfield": [
+    "Orange cartoon cat with black stripes",
+    "Lazy and loves lasagna",
+    "Round face with big eyes and a smirk",
+    "Often depicted lounging or sleeping",
+    "Comedic and sarcastic personality"
+  ],
+  "gerenuk": [
+    "Long-necked antelope with slender legs",
+    "Native to East African savannas and shrublands",
+    "Known for standing on hind legs to reach foliage",
+    "Distinctive large eyes and ears",
+    "Brown coat with lighter underbelly"
+  ],
+  "gramophone": [
+    "Vintage music player with a large horn speaker",
+    "Typically features a turntable and needle for playing records",
+    "Often made of wood and metal with intricate designs",
+    "Symbol of early 20th-century audio technology",
+    "Associated with nostalgic and retro aesthetics"
+  ],
+  "grand_piano": [
+    "Large musical instrument with a polished wooden finish",
+    "Has a lid that can be raised to project sound",
+    "Features a keyboard with 88 black and white keys",
+    "Commonly found in concert halls and music schools",
+    "Symbol of classical and jazz music performance"
+  ],
+  "hawksbill": [
+    "tortoise with a distinctive beak-like mouth",
+    "patterned shell with overlapping scales",
+    "found in tropical coral reefs",
+    "critically endangered sea turtle species",
+    "known for its role in maintaining healthy coral ecosystems"
+  ],
+  "headphone": [
+    "Over-ear or on-ear audio device with cushioned ear pads.",
+    "Connected by a flexible headband, often adjustable.",
+    "Used for personal audio listening, often with noise-cancellation.",
+    "Typically features a cable or wireless connection to audio sources.",
+    "Commonly found in environments like studios, offices, and homes."
+  ],
+  "hedgehog": [
+    "small mammal with spiny back",
+    "nocturnal creature with pointed snout",
+    "rolls into a ball for defense",
+    "inhabits gardens and woodlands",
+    "symbol of protection and resilience"
+  ],
+  "helicopter": [
+    "Aircraft with rotating blades for vertical lift",
+    "Features a cockpit, rotor blades, and landing skids",
+    "Used for transport, rescue, and surveillance",
+    "Operates in diverse environments, including urban and remote areas",
+    "Symbol of aviation versatility and agility"
+  ],
+  "ibis": [
+    "Long-legged wading bird with a curved bill",
+    "Often found in wetlands and marshes",
+    "Feathers are typically white, black, or brown",
+    "Known for its social behavior and group foraging",
+    "Symbolizes communication and adaptability in some cultures"
+  ],
+  "inline_skate": [
+    "Boot with wheels for skating on smooth surfaces",
+    "Typically features four wheels in a single line",
+    "Used for recreational or competitive skating",
+    "Includes a supportive boot and braking mechanism",
+    "Commonly seen in parks and urban environments"
+  ],
+  "joshua_tree": [
+    "Tall, spiky desert plant with twisted branches",
+    "Native to arid regions of the southwestern United States",
+    "Thick, fibrous trunk with sharp, sword-like leaves",
+    "Symbol of the Mojave Desert ecosystem",
+    "Unique silhouette resembling a tree with outstretched arms"
+  ],
+  "kangaroo": [
+    "Large marsupial with powerful hind legs and a long tail",
+    "Native to Australia, often found in open grasslands and forests",
+    "Brown fur with a distinctive upright posture and hopping movement",
+    "Pouch-bearing animal known for carrying young called joeys",
+    "Symbol of Australia, often depicted in cultural and national contexts"
+  ],
+  "ketch": [
+    "A small sailing vessel with two or more masts.",
+    "Typically features a sleek hull and triangular sails.",
+    "Used for leisure sailing and racing.",
+    "Often seen in coastal waters and harbors.",
+    "Characterized by its rigging and nautical design."
+  ],
+  "lamp": [
+    "A device for providing artificial light, often with a shade.",
+    "Typically features a base, stem, and light bulb.",
+    "Commonly found on desks, tables, or floors.",
+    "Varies in design from modern to traditional styles.",
+    "Used to illuminate spaces for reading or ambiance."
+  ],
+  "laptop": [
+    "Portable computer with a hinged screen and keyboard",
+    "Rectangular device with a flat display and touchpad",
+    "Used for computing tasks, often in offices or homes",
+    "Typically features a metallic or plastic casing",
+    "Symbolizes modern technology and connectivity"
+  ],
+  "llama": [
+    "Long-necked mammal with thick woolly fur",
+    "Native to South American highlands",
+    "Used for wool production and as pack animals",
+    "Large eyes and banana-shaped ears",
+    "Social animals often found in herds"
+  ],
+  "lobster": [
+    "Marine crustacean with a hard exoskeleton and large claws",
+    "Typically reddish-brown with segmented body and antennae",
+    "Lives in rocky or sandy ocean floors",
+    "Symbol of luxury and gourmet cuisine",
+    "Known for its distinctive tail fan and walking legs"
+  ],
+  "lotus": [
+    "Large, round leaves with vibrant pink or white flowers.",
+    "Grows in shallow, murky waters with long stems.",
+    "Symbol of purity and enlightenment in various cultures.",
+    "Petals are smooth and symmetrical, often with a central yellow core.",
+    "Commonly found in ponds and lakes, often surrounded by lush greenery."
+  ],
+  "mandolin": [
+    "Stringed musical instrument with a teardrop shape.",
+    "Wooden body with a curved top and a flat back.",
+    "Typically has eight strings in four courses.",
+    "Played with a plectrum for a bright, resonant sound.",
+    "Commonly used in folk and bluegrass music."
+  ],
+  "mayfly": [
+    "Slender-bodied insect with delicate, transparent wings.",
+    "Aquatic nymph stage, often found near freshwater habitats.",
+    "Short-lived adult phase, typically lasting just a day.",
+    "Distinctive long tail filaments and upright wings.",
+    "Indicator species for healthy water ecosystems."
+  ],
+  "menorah": [
+    "A candelabrum with seven or nine branches used in Jewish worship.",
+    "Typically made of metal or ceramic, often ornately designed.",
+    "Symbolic of the Jewish festival of Hanukkah.",
+    "Features a central stem with symmetrical branches.",
+    "Lit during religious ceremonies and celebrations."
+  ],
+  "metronome": [
+    "A device with a pendulum used to keep musical time.",
+    "Typically features a swinging arm and a clockwork mechanism.",
+    "Often made of wood or plastic with a triangular shape.",
+    "Produces a regular, audible tick for tempo guidance.",
+    "Commonly found in music practice environments."
+  ],
+  "minaret": [
+    "Tall, slender tower typically attached to a mosque",
+    "Features balconies or galleries for the call to prayer",
+    "Cylindrical or polygonal structure with a pointed top",
+    "Symbolizes Islamic architecture and religious practice",
+    "Often adorned with intricate geometric patterns"
+  ],
+  "nautilus": [
+    "spiral-shaped shell with chambers",
+    "marine cephalopod with tentacles",
+    "lives in deep ocean environments",
+    "symbol of nature's mathematical beauty",
+    "ancient species with a coiled shell"
+  ],
+  "octopus": [
+    "Eight long, flexible arms with suction cups",
+    "Soft-bodied marine animal with a bulbous head",
+    "Camouflages with surroundings using color-changing skin",
+    "Lives in ocean environments, often near coral reefs",
+    "Symbolizes intelligence and adaptability in marine life"
+  ],
+  "okapi": [
+    "Mammal with zebra-like stripes on legs",
+    "Native to dense rainforests of Central Africa",
+    "Has a long neck and large ears",
+    "Related to the giraffe, but with a shorter neck",
+    "Solitary and elusive forest dweller"
+  ],
+  "pagoda": [
+    "Tiered tower with multiple eaves",
+    "Traditional Asian architectural structure",
+    "Symbol of religious or cultural significance",
+    "Often found in temple complexes",
+    "Intricate wooden or stone carvings"
+  ],
+  "panda": [
+    "Large bear with distinctive black and white markings",
+    "Round face with black patches around the eyes",
+    "Thick fur and a stocky body adapted to cold environments",
+    "Primarily herbivorous, feeding mainly on bamboo",
+    "Symbol of conservation and wildlife protection"
+  ],
+  "pigeon": [
+    "Medium-sized bird with iridescent feathers",
+    "Distinctive cooing sound and bobbing head",
+    "Commonly found in urban environments",
+    "Short legs and a stout body",
+    "Symbol of peace and communication"
+  ],
+  "pizza": [
+    "Round, flat base topped with cheese and tomato sauce",
+    "Slices often feature various toppings like pepperoni or vegetables",
+    "Typically baked in an oven with a crispy or chewy crust",
+    "Commonly served in triangular slices",
+    "Symbolic of Italian cuisine and social gatherings"
+  ],
+  "platypus": [
+    "Semi-aquatic mammal with a duck-bill and webbed feet",
+    "Brown furred body with a flat, beaver-like tail",
+    "Egg-laying monotreme found in Australian freshwater habitats",
+    "Unique mammal with electroreception capabilities",
+    "Symbol of evolutionary distinctiveness"
+  ],
+  "pyramid": [
+    "Triangular structure with a square base",
+    "Made of stone or brick, often ancient",
+    "Symbolizes strength and stability",
+    "Found in desert or historical sites",
+    "Associated with ancient civilizations"
+  ],
+  "revolver": [
+    "Handheld firearm with a rotating cylinder",
+    "Typically features a short barrel and a grip",
+    "Used for personal defense and law enforcement",
+    "Symbol of power and authority",
+    "Often associated with Western films and culture"
+  ],
+  "rhino": [
+    "Large, thick-skinned herbivore with one or two horns on its snout.",
+    "Gray, leathery skin with a bulky body and short legs.",
+    "Inhabits savannas and grasslands, often near water sources.",
+    "Symbol of strength and resilience in various cultures.",
+    "Endangered species due to poaching and habitat loss."
+  ],
+  "rooster": [
+    "Colorful bird with a prominent red comb and wattle.",
+    "Known for its crowing sound at dawn.",
+    "Farmyard animal often associated with rural life.",
+    "Features iridescent feathers and a long tail.",
+    "Symbol of vigilance and awakening."
+  ],
+  "saxophone": [
+    "Curved brass instrument with a flared bell and keys.",
+    "Produces sound through a single-reed mouthpiece.",
+    "Commonly used in jazz and classical music.",
+    "Features a series of tone holes and a conical bore.",
+    "Symbolizes musical expression and improvisation."
+  ],
+  "schooner": [
+    "two-masted sailing vessel",
+    "long hull with tall sails",
+    "used for coastal navigation",
+    "often seen in maritime settings",
+    "historically used for trade and fishing"
+  ],
+  "scissors": [
+    "Metal blades with a pivot point for cutting.",
+    "Two symmetrical handles for grip and control.",
+    "Sharp edges designed for slicing through materials.",
+    "Commonly used in crafting, office, and household tasks.",
+    "Symbol of precision and division."
+  ],
+  "scorpion": [
+    "Arachnid with a segmented tail and pincers.",
+    "Exoskeleton with a textured, armored appearance.",
+    "Desert-dwelling predator with venomous sting.",
+    "Symbol of danger and resilience in various cultures.",
+    "Nocturnal creature with a distinctive curved tail."
+  ],
+  "sea_horse": [
+    "Marine creature with a horse-like head and curled tail",
+    "Small, bony fish with a prehensile tail for anchoring to seaweed",
+    "Camouflaged skin with a texture resembling coral or sea plants",
+    "Inhabits shallow tropical and temperate waters",
+    "Symbol of patience and contentment in various cultures"
+  ],
+  "snoopy": [
+    "Cartoon beagle with a round nose and floppy ears",
+    "Often depicted lying on a red doghouse",
+    "Famous for its black and white color scheme",
+    "Character from the Peanuts comic strip",
+    "Known for its playful and imaginative personality"
+  ],
+  "soccer_ball": [
+    "Spherical object with black and white pentagon and hexagon patterns",
+    "Used in the sport of soccer for gameplay",
+    "Typically made of leather or synthetic materials",
+    "Symbolizes teamwork and competition",
+    "Found on soccer fields and sports stores"
+  ],
+  "stapler": [
+    "Metallic or plastic tool for binding papers.",
+    "Compact device with a lever and staple compartment.",
+    "Typically found in office or school environments.",
+    "Rectangular base with a hinged top for staple loading.",
+    "Used to fasten sheets of paper together."
+  ],
+  "starfish": [
+    "Five-armed marine invertebrate with radial symmetry",
+    "Rough, spiny texture with vibrant colors",
+    "Lives on ocean floors and coral reefs",
+    "Regenerates lost limbs as a survival mechanism",
+    "Symbolizes renewal and healing in various cultures"
+  ],
+  "stegosaurus": [
+    "Large dinosaur with a row of bony plates along its back",
+    "Herbivorous dinosaur with a spiked tail",
+    "Quadrupedal dinosaur with a small head and bulky body",
+    "Lived in the Late Jurassic period",
+    "Distinctive tail spikes used for defense"
+  ],
+  "stop_sign": [
+    "Octagonal red sign with white border and text",
+    "Traffic control device indicating vehicles must stop",
+    "Typically found at road intersections",
+    "Symbolizes safety and regulation in traffic",
+    "Reflective surface for visibility at night"
+  ],
+  "strawberry": [
+    "Bright red fruit with small seeds on the surface",
+    "Heart-shaped berry with a green leafy cap",
+    "Sweet and juicy with a distinct aroma",
+    "Commonly found in gardens and farms",
+    "Symbol of summer and freshness"
+  ],
+  "sunflower": [
+    "Bright yellow petals surrounding a dark central disk",
+    "Tall stemmed plant often found in fields or gardens",
+    "Symbol of warmth and positivity",
+    "Large, round flower head with a rough texture",
+    "Commonly associated with summer and sunshine"
+  ],
+  "tick": [
+    "Small arachnid with eight legs",
+    "Flat, oval body with a hard shell",
+    "Blood-feeding parasite found on animals",
+    "Prefers grassy and wooded environments",
+    "Can transmit diseases to hosts"
+  ],
+  "trilobite": [
+    "Extinct marine arthropod with a segmented body.",
+    "Fossilized remains often found in sedimentary rock.",
+    "Distinctive three-lobed exoskeleton structure.",
+    "Ancient sea creature with compound eyes.",
+    "Symbol of paleontological studies and evolution."
+  ],
+  "umbrella": [
+    "Curved canopy with a central pole and handle.",
+    "Water-resistant fabric stretched over metal ribs.",
+    "Used for protection against rain or sun.",
+    "Collapsible structure for easy portability.",
+    "Symbol of shelter and protection."
+  ],
+  "watch": [
+    "Circular face with hour and minute hands",
+    "Metallic or leather strap for wrist attachment",
+    "Displays time and sometimes date",
+    "Often features a glass or crystal cover",
+    "Symbol of punctuality and time management"
+  ],
+  "water_lilly": [
+    "Aquatic plant with broad, flat leaves.",
+    "Flowers with large, vibrant petals.",
+    "Grows in still or slow-moving freshwater.",
+    "Symbol of purity and enlightenment in many cultures.",
+    "Leaves often float on the water surface."
+  ],
+  "wheelchair": [
+    "A mobility device with large rear wheels and smaller front wheels.",
+    "Typically features a seat, backrest, and footrests for user support.",
+    "Used for assisting individuals with limited mobility.",
+    "Often found in hospitals, airports, and urban environments.",
+    "Symbolizes accessibility and independence for people with disabilities."
+  ],
+  "wild_cat": [
+    "Medium-sized feline with tufted ears and spotted coat",
+    "Solitary predator often found in forests and grasslands",
+    "Sharp retractable claws and keen eyesight for hunting",
+    "Symbol of stealth and agility in the animal kingdom",
+    "Nocturnal habits with a preference for secluded habitats"
+  ],
+  "windsor_chair": [
+    "Traditional wooden chair with a rounded backrest",
+    "Features spindles connecting the seat and backrest",
+    "Often used in dining or kitchen settings",
+    "Known for its sturdy and classic design",
+    "Symbolizes rustic and vintage home decor"
+  ],
+  "wrench": [
+    "Metallic tool with a long handle and adjustable jaw.",
+    "Used for gripping and turning nuts and bolts.",
+    "Typically found in toolboxes and workshops.",
+    "Symbol of mechanical work and repair.",
+    "Features a textured grip for better handling."
+  ],
+  "yin_yang": [
+    "Circular symbol with black and white halves",
+    "Represents balance and duality",
+    "Features a swirling pattern with dots",
+    "Contrasting colors divided by an S-shaped line",
+    "Symbolic of harmony and interconnectedness"
+  ]
+}
